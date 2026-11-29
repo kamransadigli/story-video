@@ -471,6 +471,14 @@ def _frame(i):
     for o in s.get("overlays", []):
         if not (o.get("start", 0) <= st < o.get("end", 1e9)):
             continue
+        if o.get("type") == "circle":  # red circle that draws itself (shot-relative start, "draw" seconds)
+            prog = min(1.0, (st - o.get("start", 0)) / o.get("draw", 0.45))
+            rx, ry, wdt = o.get("rx", 150), o.get("ry", 100), o.get("width", 14)
+            lay = Image.new("RGBA", (int(2 * rx + 4 * wdt), int(2 * ry + 4 * wdt)), (0, 0, 0, 0))
+            ImageDraw.Draw(lay).arc((wdt, wdt, lay.width - wdt, lay.height - wdt), -100, -100 + 360 * prog,
+                                    fill=tuple(o.get("color", (255, 30, 60))), width=wdt)
+            frame.alpha_composite(lay, (int(o["x"] - lay.width / 2), int(o["y"] - lay.height / 2)))
+            continue
         if o.get("type") == "label":
             im = label_image(o["text"], o.get("size", 190))
         else:
@@ -486,7 +494,7 @@ def _frame(i):
         if k < cd.get("from", 3):
             num = cd.get("from", 3) - k
             age = st - cd["at"] - k * cd.get("step", 1.0)
-            _place(frame, _pop(countdown_image(num), age, 0.12), cd.get("x", 150), cd.get("y", 330))
+            _place(frame, _pop(countdown_image(num, cd.get("size", 170)), age, 0.12), cd.get("x", 150), cd.get("y", 330))
 
     if _G.get("stakes") is not None:
         _G["stakes"].draw(frame, t)

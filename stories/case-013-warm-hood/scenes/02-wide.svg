@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#lot" width="1080" height="1920"/>
+  <ellipse cx="190" cy="1156" rx="144" ry="12" fill="#9ab0c8" opacity="0.45"/><use href="#carA" x="40" y="1005" width="300" height="150"/><ellipse cx="480" cy="1156" rx="144" ry="12" fill="#9ab0c8" opacity="0.45"/><use href="#carB" x="330" y="1005" width="300" height="150"/><ellipse cx="770" cy="1156" rx="144" ry="12" fill="#9ab0c8" opacity="0.45"/><use href="#carC" x="620" y="1005" width="300" height="150"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

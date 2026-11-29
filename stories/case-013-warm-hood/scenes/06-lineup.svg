@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#lot" width="1080" height="1920"/>
+<ellipse cx="190" cy="1036" rx="125" ry="10" fill="#9ab0c8" opacity="0.45"/><use href="#carA" x="60" y="904" width="260" height="130"/>
+<use href="#figA" x="3" y="710" width="113" height="340"/>
+<ellipse cx="480" cy="1036" rx="125" ry="10" fill="#9ab0c8" opacity="0.45"/><use href="#carB" x="350" y="904" width="260" height="130"/>
+<use href="#figB" x="293" y="710" width="113" height="340"/>
+<ellipse cx="770" cy="1036" rx="125" ry="10" fill="#9ab0c8" opacity="0.45"/><use href="#carC" x="640" y="904" width="260" height="130"/>
+<use href="#figC" x="583" y="710" width="113" height="340"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

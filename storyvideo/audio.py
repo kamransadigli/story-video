@@ -406,7 +406,35 @@ def ambience_museum(dur):
     return _norm(tone + steps * 0.4 + echo, 1.0)
 
 
+def sfx_ding(dur=1.4):
+    """Bright 'correct answer' chime."""
+    t = _t(dur)
+    out = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * g for f, d, g in ((1318.5, 3.0, 1.0), (1975.5, 4.0, 0.5), (2637, 6.0, 0.25)))
+    out += np.sin(2 * np.pi * 1760 * np.clip(t - 0.09, 0, None)) * np.exp(-np.clip(t - 0.09, 0, None) * 3.5) * (t > 0.09) * 0.8
+    return _norm(out, 0.7)
+
+
+def ambience_snow(dur):
+    """Soft winter wind + faint distant lodge music."""
+    t = _t(dur)
+    n = len(t)
+    gust = np.clip(0.55 + 0.4 * np.sin(2 * np.pi * 0.13 * t) + 0.2 * np.sin(2 * np.pi * 0.41 * t + 1), 0.15, 1.2)
+    wind = _lp(_bp(rng.standard_normal(n), 200, 2400), 900, 2) * gust * 1.8
+    notes = [523.3, 659.3, 784.0, 659.3, 587.3, 698.5, 880.0, 698.5]
+    mus = np.zeros(n)
+    for i in range(int(dur / 0.45)):
+        a = int(i * 0.45 * SR)
+        ln = int(0.4 * SR)
+        tt = np.arange(ln) / SR
+        nt = np.sin(2 * np.pi * notes[i % len(notes)] * tt) * np.exp(-tt * 5)
+        b = min(n, a + ln)
+        mus[a:b] += nt[: b - a]
+    mus = _lp(mus, 900) * 0.12
+    return _norm(wind + mus, 1.0)
+
+
 SFX = {
+    "ding": (sfx_ding, 0.6),
     "buzz": (sfx_buzz, 0.5),
     "pop": (sfx_pop, 0.35),
     "swoosh": (sfx_swoosh, 0.35),
@@ -564,6 +592,8 @@ def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience
     amb = np.zeros(n)
     if ambience == "rain_train":
         amb = ambience_rain_train(total) * ambience_volume * (1 - 0.3 * env)
+    elif ambience == "snow":
+        amb = ambience_snow(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "museum":
         amb = ambience_museum(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "rain_lot":

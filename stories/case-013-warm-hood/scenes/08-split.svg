@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#lot" width="1080" height="1920"/>
+  <rect width="1080" height="1920" fill="#ffffff" opacity="0.35"/>
+  <clipPath id="cp330"><rect x="40" y="330" width="840" height="400" rx="30"/></clipPath><g clip-path="url(#cp330)"><rect x="40" y="330" width="840" height="400" fill="url(#winterSky)"/><svg x="40" y="330" width="840" height="400" viewBox="440 62 190 90" preserveAspectRatio="xMidYMid slice"><use href="#carC" width="600" height="300"/></svg></g><rect x="40" y="330" width="840" height="400" rx="30" fill="none" stroke="#ff3c3c" stroke-width="10"/>
+  <clipPath id="cp750"><rect x="40" y="750" width="840" height="400" rx="30"/></clipPath><g clip-path="url(#cp750)"><rect x="40" y="750" width="840" height="400" fill="url(#winterSky)"/><svg x="40" y="750" width="840" height="400" viewBox="440 62 190 90" preserveAspectRatio="xMidYMid slice"><use href="#carA" width="600" height="300"/></svg></g><rect x="40" y="750" width="840" height="400" rx="30" fill="none" stroke="#6aa8d8" stroke-width="10"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

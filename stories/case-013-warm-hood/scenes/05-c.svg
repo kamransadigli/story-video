@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#lot" width="1080" height="1920"/>
+  <ellipse cx="575" cy="1036" rx="322" ry="27" fill="#9ab0c8" opacity="0.45"/><use href="#carC" x="240" y="706" width="670" height="335"/>
+  <use href="#figC" x="65" y="408" width="220" height="660"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
