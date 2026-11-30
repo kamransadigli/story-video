@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#street" width="1080" height="1920"/>
+<use href="#houseA" x="10" y="660" width="280" height="285"/>
+<use href="#figA" x="84" y="760" width="60" height="180"/>
+<use href="#houseB" x="300" y="660" width="280" height="285"/>
+<use href="#papers" x="432" y="904" width="140" height="54"/>
+<use href="#figB" x="374" y="760" width="60" height="180"/>
+<use href="#houseC" x="590" y="660" width="280" height="285"/>
+<use href="#papers" x="722" y="904" width="140" height="54"/>
+<use href="#mailbox" x="592" y="862" width="46" height="110"/>
+<use href="#figC" x="664" y="760" width="60" height="180"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

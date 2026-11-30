@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#street" width="1080" height="1920"/>
+  <use href="#houseA" x="-20" y="700" width="360" height="367"/>
+  <use href="#houseB" x="320" y="690" width="360" height="367"/>
+  <use href="#houseC" x="660" y="700" width="360" height="367"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

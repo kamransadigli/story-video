@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#2a4c6a"/>
+  <text x="540" y="345" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="96" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">CASE #014 ANSWER ✅</text>
+  <rect x="40" y="400" width="1000" height="720" rx="36" fill="#d6eefa"/>
+  <svg x="50" y="410" width="980" height="700" viewBox="0 620 920 657" preserveAspectRatio="xMidYMid slice">
+    <use href="#street" width="1080" height="1920"/>
+    <use href="#houseA" x="10" y="640" width="300" height="306"/><use href="#houseB" x="310" y="640" width="300" height="306"/><use href="#houseC" x="610" y="640" width="300" height="306"/>
+    <use href="#papers" x="450" y="896" width="150" height="58"/><use href="#papers" x="750" y="896" width="150" height="58"/>
+    <use href="#mailbox" x="612" y="850" width="50" height="118"/>
+    <ellipse cx="160" cy="935" rx="78" ry="30" fill="none" stroke="#ff1e3c" stroke-width="6"/>
+    <g font-family="Oswald" font-weight="700" font-size="34" text-anchor="middle" stroke="#15141f" stroke-width="6" paint-order="stroke">
+      <text x="160" y="1010" fill="#ffd640">EMPTY</text><text x="460" y="1010" fill="#ffffff">7 📰</text><text x="760" y="1010" fill="#ffffff">7 📰</text>
+    </g>
+  </svg>
+  <rect x="40" y="400" width="1000" height="720" rx="36" fill="none" stroke="#ffd640" stroke-width="8"/>
+  <text x="540" y="1220" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="90" fill="#ffd640" stroke="#15141f" stroke-width="10" paint-order="stroke">A 📰</text>
+  <g font-family="Oswald" font-weight="700" font-size="46" fill="#ffffff" stroke="#15141f" stroke-width="7" paint-order="stroke" text-anchor="middle">
+    <text x="540" y="1298">If you're away for a week, newspapers pile up.</text>
+    <text x="540" y="1356">B and C have 7 each. A's doorstep is empty:</text>
+    <text x="540" y="1414">someone took them in every day. She was home.</text>
+  </g>
+  <text x="540" y="1585" text-anchor="middle" font-family="Oswald" font-weight="400" font-size="42" fill="#d6eefa">New case every day 🔍</text>
+</svg>

@@ -433,7 +433,41 @@ def ambience_snow(dur):
     return _norm(wind + mus, 1.0)
 
 
+def ambience_suburb(dur):
+    """Sunny street: bird chirps + a distant lawnmower."""
+    t = _t(dur)
+    n = len(t)
+    mower = (np.sin(2 * np.pi * 95 * t) + 0.5 * np.sign(np.sin(2 * np.pi * 47.5 * t)) * 0.4)
+    mower = _lp(mower + rng.standard_normal(n) * 0.4, 600) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.07 * t)) * 0.5
+    birds = np.zeros(n)
+    k = 0.3
+    while k < dur - 0.4:
+        for j in range(rng.integers(2, 5)):
+            a = int((k + j * 0.09) * SR)
+            ln = int(0.07 * SR)
+            tt = np.arange(ln) / SR
+            f0 = rng.uniform(2800, 4200)
+            chirp = np.sin(2 * np.pi * np.cumsum(f0 + 1800 * tt / 0.07) / SR) * np.sin(np.pi * tt / 0.07)
+            if a + ln < n:
+                birds[a:a + ln] += chirp * 0.5
+        k += rng.uniform(0.8, 1.8)
+    return _norm(mower + birds, 1.0)
+
+
+def sfx_roll(dur=1.0):
+    """Suitcase wheels rolling over pavement joints."""
+    t = _t(dur)
+    rumble = _bp(rng.standard_normal(len(t)), 80, 600) * np.sin(np.pi * t / dur)
+    clicks = np.zeros(len(t))
+    for k in np.arange(0.05, dur, 0.16):
+        a = int(k * SR)
+        ln = int(0.02 * SR)
+        clicks[a:a + ln] += _hp(rng.standard_normal(ln), 800) * np.exp(-np.arange(ln) / (0.004 * SR))
+    return _norm(rumble + clicks * 0.6, 0.6)
+
+
 SFX = {
+    "roll": (sfx_roll, 0.35),
     "ding": (sfx_ding, 0.6),
     "buzz": (sfx_buzz, 0.5),
     "pop": (sfx_pop, 0.35),
@@ -592,6 +626,8 @@ def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience
     amb = np.zeros(n)
     if ambience == "rain_train":
         amb = ambience_rain_train(total) * ambience_volume * (1 - 0.3 * env)
+    elif ambience == "suburb":
+        amb = ambience_suburb(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "snow":
         amb = ambience_snow(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "museum":
