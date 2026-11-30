@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#corridor" width="1080" height="1920"/>
+  <g><rect x="26" y="626" width="288" height="534" fill="#7a5a3a" stroke="#15141f" stroke-width="5"/>
+      <rect x="40" y="640" width="260" height="520" fill="#a8743e" stroke="#15141f" stroke-width="5"/>
+      <rect x="66" y="670" width="208" height="170" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <rect x="66" y="880" width="208" height="250" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <circle cx="266" cy="920" r="14" fill="#e3b04b" stroke="#15141f" stroke-width="3"/>
+      <rect x="110" y="490" width="120" height="120" rx="14" fill="#f4f1ea" stroke="#15141f" stroke-width="5"/>
+      <text x="170.0" y="584" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="104" fill="#15141f">1</text></g><g><rect x="316" y="626" width="288" height="534" fill="#7a5a3a" stroke="#15141f" stroke-width="5"/>
+      <rect x="330" y="640" width="260" height="520" fill="#a8743e" stroke="#15141f" stroke-width="5"/>
+      <rect x="356" y="670" width="208" height="170" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <rect x="356" y="880" width="208" height="250" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <circle cx="556" cy="920" r="14" fill="#e3b04b" stroke="#15141f" stroke-width="3"/>
+      <rect x="400" y="490" width="120" height="120" rx="14" fill="#f4f1ea" stroke="#15141f" stroke-width="5"/>
+      <text x="460.0" y="584" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="104" fill="#15141f">2</text></g><g><rect x="606" y="626" width="288" height="534" fill="#7a5a3a" stroke="#15141f" stroke-width="5"/>
+      <rect x="620" y="640" width="260" height="520" fill="#a8743e" stroke="#15141f" stroke-width="5"/>
+      <rect x="646" y="670" width="208" height="170" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <rect x="646" y="880" width="208" height="250" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <circle cx="846" cy="920" r="14" fill="#e3b04b" stroke="#15141f" stroke-width="3"/>
+      <rect x="690" y="490" width="120" height="120" rx="14" fill="#f4f1ea" stroke="#15141f" stroke-width="5"/>
+      <text x="750.0" y="584" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="104" fill="#15141f">3</text></g>
+  <rect x="0" y="0" width="1080" height="1920" fill="#2a1e14" opacity="0.18"/>
+  <path d="M50 1160 L320 1160 L250 470 L120 470 Z" fill="#fff6c4" opacity="0.38"/>
+  <g transform="translate(170 450) rotate(180)"><path d="M0 -60 L50 0 L20 0 L20 70 L-20 70 L-20 0 L-50 0 Z" fill="#ffd640" stroke="#15141f" stroke-width="6"/></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

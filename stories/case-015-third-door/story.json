@@ -1,0 +1,389 @@
+{
+  "title": "Case #015: The Third Door",
+  "voice": "am_michael",
+  "speed": 1.26,
+  "music": "noir",
+  "music_volume": 0.6,
+  "ambience": "museum",
+  "ambience_volume": 0.1,
+  "fade": false,
+  "vignette": 60,
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.05,
+      "text": "Most people get this wrong.",
+      "caption_y": 1240
+    },
+    {
+      "at": 1.55,
+      "text": "The thief is behind one of three doors. You pick door one.",
+      "caption_y": 1250
+    },
+    {
+      "at": 4.8,
+      "text": "The chief knows where the thief is. He always opens an empty door. Door three: empty.",
+      "caption_y": 1250
+    },
+    {
+      "at": 9.65,
+      "text": "Should you switch? A, stay. B, switch. C, it doesn't matter. Comment A, B or C. Answer in my Story tomorrow.",
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 2.0,
+      "svg": "scenes/01-face.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.454,
+          0.42
+        ],
+        "c1": [
+          0.454,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "MOST PEOPLE GET THIS WRONG",
+          "y": 345,
+          "size": 84,
+          "pop": false
+        }
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "02",
+      "duration": 2.0,
+      "svg": "scenes/02-doors.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.44,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "The thief is behind",
+          "y": 300,
+          "size": 66
+        },
+        {
+          "text": "ONE door",
+          "y": 390,
+          "size": 80,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "03",
+      "duration": 2.0,
+      "svg": "scenes/03-pick.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.4,
+          0.45
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "You pick Door 1",
+          "y": 310,
+          "size": 80,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "04",
+      "duration": 3.0,
+      "svg": "scenes/04-open.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.46,
+          0.45
+        ],
+        "c1": [
+          0.5,
+          0.45
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "The chief knows.",
+          "y": 290,
+          "size": 58
+        },
+        {
+          "text": "He ALWAYS opens",
+          "y": 360,
+          "size": 62,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "an empty door.",
+          "y": 430,
+          "size": 62,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "creak",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 2.0,
+      "svg": "scenes/05-switch.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.47,
+          0.45
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "Switch to Door 2?",
+          "y": 330,
+          "size": 84,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "06",
+      "duration": 2.0,
+      "svg": "scenes/06-options.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.03,
+        "c0": [
+          0.44,
+          0.38
+        ],
+        "c1": [
+          0.44,
+          0.38
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "A, B or C? 👇",
+          "y": 300,
+          "size": 76
+        }
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "07",
+      "duration": 3.0,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.05,
+        "z1": 1.0,
+        "c0": [
+          0.454,
+          0.42
+        ],
+        "c1": [
+          0.454,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "CASE #015",
+          "x": 175,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "Send this to the smartest",
+          "y": 290,
+          "size": 54,
+          "end": 2.7
+        },
+        {
+          "text": "person you know 😈",
+          "y": 365,
+          "size": 58,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "end": 2.7
+        },
+        {
+          "text": "✅ Answer in my Story",
+          "y": 470,
+          "size": 58,
+          "start": 0.4,
+          "end": 2.7
+        },
+        {
+          "text": "tomorrow",
+          "y": 545,
+          "size": 58,
+          "start": 0.4,
+          "end": 2.7
+        },
+        {
+          "text": "MOST PEOPLE GET THIS WRONG",
+          "y": 345,
+          "size": 84,
+          "pop": false,
+          "start": 2.7
+        }
+      ],
+      "sfx": "whoosh"
+    }
+  ]
+}

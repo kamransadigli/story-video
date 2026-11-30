@@ -466,7 +466,19 @@ def sfx_roll(dur=1.0):
     return _norm(rumble + clicks * 0.6, 0.6)
 
 
+def sfx_creak(dur=1.3):
+    """Heavy door creak: slowly sweeping, rough low squeal + a soft thud."""
+    t = _t(dur)
+    f = 180 + 160 * np.sin(np.pi * t / dur) + 30 * np.sin(2 * np.pi * 7 * t)
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    rough = 0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 37 * t))
+    sq = _bp(tone * rough + rng.standard_normal(len(t)) * 0.15, 150, 2400) * np.sin(np.pi * np.clip(t / (dur * 0.85), 0, 1))
+    thud = np.sin(2 * np.pi * 60 * t) * np.exp(-np.clip(t - dur * 0.85, 0, None) * 18) * (t > dur * 0.85)
+    return _norm(sq * 0.8 + thud, 0.75)
+
+
 SFX = {
+    "creak": (sfx_creak, 0.5),
     "roll": (sfx_roll, 0.35),
     "ding": (sfx_ding, 0.6),
     "buzz": (sfx_buzz, 0.5),

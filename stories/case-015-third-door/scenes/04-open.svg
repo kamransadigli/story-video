@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#corridor" width="1080" height="1920"/>
+  <g><rect x="26" y="626" width="288" height="534" fill="#7a5a3a" stroke="#15141f" stroke-width="5"/>
+      <rect x="40" y="640" width="260" height="520" fill="#a8743e" stroke="#15141f" stroke-width="5"/>
+      <rect x="66" y="670" width="208" height="170" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <rect x="66" y="880" width="208" height="250" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <circle cx="266" cy="920" r="14" fill="#e3b04b" stroke="#15141f" stroke-width="3"/>
+      <rect x="110" y="490" width="120" height="120" rx="14" fill="#f4f1ea" stroke="#15141f" stroke-width="5"/>
+      <text x="170.0" y="584" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="104" fill="#15141f">1</text></g><g><rect x="316" y="626" width="288" height="534" fill="#7a5a3a" stroke="#15141f" stroke-width="5"/>
+      <rect x="330" y="640" width="260" height="520" fill="#a8743e" stroke="#15141f" stroke-width="5"/>
+      <rect x="356" y="670" width="208" height="170" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <rect x="356" y="880" width="208" height="250" rx="6" fill="none" stroke="#7a4a24" stroke-width="5"/>
+      <circle cx="556" cy="920" r="14" fill="#e3b04b" stroke="#15141f" stroke-width="3"/>
+      <rect x="400" y="490" width="120" height="120" rx="14" fill="#f4f1ea" stroke="#15141f" stroke-width="5"/>
+      <text x="460.0" y="584" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="104" fill="#15141f">2</text></g><g><rect x="606" y="626" width="288" height="534" fill="#7a5a3a" stroke="#15141f" stroke-width="5"/>
+      <rect x="620" y="640" width="260" height="520" fill="#f6eedc"/>
+      <path d="M620 1160 L880 1160 L880 1040 L620 1040 Z" fill="#d8c8a8"/>
+      <rect x="660" y="700" width="110" height="90" fill="#bfe6fa" stroke="#15141f" stroke-width="4"/>
+      <!-- empty chair -->
+      <g transform="translate(710 940)">
+        <rect x="0" y="0" width="16" height="150" fill="#5a3a24" stroke="#15141f" stroke-width="3"/>
+        <rect x="0" y="0" width="90" height="80" rx="6" fill="#8a5a34" stroke="#15141f" stroke-width="4"/>
+        <rect x="0" y="80" width="120" height="20" fill="#8a5a34" stroke="#15141f" stroke-width="4"/>
+        <rect x="104" y="100" width="12" height="100" fill="#5a3a24"/><rect x="4" y="100" width="12" height="100" fill="#5a3a24"/>
+      </g>
+      <ellipse cx="750.0" cy="840" rx="120" ry="160" fill="#fff6dc" opacity="0.5" filter="url(#blur)"/>
+      <path d="M880 640 L898 630 L898 1170 L880 1160 Z" fill="#a8743e" stroke="#15141f" stroke-width="4"/>
+      <rect x="690" y="490" width="120" height="120" rx="14" fill="#f4f1ea" stroke="#15141f" stroke-width="5"/>
+      <text x="750.0" y="584" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="104" fill="#15141f">3</text></g>
+  <use href="#chiefSmirk" x="-70" y="960" width="400" height="700"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
