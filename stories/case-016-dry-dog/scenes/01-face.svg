@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#street" width="1080" height="1920"/>
+  <circle cx="300" cy="640" r="380" fill="#ffc870" opacity="0.25" filter="url(#blur)"/>
+  <use href="#headB" x="-430" y="80" width="1940" height="2037"/>
+  <ellipse cx="420" cy="760" rx="560" ry="640" fill="url(#lamp)" opacity="0.3"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

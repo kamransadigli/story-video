@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#street" width="1080" height="1920"/>
+<use href="#figA" x="-7" y="533" width="173" height="520"/>
+<path d="M130.26666666666665 819.0 C165 1002.5 165 1002.5 200.0 962.5" fill="none" stroke="#c8102e" stroke-width="6"/>
+<use href="#dogA" x="140" y="895" width="200" height="150"/>
+<use href="#figB" x="283" y="533" width="173" height="520"/>
+<path d="M420.26666666666665 819.0 C454 1006.375 454 1006.375 487.0 966.375" fill="none" stroke="#c8102e" stroke-width="6"/>
+<use href="#dogB" x="430" y="902" width="190" height="142"/>
+<use href="#figC" x="563" y="533" width="173" height="520"/>
+<path d="M700.2666666666667 819.0 C734 1006.375 734 1006.375 767.0 966.375" fill="none" stroke="#c8102e" stroke-width="6"/>
+<use href="#dogC" x="710" y="902" width="190" height="142"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

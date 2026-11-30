@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#street" width="1080" height="1920"/>
+  <use href="#figC" x="100" y="182" width="300" height="900"/>
+  <path d="M337.0 677.5 C458 921.75 458 921.75 578.0 881.75" fill="none" stroke="#c8102e" stroke-width="6"/>
+  <use href="#dogC" x="440" y="726" width="460" height="345"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
