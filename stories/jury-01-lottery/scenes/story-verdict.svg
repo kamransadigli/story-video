@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#2a2030"/>
+  <ellipse cx="540" cy="900" rx="700" ry="700" fill="url(#lamp)" opacity="0.4"/>
+  <text x="540" y="350" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">JURY #1: YOUR VERDICT ⚖️</text>
+  <text x="540" y="430" text-anchor="middle" font-family="Oswald" font-weight="400" font-size="44" fill="#e6d8c4">She kept the $1,000,000 ticket from their trash.</text>
+  <svg x="390" y="470" width="300" height="300" viewBox="0 0 400 420"><use href="#cleanerHead" width="400" height="420"/></svg>
+  <rect x="80" y="840" width="920" height="170" rx="85" fill="#d22832" stroke="#15141f" stroke-width="8"/>
+  <text x="540" y="950" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="84" fill="#ffffff">GUILTY  __%</text>
+  <rect x="80" y="1060" width="920" height="170" rx="85" fill="#289646" stroke="#15141f" stroke-width="8"/>
+  <text x="540" y="1170" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="84" fill="#ffffff">NOT GUILTY  __%</text>
+  <text x="540" y="1330" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="48" fill="#ffd640">Thank you, jury 👏 Case closed.</text>
+  <text x="540" y="1585" text-anchor="middle" font-family="Oswald" font-weight="400" font-size="44" fill="#e6d8c4">New case every day ⚖️</text>
+</svg>

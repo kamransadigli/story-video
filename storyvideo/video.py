@@ -471,6 +471,22 @@ def _frame(i):
     for o in s.get("overlays", []):
         if not (o.get("start", 0) <= st < o.get("end", 1e9)):
             continue
+        if o.get("type") == "button":  # big rounded button with centred text
+            key = ("btn", o["text"], o.get("w", 400), o.get("h", 130), tuple(o.get("bg", (200, 30, 50))))
+            if key not in _cache:
+                bw, bh = o.get("w", 400), o.get("h", 130)
+                b = Image.new("RGBA", (bw + 16, bh + 22), (0, 0, 0, 0))
+                bd = ImageDraw.Draw(b)
+                bd.rounded_rectangle((8, 14, bw + 8, bh + 14), radius=bh // 2, fill=(0, 0, 0, 110))
+                bd.rounded_rectangle((8, 6, bw + 8, bh + 6), radius=bh // 2, fill=tuple(o.get("bg", (200, 30, 50))), outline=INK, width=8)
+                t_img = text_image(o["text"], o.get("size", 58), (255, 255, 255), max_w=bw - 30)
+                b.alpha_composite(t_img, (int(8 + bw / 2 - t_img.width / 2), int(6 + bh / 2 - t_img.height / 2)))
+                _cache[key] = b
+            im = _cache[key]
+            if o.get("pop", True):
+                im = _pop(im, st - o.get("start", 0))
+            _place(frame, im, o.get("x", cx), o["y"])
+            continue
         if o.get("type") == "circle":  # red circle that draws itself (shot-relative start, "draw" seconds)
             prog = min(1.0, (st - o.get("start", 0)) / o.get("draw", 0.45))
             rx, ry, wdt = o.get("rx", 150), o.get("ry", 100), o.get("width", 14)

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#office" width="1080" height="1920"/>
+  <use href="#richMan" x="40" y="520" width="440" height="770"/>
+  <use href="#richWoman" x="440" y="540" width="420" height="735"/>
+  <path d="M140 900 C220 800 300 760 400 740" fill="none" stroke="#15141f" stroke-width="60" stroke-linecap="round"/><path d="M140 900 C220 800 300 760 400 740" fill="none" stroke="#2a2a36" stroke-width="50" stroke-linecap="round"/>
+  <path d="M400 740 L470 724" stroke="#15141f" stroke-width="22" stroke-linecap="round"/><path d="M400 740 L468 725" stroke="#f0c49b" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="396" cy="742" r="26" fill="#f0c49b" stroke="#15141f" stroke-width="4"/>
+  <rect x="0" y="1180" width="1080" height="100" fill="#7a4a2a" stroke="#15141f" stroke-width="6"/>
+  <g transform="translate(620 1110) rotate(6)"><rect width="200" height="80" fill="#f4f1ea" stroke="#15141f" stroke-width="4"/><text x="100" y="52" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="32" fill="#c8102e">LAWSUIT</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

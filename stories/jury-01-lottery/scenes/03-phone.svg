@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#kitchen" width="1080" height="1920"/>
+  <rect width="1080" height="1920" fill="#fff6dc" opacity="0.3"/>
+  <g transform="translate(92 56) scale(0.8) rotate(-4 460 840)">
+    <rect x="200" y="380" width="520" height="900" rx="60" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+    <rect x="230" y="430" width="460" height="800" rx="30" fill="#fbf7ef"/>
+    <text x="460" y="510" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#2a3e60">WINNING NUMBERS</text>
+    <g font-family="Oswald" font-weight="700" font-size="46" text-anchor="middle">
+      <circle cx="280" cy="590" r="32" fill="#ffd640" stroke="#15141f" stroke-width="4"/><text x="280" y="606" fill="#15141f">07</text><circle cx="352" cy="590" r="32" fill="#ffd640" stroke="#15141f" stroke-width="4"/><text x="352" y="606" fill="#15141f">13</text><circle cx="424" cy="590" r="32" fill="#ffd640" stroke="#15141f" stroke-width="4"/><text x="424" y="606" fill="#15141f">22</text><circle cx="496" cy="590" r="32" fill="#ffd640" stroke="#15141f" stroke-width="4"/><text x="496" y="606" fill="#15141f">31</text><circle cx="568" cy="590" r="32" fill="#ffd640" stroke="#15141f" stroke-width="4"/><text x="568" y="606" fill="#15141f">38</text><circle cx="640" cy="590" r="32" fill="#ffd640" stroke="#15141f" stroke-width="4"/><text x="640" y="606" fill="#15141f">42</text>
+    </g>
+    <g transform="translate(260 660)"><use href="#ticket" width="400" height="218"/></g>
+    <g fill="#2a9a4a" font-family="Oswald" font-weight="700" font-size="40"><text x="285" y="920" text-anchor="middle">✓</text><text x="357" y="920" text-anchor="middle">✓</text><text x="429" y="920" text-anchor="middle">✓</text><text x="501" y="920" text-anchor="middle">✓</text><text x="573" y="920" text-anchor="middle">✓</text><text x="645" y="920" text-anchor="middle">✓</text></g>
+    <text x="460" y="1050" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="96" fill="#2a9a4a">$1,000,000</text>
+    <text x="460" y="1120" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#c8102e">JACKPOT WINNER</text>
+  </g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

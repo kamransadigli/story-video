@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#kitchen" width="1080" height="1920"/>
+  <use href="#cleanerBust" x="40" y="420" width="560" height="980"/>
+  <!-- trash bin -->
+  <path d="M600 760 L880 760 L850 1100 L630 1100 Z" fill="#9aa3a8" stroke="#15141f" stroke-width="6"/>
+  <rect x="580" y="730" width="320" height="40" rx="10" fill="#7a848e" stroke="#15141f" stroke-width="5"/>
+  <g fill="#e8e0cc" stroke="#15141f" stroke-width="3"><path d="M640 730 C660 690 700 700 700 730 Z"/><path d="M780 730 C800 700 840 700 840 730 Z"/></g>
+  <!-- arm reaching in, ticket lifted and glowing -->
+  <path d="M400 760 C500 720 580 660 650 600" fill="none" stroke="#15141f" stroke-width="56" stroke-linecap="round"/><path d="M400 760 C500 720 580 660 650 600" fill="none" stroke="#8ec4e0" stroke-width="46" stroke-linecap="round"/>
+  <circle cx="660" cy="590" r="26" fill="#c98f66" stroke="#15141f" stroke-width="4"/>
+  <circle cx="700" cy="560" r="160" fill="#ffe14a" opacity="0.45" filter="url(#blur)"/>
+  <g transform="translate(660 500) rotate(-10)"><use href="#ticket" width="200" height="109"/></g>
+  <g stroke="#ffd640" stroke-width="8" stroke-linecap="round"><path d="M760 440 L790 400 M840 500 L890 480 M640 450 L620 410"/></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

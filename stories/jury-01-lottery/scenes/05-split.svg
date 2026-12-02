@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f4ecdc"/>
+  <rect x="20" y="300" width="440" height="900" rx="30" fill="#f6b4b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="300" width="440" height="900" rx="30" fill="#b8e4b4" stroke="#15141f" stroke-width="6"/>
+  <clipPath id="cl"><rect x="20" y="300" width="440" height="900" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="300" width="440" height="900" rx="30"/></clipPath>
+  <g clip-path="url(#cl)"><use href="#richWoman" x="160" y="560" width="340" height="595"/><use href="#richMan" x="-40" y="560" width="360" height="630"/></g>
+  <g clip-path="url(#cr)"><use href="#cleanerBust" x="498" y="560" width="400" height="700"/></g>
+  <text x="469" y="760" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
