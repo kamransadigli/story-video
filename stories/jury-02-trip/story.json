@@ -1,0 +1,589 @@
+{
+  "title": "Jury #2: The Canceled Trip",
+  "voice": "am_michael",
+  "speed": 1.26,
+  "music": "noir",
+  "music_volume": 0.55,
+  "ambience": "museum",
+  "ambience_volume": 0.06,
+  "chatter": true,
+  "chatter_volume": 0.03,
+  "fade": false,
+  "vignette": 60,
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.05,
+      "text": "She canceled her friends' trip.",
+      "caption_y": 1240
+    },
+    {
+      "at": 1.45,
+      "text": "She paid two thousand dollars for their tickets. Three months later… nobody had paid her back.",
+      "say": "She paid two thousand dollars for their tickets. Three months later... nobody had paid her back.",
+      "caption_y": 1250
+    },
+    {
+      "at": 6.45,
+      "text": "So the night before, she canceled their tickets.",
+      "caption_y": 1250
+    },
+    {
+      "at": 8.8,
+      "text": "They never paid… but they were her best friends.",
+      "say": "They never paid... but they were her best friends.",
+      "caption_y": 1250
+    },
+    {
+      "at": 11.15,
+      "text": "You're the jury. Guilty, or not guilty? Send this to the friend who still owes you money.",
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 2.0,
+      "svg": "scenes/01-face.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.454,
+          0.42
+        ],
+        "c1": [
+          0.454,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE CANCELED HER",
+          "y": 300,
+          "size": 74,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "FRIENDS' TRIP",
+          "y": 395,
+          "size": 96,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "02",
+      "duration": 1.6,
+      "svg": "scenes/02-laptop.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.47
+        ]
+      },
+      "punch": false,
+      "fx": [
+        "sway"
+      ],
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "She paid $2,000 for all 4",
+          "y": 300,
+          "size": 60,
+          "max_w": 900
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "03",
+      "duration": 2.8,
+      "svg": "scenes/03-chat.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.42,
+          0.45
+        ],
+        "c1": [
+          0.42,
+          0.47
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "3 months. Nobody paid.",
+          "y": 300,
+          "size": 64,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.4
+        },
+        {
+          "text": "MAR",
+          "x": 840,
+          "y": 512,
+          "size": 34,
+          "color": [
+            255,
+            255,
+            255
+          ],
+          "pop": false,
+          "end": 0.9
+        },
+        {
+          "text": "APR",
+          "x": 840,
+          "y": 512,
+          "size": 34,
+          "color": [
+            255,
+            255,
+            255
+          ],
+          "pop": false,
+          "start": 0.9,
+          "end": 1.8
+        },
+        {
+          "text": "MAY",
+          "x": 840,
+          "y": 512,
+          "size": 34,
+          "color": [
+            255,
+            255,
+            255
+          ],
+          "pop": false,
+          "start": 1.8
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.1
+        },
+        {
+          "name": "pop",
+          "at": 0.6
+        },
+        {
+          "name": "pop",
+          "at": 1.1
+        }
+      ]
+    },
+    {
+      "id": "04a",
+      "duration": 0.9,
+      "svg": "scenes/04a-cancel.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.44,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "So she canceled their tickets",
+          "y": 300,
+          "size": 56,
+          "max_w": 900
+        },
+        {
+          "text": "CANCELLED ✕",
+          "x": 590,
+          "y": 650,
+          "size": 40,
+          "color": [
+            220,
+            40,
+            50
+          ],
+          "start": 0.1
+        },
+        {
+          "text": "CANCELLED ✕",
+          "x": 590,
+          "y": 830,
+          "size": 40,
+          "color": [
+            220,
+            40,
+            50
+          ],
+          "start": 0.35
+        },
+        {
+          "text": "CANCELLED ✕",
+          "x": 590,
+          "y": 1010,
+          "size": 40,
+          "color": [
+            220,
+            40,
+            50
+          ],
+          "start": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "click",
+          "at": 0.1
+        },
+        {
+          "name": "click",
+          "at": 0.35
+        },
+        {
+          "name": "click",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "id": "04b",
+      "duration": 0.75,
+      "svg": "scenes/04b-airport.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "04c",
+      "duration": 0.65,
+      "svg": "scenes/04c-plane.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.48,
+          0.45
+        ],
+        "c1": [
+          0.5,
+          0.45
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "05",
+      "duration": 2.45,
+      "svg": "scenes/05-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "THEY NEVER",
+          "x": 240,
+          "y": 390,
+          "size": 60
+        },
+        {
+          "text": "PAID",
+          "x": 240,
+          "y": 460,
+          "size": 74,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        },
+        {
+          "text": "SHE RUINED",
+          "x": 698,
+          "y": 390,
+          "size": 60
+        },
+        {
+          "text": "THE TRIP",
+          "x": 698,
+          "y": 460,
+          "size": 70,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "start": 0.9
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "06",
+      "duration": 4.8,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.05,
+        "z1": 1.0,
+        "c0": [
+          0.454,
+          0.42
+        ],
+        "c1": [
+          0.454,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #2",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 4.5
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "start": 0.15,
+          "end": 4.5
+        },
+        {
+          "text": "New case every day ⚖️ Follow",
+          "y": 425,
+          "size": 38,
+          "start": 0.3,
+          "end": 4.5
+        },
+        {
+          "text": "Comment GUILTY or NOT GUILTY 👇",
+          "y": 500,
+          "size": 44,
+          "start": 1.2,
+          "end": 4.5
+        },
+        {
+          "text": "Send this to the friend",
+          "y": 570,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 2.2,
+          "end": 4.5
+        },
+        {
+          "text": "who still owes you 😭",
+          "y": 635,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 2.2,
+          "end": 4.5
+        },
+        {
+          "text": "SHE CANCELED HER",
+          "y": 300,
+          "size": 74,
+          "max_w": 900,
+          "pop": false,
+          "start": 4.5
+        },
+        {
+          "text": "FRIENDS' TRIP",
+          "y": 395,
+          "size": 96,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 4.5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.0
+        },
+        {
+          "name": "hit",
+          "at": 0.05
+        }
+      ]
+    }
+  ]
+}

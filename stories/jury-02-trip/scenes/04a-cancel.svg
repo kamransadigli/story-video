@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#apartment" width="1080" height="1920"/>
+  <rect width="1080" height="1920" fill="#fff6dc" opacity="0.4"/>
+  <rect x="140" y="420" width="640" height="800" rx="56" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+  <rect x="166" y="450" width="588" height="740" rx="34" fill="#f4f6fa"/>
+  <text x="460" y="530" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="42" fill="#14141a">MY BOOKINGS · 11:58 PM</text>
+  <rect x="200" y="580" width="520" height="140" rx="18" fill="#ffffff" stroke="#15141f" stroke-width="4"/><text x="230" y="640" font-family="Oswald" font-weight="700" font-size="40" fill="#2a3e60">✈️ PRIYA</text><text x="230" y="690" font-family="Inter, sans-serif" font-size="30" fill="#7a7e86">Passenger ticket</text><rect x="200" y="760" width="520" height="140" rx="18" fill="#ffffff" stroke="#15141f" stroke-width="4"/><text x="230" y="820" font-family="Oswald" font-weight="700" font-size="40" fill="#2a3e60">✈️ SAM</text><text x="230" y="870" font-family="Inter, sans-serif" font-size="30" fill="#7a7e86">Passenger ticket</text><rect x="200" y="940" width="520" height="140" rx="18" fill="#ffffff" stroke="#15141f" stroke-width="4"/><text x="230" y="1000" font-family="Oswald" font-weight="700" font-size="40" fill="#2a3e60">✈️ JAY</text><text x="230" y="1050" font-family="Inter, sans-serif" font-size="30" fill="#7a7e86">Passenger ticket</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

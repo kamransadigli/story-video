@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#apartment" width="1080" height="1920"/>
+  <rect width="1080" height="1920" fill="#fff6dc" opacity="0.4"/>
+  <rect x="70" y="440" width="680" height="760" rx="56" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+  <rect x="96" y="470" width="628" height="700" rx="34" fill="#f4f6fa"/>
+  <rect x="96" y="470" width="628" height="96" rx="34" fill="#ffffff"/>
+  <text x="410" y="532" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#14141a">BALI GANG 🌴 (4)</text>
+  <rect x="150" y="610" width="550" height="96" rx="44" fill="#2f7cf6"/><text x="184" y="673" font-family="Inter, sans-serif" font-weight="600" font-size="40" fill="#ffffff">hey can u pay me back?</text>
+  <text x="696" y="738" text-anchor="end" font-family="Inter, sans-serif" font-size="28" fill="#7a7e86">Seen by 3</text>
+  <rect x="120" y="770" width="360" height="96" rx="44" fill="#e6e7ed"/><text x="154" y="833" font-family="Inter, sans-serif" font-weight="600" font-size="46" fill="#14141a">next week 🙏</text>
+  <rect x="120" y="900" width="240" height="96" rx="44" fill="#e6e7ed"/><text x="154" y="963" font-family="Inter, sans-serif" font-weight="600" font-size="46" fill="#14141a">soon!!</text>
+  <text x="410" y="1100" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" fill="#9a9ea6">· · ·  no reply  · · ·</text>
+  <!-- calendar -->
+  <g transform="translate(770 470) rotate(6) scale(0.7)"><rect width="200" height="220" rx="14" fill="#ffffff" stroke="#15141f" stroke-width="5"/><rect width="200" height="60" rx="12" fill="#d22832"/>
+  <g stroke="#cfd6de" stroke-width="3"><line x1="20" y1="110" x2="180" y2="110"/><line x1="20" y1="150" x2="180" y2="150"/><line x1="20" y1="190" x2="180" y2="190"/></g></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

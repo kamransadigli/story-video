@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#apartment" width="1080" height="1920"/>
+  <use href="#f1Happy" x="-20" y="560" width="300" height="525"/>
+  <use href="#f2Happy" x="210" y="520" width="300" height="525"/>
+  <use href="#herHappy" x="440" y="540" width="300" height="525"/>
+  <use href="#f3Happy" x="660" y="580" width="280" height="490"/>
+  <rect x="0" y="1000" width="1080" height="260" fill="#8a5a34" stroke="#15141f" stroke-width="5"/>
+  <!-- laptop with Bali beach + PAID -->
+  <path d="M260 1010 L700 1010 L720 1040 L240 1040 Z" fill="#9aa3a8" stroke="#15141f" stroke-width="5"/>
+  <rect x="280" y="720" width="400" height="290" rx="14" fill="#2a2a32" stroke="#15141f" stroke-width="6"/>
+  <rect x="298" y="738" width="364" height="254" fill="#8fd0f4"/>
+  <rect x="298" y="880" width="364" height="112" fill="#f2dca8"/><path d="M298 860 L662 850 L662 880 L298 880 Z" fill="#3aa0c8"/>
+  <g transform="translate(560 800)"><rect x="-4" y="0" width="8" height="90" fill="#5a3a24"/><path d="M0 0 C-40 -10 -60 10 -70 20 M0 0 C40 -10 60 10 70 20 M0 0 C-20 -30 -40 -30 -56 -20 M0 0 C20 -30 40 -30 56 -20" stroke="#2f8a3a" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="320" y="900" width="200" height="70" rx="10" fill="#2a9a4a" stroke="#15141f" stroke-width="4"/>
+  <text x="420" y="948" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">PAID ✓</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

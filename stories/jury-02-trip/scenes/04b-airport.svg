@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#airport" width="1080" height="1920"/>
+  <use href="#f1Shock" x="0" y="620" width="320" height="560"/>
+  <use href="#f2Shock" x="290" y="600" width="320" height="560"/>
+  <use href="#f3Shock" x="580" y="630" width="300" height="525"/>
+  <g transform="translate(150 980) rotate(-8)"><rect width="70" height="120" rx="10" fill="#1a1a22" stroke="#15141f" stroke-width="4"/><rect x="8" y="12" width="54" height="96" fill="#d22832"/></g><g transform="translate(440 980) rotate(-8)"><rect width="70" height="120" rx="10" fill="#1a1a22" stroke="#15141f" stroke-width="4"/><rect x="8" y="12" width="54" height="96" fill="#d22832"/></g><g transform="translate(720 980) rotate(-8)"><rect width="70" height="120" rx="10" fill="#1a1a22" stroke="#15141f" stroke-width="4"/><rect x="8" y="12" width="54" height="96" fill="#d22832"/></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
