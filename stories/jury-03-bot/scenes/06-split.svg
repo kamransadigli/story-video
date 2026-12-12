@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f4ecdc"/>
+  <clipPath id="cl"><rect x="20" y="300" width="440" height="900" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="300" width="440" height="900" rx="30"/></clipPath>
+  <rect x="20" y="300" width="440" height="900" rx="30" fill="#b8e4b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="300" width="440" height="900" rx="30" fill="#f6b4b4" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)"><circle cx="110" cy="620" r="120" fill="none" stroke="#fffbe8" stroke-width="30" opacity="0.9"/>
+    <use href="#crConf" x="50" y="560" width="380" height="665"/>
+    <g transform="translate(290 850) rotate(-8)"><use href="#miniPhone" width="140" height="248"/></g></g>
+  <g clip-path="url(#cr)"><rect x="478" y="300" width="440" height="900" fill="#fbe3a8" opacity="0.2"/>
+    <use href="#gpSad" x="520" y="600" width="360" height="630"/>
+    <rect x="478" y="1040" width="440" height="160" fill="#a86e3a" stroke="#15141f" stroke-width="5"/>
+    <path d="M820 1000 L860 1000 L856 1046 L824 1046 Z" fill="#ffffff" stroke="#15141f" stroke-width="4"/></g>
+  <text x="469" y="760" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

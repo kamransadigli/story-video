@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#kitchen2" width="1080" height="1920"/>
+  <use href="#gpSad" x="290" y="420" width="420" height="735"/>
+  <rect x="0" y="1100" width="1080" height="120" fill="#a86e3a" stroke="#15141f" stroke-width="5"/>
+  <g transform="translate(250 760)"><rect width="440" height="400" rx="40" fill="#1a1a22" stroke="#15141f" stroke-width="7"/><rect x="18" y="22" width="404" height="356" rx="24" fill="#f4f5f8"/>
+    <circle cx="220" cy="140" r="70" fill="#d8dae2"/><circle cx="220" cy="120" r="26" fill="#ffffff"/><path d="M176 186 C180 158 260 158 264 186" fill="#ffffff"/>
+    <text x="220" y="290" text-anchor="middle" font-family="Inter" font-weight="700" font-size="44" fill="#14141a">Account deleted</text>
+    <text x="220" y="340" text-anchor="middle" font-family="Inter" font-weight="400" font-size="30" fill="#7a7a86">@harold.m1943</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

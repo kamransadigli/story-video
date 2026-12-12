@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffe08a"/>
+  <g opacity="0.5" stroke="#ffb84a" stroke-width="60"><path d="M470 800 L1870.0 800.0"/><path d="M470 800 L1759.4853916040393 1345.1856792321107"/><path d="M470 800 L1445.3893930860315 1804.2985272593319"/><path d="M470 800 L977.3008562673431 2104.8547203541166"/><path d="M470 800 L429.12066877819564 2199.403044258107"/><path d="M470 800 L-112.60557116599932 2073.0163975559544"/><path d="M470 800 L-562.3512017577436 1745.6484527716113"/><path d="M470 800 L-849.1112769361214 1268.9834102182672"/><path d="M470 800 L-927.6126861126543 718.2761992013878"/><path d="M470 800 L-785.4617828678058 180.47137938720653"/><path d="M470 800 L-445.10106920905673 -259.5234934310995"/><path d="M470 800 L39.73398203021293 -532.2429034453223"/><path d="M470 800 L592.498576815225 -594.630452370177"/><path d="M470 800 L1125.9233398205279 -436.8365180082144"/><path d="M470 800 L1555.7922299143495 -83.77329302125031"/><path d="M470 800 L1814.2384013105122 408.8183025215038"/></g>
+  <rect x="190" y="430" width="560" height="860" rx="60" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+  <rect x="214" y="460" width="512" height="800" rx="40" fill="#f7d6e0"/>
+  <svg x="214" y="460" width="512" height="560" viewBox="250 500 600 660" preserveAspectRatio="xMidYMid slice"><use href="#room" width="1080" height="1920"/><use href="#crLaugh" x="330" y="560" width="420" height="735"/></svg>
+  <rect x="214" y="900" width="512" height="360" fill="#ffffff"/>
+  <text x="470" y="1210" text-anchor="middle" font-family="Inter" font-weight="700" font-size="40" fill="#5a5a66">views</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

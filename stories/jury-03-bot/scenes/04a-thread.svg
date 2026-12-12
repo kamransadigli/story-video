@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <g filter="url(#bgBlur)"><use href="#room" width="1080" height="1920"/><circle cx="160" cy="820" r="170" fill="none" stroke="#fffbe8" stroke-width="40"/><use href="#crLaugh" x="560" y="640" width="400" height="700"/></g>
+  <rect width="1080" height="1920" fill="#fff4e4" opacity="0.3"/>
+  <use href="#cPanel" x="60" y="420" width="840" height="560"/>
+  <rect x="62" y="620" width="836" height="358" fill="#ffffff" opacity="0.8"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

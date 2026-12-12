@@ -19,6 +19,9 @@ const css = [
   font("Typewriter", "special-elite-latin-400-normal.woff2"),
   font("Oswald", "oswald-latin-400-normal.woff2", 400),
   font("Oswald", "oswald-latin-700-normal.woff2", 700),
+  `@font-face{font-family:'Inter';src:url('${pathToFileURL(path.join(fontsDir, "Inter-SemiBold.otf"))}');font-weight:600;}`,
+  `@font-face{font-family:'Inter';src:url('${pathToFileURL(path.join(fontsDir, "Inter-Bold.otf"))}');font-weight:700;}`,
+  `@font-face{font-family:'Inter';src:url('${pathToFileURL(path.join(fontsDir, "Inter-Regular.otf"))}');font-weight:400;}`,
   "html,body{margin:0;padding:0;background:#000;overflow:hidden}",
   "svg.scene{display:block;width:1080px;height:1920px}",
 ].join("\n");

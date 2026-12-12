@@ -1,0 +1,910 @@
+{
+  "title": "Jury #3: The Bot",
+  "voice": "am_michael",
+  "speed": 1.28,
+  "music_sections": [
+    {
+      "track": "playful",
+      "from": 0,
+      "to": 6.6,
+      "fade_out": 0.08
+    },
+    {
+      "track": "piano",
+      "from": 7.2,
+      "to": 17.0,
+      "fade_in": 0.6,
+      "gain": 0.9
+    }
+  ],
+  "music_volume": 0.5,
+  "fade": false,
+  "vignette": 50,
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.05,
+      "text": "Everyone thought he was a bot.",
+      "caption_y": 1250
+    },
+    {
+      "at": 1.45,
+      "text": "Same comment, three times, every video.",
+      "caption_y": 1250
+    },
+    {
+      "at": 3.66,
+      "text": "So she made fun of him, and it got five million views.",
+      "caption_y": 1250
+    },
+    {
+      "at": 6.7,
+      "text": "Then his grandson replied. He was eighty-one. He thought his comments didn't send.",
+      "speed": 1.24,
+      "caption_y": 1250
+    },
+    {
+      "at": 10.95,
+      "text": "He deleted his account.",
+      "speed": 1.18,
+      "caption_y": 1250
+    },
+    {
+      "at": 12.3,
+      "text": "You're the jury. Guilty, or not guilty? Send this to the friend who comments three times.",
+      "speed": 1.32,
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 2.0,
+      "svg": "scenes/01-comments.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.444,
+          0.42
+        ],
+        "c1": [
+          0.444,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "EVERYONE THOUGHT",
+          "y": 300,
+          "size": 74,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "HE WAS A BOT",
+          "y": 400,
+          "size": 100,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.05
+        },
+        {
+          "name": "pop",
+          "at": 0.3
+        },
+        {
+          "name": "pop",
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 2.9,
+      "svg": "scenes/02-creator.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.43,
+          0.46
+        ]
+      },
+      "punch": false,
+      "fx": [
+        "sway"
+      ],
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "So she made fun of him",
+          "y": 300,
+          "size": 64,
+          "max_w": 900,
+          "start": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "swoosh",
+          "at": 0
+        },
+        {
+          "name": "pop",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "duration": 1.7,
+      "svg": "scenes/03-views.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.08,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.44,
+          0.45
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "5 million views",
+          "y": 300,
+          "size": 76,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 0.9
+        },
+        {
+          "text": "👁 1.2K",
+          "y": 1080,
+          "size": 100,
+          "color": [
+            30,
+            30,
+            40
+          ],
+          "stroke": 0,
+          "pop": false,
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "👁 48K",
+          "y": 1080,
+          "size": 100,
+          "color": [
+            30,
+            30,
+            40
+          ],
+          "stroke": 0,
+          "pop": false,
+          "start": 0.22,
+          "end": 0.44
+        },
+        {
+          "text": "👁 760K",
+          "y": 1080,
+          "size": 100,
+          "color": [
+            30,
+            30,
+            40
+          ],
+          "stroke": 0,
+          "pop": false,
+          "start": 0.44,
+          "end": 0.66
+        },
+        {
+          "text": "👁 2.3M",
+          "y": 1080,
+          "size": 100,
+          "color": [
+            30,
+            30,
+            40
+          ],
+          "stroke": 0,
+          "pop": false,
+          "start": 0.66,
+          "end": 0.88
+        },
+        {
+          "text": "👁 5M",
+          "y": 1080,
+          "size": 120,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 0.88
+        },
+        {
+          "text": "😂",
+          "x": 150,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 0.15,
+          "end": 1.45
+        },
+        {
+          "text": "😂",
+          "x": 820,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 0.3,
+          "end": 1.6
+        },
+        {
+          "text": "😂",
+          "x": 260,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 0.55,
+          "end": 1.85
+        },
+        {
+          "text": "😂",
+          "x": 700,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 0.7,
+          "end": 2.0
+        },
+        {
+          "text": "😂",
+          "x": 420,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 0.95,
+          "end": 2.25
+        },
+        {
+          "text": "😂",
+          "x": 880,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 1.1,
+          "end": 2.4000000000000004
+        },
+        {
+          "text": "😂",
+          "x": 180,
+          "y": 1150,
+          "size": 90,
+          "vy": -420,
+          "start": 1.25,
+          "end": 2.55
+        }
+      ],
+      "sfx": [
+        {
+          "name": "swoosh",
+          "at": 0
+        },
+        {
+          "name": "tick1",
+          "at": 0.0
+        },
+        {
+          "name": "tick1",
+          "at": 0.22
+        },
+        {
+          "name": "tick1",
+          "at": 0.44
+        },
+        {
+          "name": "tick1",
+          "at": 0.66
+        },
+        {
+          "name": "ding",
+          "at": 0.88
+        },
+        {
+          "name": "pop",
+          "at": 0.3
+        },
+        {
+          "name": "pop",
+          "at": 0.7
+        },
+        {
+          "name": "pop",
+          "at": 1.1
+        }
+      ]
+    },
+    {
+      "id": "04a",
+      "duration": 2.0,
+      "svg": "scenes/04a-thread.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.03,
+        "c0": [
+          0.444,
+          0.45
+        ],
+        "c1": [
+          0.444,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "card",
+          "user": "@sam.m_22",
+          "initial": "S",
+          "avatar": [
+            90,
+            130,
+            210
+          ],
+          "bg": [
+            255,
+            247,
+            214
+          ],
+          "border": [
+            240,
+            200,
+            90
+          ],
+          "w": 840,
+          "x": 480,
+          "size": 46,
+          "slide_dx": 900,
+          "lines": [
+            "@harold.m1943 is my grandpa.",
+            "He's 81."
+          ],
+          "y": 850,
+          "start": 0.15
+        },
+        {
+          "type": "card",
+          "user": "@sam.m_22",
+          "initial": "S",
+          "avatar": [
+            90,
+            130,
+            210
+          ],
+          "bg": [
+            255,
+            247,
+            214
+          ],
+          "border": [
+            240,
+            200,
+            90
+          ],
+          "w": 840,
+          "x": 480,
+          "size": 46,
+          "slide_dx": 900,
+          "lines": [
+            "He thought his comments",
+            "didn't send. 💔"
+          ],
+          "y": 1075,
+          "start": 0.85
+        },
+        {
+          "text": "It was his grandpa",
+          "y": 300,
+          "size": 72,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 0.4
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.15
+        },
+        {
+          "name": "pop",
+          "at": 0.85
+        }
+      ]
+    },
+    {
+      "id": "04b",
+      "duration": 2.3,
+      "svg": "scenes/04b-kitchen.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.42,
+          0.46
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "It was his grandpa",
+          "y": 300,
+          "size": 72,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "circle",
+          "x": 340,
+          "y": 823,
+          "rx": 136,
+          "ry": 70,
+          "width": 12,
+          "color": [
+            255,
+            60,
+            90
+          ],
+          "start": 0.5,
+          "draw": 0.22,
+          "end": 0.95
+        },
+        {
+          "type": "circle",
+          "x": 340,
+          "y": 823,
+          "rx": 136,
+          "ry": 70,
+          "width": 12,
+          "color": [
+            255,
+            60,
+            90
+          ],
+          "start": 1.05,
+          "draw": 0.22,
+          "end": 1.5
+        },
+        {
+          "type": "circle",
+          "x": 340,
+          "y": 823,
+          "rx": 136,
+          "ry": 70,
+          "width": 12,
+          "color": [
+            255,
+            60,
+            90
+          ],
+          "start": 1.6,
+          "draw": 0.22,
+          "end": 2.0500000000000003
+        },
+        {
+          "text": "×1",
+          "x": 600,
+          "y": 740,
+          "size": 80,
+          "color": [
+            255,
+            90,
+            110
+          ],
+          "start": 0.5,
+          "end": 1.05
+        },
+        {
+          "text": "×2",
+          "x": 600,
+          "y": 740,
+          "size": 80,
+          "color": [
+            255,
+            90,
+            110
+          ],
+          "start": 1.05,
+          "end": 1.6
+        },
+        {
+          "text": "×3",
+          "x": 600,
+          "y": 740,
+          "size": 80,
+          "color": [
+            255,
+            90,
+            110
+          ],
+          "start": 1.6,
+          "end": 2.1500000000000004
+        }
+      ],
+      "sfx": [
+        {
+          "name": "click",
+          "at": 0.5
+        },
+        {
+          "name": "click",
+          "at": 1.05
+        },
+        {
+          "name": "click",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 1.0,
+      "svg": "scenes/05-deleted.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.48
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "He deleted his account",
+          "y": 300,
+          "size": 64,
+          "max_w": 900
+        }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "06",
+      "duration": 1.6,
+      "svg": "scenes/06-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "IT LOOKED",
+          "x": 240,
+          "y": 390,
+          "size": 60
+        },
+        {
+          "text": "LIKE A BOT",
+          "x": 240,
+          "y": 460,
+          "size": 62,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        },
+        {
+          "text": "SHE",
+          "x": 698,
+          "y": 370,
+          "size": 54,
+          "start": 0.15
+        },
+        {
+          "text": "HUMILIATED",
+          "x": 698,
+          "y": 432,
+          "size": 52,
+          "max_w": 460,
+          "start": 0.15
+        },
+        {
+          "text": "HIM",
+          "x": 698,
+          "y": 500,
+          "size": 70,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "start": 0.15
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "hit",
+          "at": 0.4
+        },
+        {
+          "name": "hit",
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "duration": 3.5,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.05,
+        "z1": 1.0,
+        "c0": [
+          0.444,
+          0.42
+        ],
+        "c1": [
+          0.444,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 120,
+          "end": 3.2
+        },
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 3.2
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "start": 0.15,
+          "end": 3.2
+        },
+        {
+          "text": "New case every day ⚖️ Follow",
+          "y": 425,
+          "size": 38,
+          "start": 0.3,
+          "end": 3.2
+        },
+        {
+          "text": "Comment GUILTY or NOT GUILTY 👇",
+          "y": 500,
+          "size": 44,
+          "start": 0.6,
+          "end": 3.2
+        },
+        {
+          "text": "Send this to the friend",
+          "y": 575,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.3,
+          "end": 3.2
+        },
+        {
+          "text": "who comments 3 times 😭",
+          "y": 640,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.3,
+          "end": 3.2
+        },
+        {
+          "text": "EVERYONE THOUGHT",
+          "y": 300,
+          "size": 74,
+          "max_w": 900,
+          "pop": false,
+          "start": 3.2
+        },
+        {
+          "text": "HE WAS A BOT",
+          "y": 400,
+          "size": 100,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 3.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 0.15
+        }
+      ]
+    }
+  ]
+}

@@ -567,6 +567,83 @@ def music_noir(dur, bpm=84):
     return out * fade
 
 
+def _pluck(f, dur, decay=7.0, harm=((1, 1.0), (2, 0.25), (4, 0.12))):
+    t = np.arange(int(dur * SR)) / SR
+    return sum(a * np.sin(2 * np.pi * f * h * t) for h, a in harm) * np.exp(-t * decay) * np.minimum(1, t / 0.004)
+
+
+def music_playful(dur, bpm=116):
+    """Bright, bouncy major-key bed: marimba-ish plucks, round bass, soft claps."""
+    n = int(dur * SR)
+    out = np.zeros(n + SR)
+    beat = 60.0 / bpm
+    chords = [(60, 64, 67), (55, 59, 62), (57, 60, 64), (53, 57, 60)]  # C G Am F
+    mel = [72, 76, 79, 76, 74, 71, 74, 79, 72, 76, 81, 76, 77, 76, 74, 72]
+    r = np.random.default_rng(3)
+    for i in range(int(dur / (beat / 2)) + 1):
+        a = int(i * beat / 2 * SR)
+        if a >= n:
+            break
+        ch = chords[(i // 8) % 4]
+        note = mel[i % 16]
+        if i % 16 in (3, 11):
+            note = None
+        if note:
+            x = _pluck(_note(note), 0.4, 9) * 0.16
+            out[a:a + len(x)] += x
+        if i % 2 == 0:  # bass on beats
+            x = _pluck(_note(ch[0] - 24), 0.45, 5, ((1, 1.0), (2, 0.3))) * 0.3
+            out[a:a + len(x)] += x
+        if i % 4 == 2:  # off-beat chord stab
+            for m in ch:
+                x = _pluck(_note(m), 0.25, 14) * 0.06
+                out[a:a + len(x)] += x
+        if i % 4 == 2 or i % 8 == 6:  # clap
+            cl = int(0.12 * SR)
+            x = _bp(r.standard_normal(cl), 900, 3500) * np.exp(-np.arange(cl) / SR * 35) * 0.12
+            out[a:a + cl] += x
+        hl = int(0.04 * SR)  # hat on every eighth
+        out[a:a + hl] += _hp(r.standard_normal(hl), 6000) * np.exp(-np.arange(hl) / SR * 90) * 0.04
+    return out[:n]
+
+
+def music_piano(dur, bpm=66):
+    """Soft, sad piano: slow broken chords (Am F C G) with a gentle top note."""
+    n = int(dur * SR)
+    out = np.zeros(n + 4 * SR)
+    beat = 60.0 / bpm
+    chords = [(45, 57, 60, 64), (41, 57, 60, 65), (48, 55, 60, 64), (43, 55, 59, 62)]
+    top = [76, 77, 76, 74]
+    harm = ((1, 1.0), (2, 0.45), (3, 0.18), (4, 0.08), (5, 0.04))
+    for bar in range(int(dur / (4 * beat)) + 1):
+        ch = chords[bar % 4]
+        for k, m in enumerate(ch + (ch[2],)):
+            a = int((bar * 4 * beat + k * beat * 0.75) * SR)
+            if a >= n:
+                break
+            x = _pluck(_note(m), 3.0, 1.6, harm) * (0.22 if k == 0 else 0.13)
+            out[a:a + len(x)] += x
+        a = int((bar * 4 * beat + 2 * beat) * SR)
+        if a < n:
+            x = _pluck(_note(top[bar % 4]), 3.0, 1.4, harm) * 0.12
+            out[a:a + len(x)] += x
+    return _lp(out[:n], 3500)
+
+
+def music_sections(total, sections):
+    """[{"track": "playful"|"piano"|"noir", "from": s, "to": s}] -> one bed; gaps are silence."""
+    makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir}
+    bed = np.zeros(int(total * SR))
+    for sec in sections:
+        a, b = int(sec["from"] * SR), int(min(total, sec.get("to", total)) * SR)
+        x = _norm(makers[sec["track"]](max((b - a) / SR, 0.1) + 0.01), 0.5)[: b - a] * sec.get("gain", 1.0)
+        fi, fo = int(sec.get("fade_in", 0.03) * SR), int(sec.get("fade_out", 0.12) * SR)
+        x[:fi] *= np.linspace(0, 1, fi)
+        x[-fo:] *= np.linspace(1, 0, fo)
+        bed[a:a + len(x)] += x
+    return bed
+
+
 def resample(x, sr):
     if sr == SR:
         return x.astype(np.float64)
@@ -602,7 +679,7 @@ def make_babble(clips, total, seed=11):
 
 
 def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience=None, fades=True,
-        babble=None, babble_volume=0.05, ambience_volume=0.16, drone_mute=None, extra=None):
+        babble=None, babble_volume=0.05, ambience_volume=0.16, drone_mute=None, extra=None, sections=None):
     """voice_clips: [(start_s, samples, sr)]; sfx_events: [(start_s, name)]. Returns stereo float32."""
     n = int(total * SR)
     voice = np.zeros(n)
@@ -626,7 +703,10 @@ def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience
     env = _lp(np.abs(voice), 8)
     env = np.clip(env / (np.max(env) or 1) * 4, 0, 1)
     bed = np.zeros(n)
-    if music == "drone":
+    if sections:
+        bed[:] = music_sections(total, sections)
+        bed *= 1 - 0.35 * env
+    elif music == "drone":
         bed[:] = _norm(music_drone(total, mute=drone_mute), 0.5)[:n]
         bed *= 1 - 0.45 * env
     elif music:

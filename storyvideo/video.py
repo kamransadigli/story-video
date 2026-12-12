@@ -10,6 +10,7 @@ Per-shot options (all optional) used by the renderer:
   countdown   {"at": s, "from": 3, "step": 1.0, "x": 150, "y": 330}
   caption_y   vertical centre for captions in this shot
 """
+import json
 import math
 import re
 import subprocess
@@ -195,6 +196,57 @@ def text_image(text, size, color=(255, 255, 255), stroke=None, max_w=None):
     out = Image.alpha_composite(shadow, img)
     _cache[key] = out
     return out
+
+
+def comment_card(o):
+    """Generic comment row: avatar circle, @username, up to 2 lines of text, optional heart count."""
+    key = ("card", json.dumps(o, sort_keys=True, default=str))
+    if key in _cache:
+        return _cache[key]
+    fd = Path(__file__).resolve().parent.parent / "assets" / "fonts"
+    w = o.get("w", 860)
+    ts = o.get("size", 40)
+    f_user = ImageFont.truetype(str(fd / "Inter-Bold.otf"), int(ts * 0.85))
+    f_txt = ImageFont.truetype(str(fd / "Inter-SemiBold.otf"), ts)
+    lines = o.get("lines", [])
+    h = 40 + int(ts * 1.1) + len(lines) * int(ts * 1.3) + 30
+    img = Image.new("RGBA", (w + 24, h + 24), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((12, 20, w + 12, h + 20), radius=34, fill=(0, 0, 0, 70))
+    d.rounded_rectangle((12, 12, w + 12, h + 12), radius=34, fill=tuple(o.get("bg", (255, 255, 255))),
+                        outline=tuple(o.get("border", (220, 222, 230))), width=4)
+    av = 96
+    d.ellipse((40, 40, 40 + av, 40 + av), fill=tuple(o.get("avatar", (120, 140, 200))), outline=INK, width=3)
+    if o.get("initial"):
+        fi = ImageFont.truetype(str(fd / "Inter-Bold.otf"), 48)
+        d.text((40 + av / 2, 40 + av / 2), o["initial"], font=fi, fill=(255, 255, 255), anchor="mm")
+    tx = 40 + av + 28
+    d.text((tx, 40), o.get("user", ""), font=f_user, fill=(30, 30, 40))
+    if o.get("ago"):
+        uw = d.textlength(o["user"], font=f_user)
+        d.text((tx + uw + 16, 40), o["ago"], font=f_user, fill=(150, 150, 160))
+    y = 40 + int(ts * 1.1)
+    for ln in lines:
+        x = tx
+        for part in re.split(r"(\s+)", ln):
+            if not part:
+                continue
+            for ch_run in re.findall(r"[^\U0001F000-\U0001FFFF\u2600-\u27BF]+|[\U0001F000-\U0001FFFF\u2600-\u27BF]", part):
+                if _is_emoji(ch_run[0]):
+                    g = _emoji_glyph(ch_run[0], ts)
+                    img.alpha_composite(g, (int(x), int(y + ts * 0.62 - g.height / 2)))
+                    x += g.width + 4
+                elif ch_run != "\ufe0f":
+                    d.text((x, y), ch_run, font=f_txt, fill=(20, 20, 28))
+                    x += d.textlength(ch_run, font=f_txt)
+        y += int(ts * 1.3)
+    if o.get("likes"):
+        g = _emoji_glyph("❤", 44)
+        hx = w - 70
+        img.alpha_composite(g, (int(hx - g.width / 2), 44))
+        d.text((hx, 44 + g.height + 4), o["likes"], font=f_user, fill=(90, 90, 100), anchor="mt")
+    _cache[key] = img
+    return img
 
 
 def caption_image(words, active):
@@ -495,6 +547,16 @@ def _frame(i):
                                     fill=tuple(o.get("color", (255, 30, 60))), width=wdt)
             frame.alpha_composite(lay, (int(o["x"] - lay.width / 2), int(o["y"] - lay.height / 2)))
             continue
+        if o.get("type") == "dim":  # darken the picture so text on top reads clearly
+            frame.alpha_composite(Image.new("RGBA", (W, H), (12, 10, 18, o.get("alpha", 110))))
+            continue
+        if o.get("type") == "card":  # comment card (generic style) that can slide in
+            im = comment_card(o)
+            age = st - o.get("start", 0)
+            k = 1 - (1 - min(1.0, age / o.get("slide_t", 0.35))) ** 3
+            x = o.get("x", cx) + o.get("slide_dx", 0) * (1 - k)
+            frame.alpha_composite(im, (int(x - im.width / 2), int(o["y"] - im.height / 2)))
+            continue
         if o.get("type") == "label":
             im = label_image(o["text"], o.get("size", 190))
         else:
@@ -502,7 +564,8 @@ def _frame(i):
                             max_w=o.get("max_w"))
         if o.get("pop", True):
             im = _pop(im, st - o.get("start", 0))
-        _place(frame, im, o.get("x", cx), o["y"])
+        age = st - o.get("start", 0)  # optional drift (px/s), e.g. floating emoji reactions
+        _place(frame, im, o.get("x", cx) + o.get("vx", 0) * age, o["y"] + o.get("vy", 0) * age)
 
     cd = s.get("countdown")
     if cd and st >= cd["at"]:
