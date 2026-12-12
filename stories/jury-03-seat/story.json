@@ -530,7 +530,7 @@
         },
         {
           "text": "👁 12M views",
-          "y": 1045,
+          "y": 1005,
           "size": 62,
           "color": [
             255,
@@ -724,7 +724,7 @@
       "overlays": [
         {
           "type": "dim",
-          "alpha": 120,
+          "alpha": 95,
           "end": 3.5
         },
         {

@@ -5,7 +5,7 @@
   <rect x="214" y="460" width="512" height="800" rx="40" fill="#ffffff"/>
   <svg x="214" y="460" width="512" height="560" viewBox="100 540 620 680" preserveAspectRatio="xMidYMid slice"><use href="#cabin" width="1080" height="1920"/><use href="#seatBack" x="150" y="560" width="380" height="665"/><use href="#herArms" x="160" y="560" width="360" height="630"/></svg>
   <circle cx="470" cy="740" r="56" fill="#000000" opacity="0.45"/><path d="M452 712 L452 768 L500 740 Z" fill="#ffffff"/>
-  <text x="240" y="1140" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">She wouldn't give my son</text>
-  <text x="240" y="1178" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">her seat 😤</text>
+  <text x="240" y="1078" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">She wouldn't give my son</text>
+  <text x="240" y="1114" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">her seat 😤</text>
   <rect width="1080" height="1920" filter="url(#grit)"/>
 </svg>

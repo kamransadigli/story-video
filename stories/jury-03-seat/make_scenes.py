@@ -124,8 +124,8 @@ S.joinpath("03b-post.svg").write_text(svg(f'''  <rect width="1080" height="1920"
   <rect x="214" y="460" width="512" height="800" rx="40" fill="#ffffff"/>
   <svg x="214" y="460" width="512" height="560" viewBox="100 540 620 680" preserveAspectRatio="xMidYMid slice"><use href="#cabin" width="1080" height="1920"/><use href="#seatBack" x="150" y="560" width="380" height="665"/><use href="#herArms" x="160" y="560" width="360" height="630"/></svg>
   <circle cx="470" cy="740" r="56" fill="#000000" opacity="0.45"/><path d="M452 712 L452 768 L500 740 Z" fill="#ffffff"/>
-  <text x="240" y="1140" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">She wouldn't give my son</text>
-  <text x="240" y="1178" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">her seat 😤</text>'''))
+  <text x="240" y="1078" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">She wouldn't give my son</text>
+  <text x="240" y="1114" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">her seat 😤</text>'''))
 S.joinpath("04-split.svg").write_text(svg(f'''  <rect width="1080" height="1920" fill="#f4ecdc"/>
   <clipPath id="cl"><rect x="20" y="300" width="440" height="900" rx="30"/></clipPath>
   <clipPath id="cr"><rect x="478" y="300" width="440" height="900" rx="30"/></clipPath>
@@ -190,7 +190,7 @@ story = {
   {"id": "03a", "duration": 1.6, "svg": "scenes/03a-film.svg", "motion": {"z0": 1.0, "z1": 1.06, "c0": [0.47, 0.45], "c1": [0.48, 0.47]}, "punch": False,
    "overlays": top + [film], "sfx": [{"name": "shutter", "at": 0.35}], "flashes": [{"at": 0.35, "dur": 0.15}]},
   {"id": "03b", "duration": 2.4, "svg": "scenes/03b-post.svg", "motion": {"z0": 1.0, "z1": 1.07, "c0": [0.44, 0.45], "c1": [0.44, 0.45], "ease": "out"}, "punch": False,
-   "overlays": top + [dict(film, pop=False), dict(views, start=0.25), {"text": "👁 12M views", "y": 1045, "size": 62, "color": [255, 80, 80], "start": 0.25}]
+   "overlays": top + [dict(film, pop=False), dict(views, start=0.25), {"text": "👁 12M views", "y": 1005, "size": 62, "color": [255, 80, 80], "start": 0.25}]
      + [{"text": "😡", "x": x, "y": 1150, "size": 90, "vy": -380, "start": st, "end": st + 1.4} for x, st in emo],
    "sfx": [{"name": "swoosh", "at": 0}, {"name": "pop", "at": 0.25}, {"name": "pop", "at": 0.55}, {"name": "pop", "at": 0.85}, {"name": "pop", "at": 1.15}]},
   {"id": "04", "duration": 3.0, "svg": "scenes/04-split.svg", "motion": {"z0": 1.0, "z1": 1.04, "c0": [0.45, 0.45], "c1": [0.45, 0.45], "ease": "linear"}, "punch": False,
@@ -198,7 +198,7 @@ story = {
                 {"text": "HE WAS", "x": 698, "y": 390, "size": 64, "start": 1.0}, {"text": "JUST A KID", "x": 698, "y": 460, "size": 64, "color": [255, 90, 90], "max_w": 440, "start": 1.0}],
    "sfx": [{"name": "whoosh", "at": 0}, {"name": "cry", "at": 1.0}]},
   {"id": "05", "duration": 3.8, "image_of": "01", "motion": {"z0": 1.06, "z1": 1.0, "c0": [0.45, 0.45], "c1": [0.45, 0.45], "ease": "linear"}, "punch": False,
-   "overlays": [{"type": "dim", "alpha": 120, "end": 3.5}] + top
+   "overlays": [{"type": "dim", "alpha": 95, "end": 3.5}] + top
      + [{"type": "button", "text": "GUILTY", "x": 245, "y": 320, "w": 400, "h": 124, "bg": [210, 40, 50], "size": 58, "end": 3.5},
         {"type": "button", "text": "NOT GUILTY", "x": 695, "y": 320, "w": 400, "h": 124, "bg": [40, 150, 70], "size": 54, "start": 0.15, "end": 3.5},
         {"text": "New case every day ⚖️ Follow", "y": 425, "size": 38, "start": 0.3, "end": 3.5},
