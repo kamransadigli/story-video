@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <g filter="url(#bgBlur)"><use href="#cabin" width="1080" height="1920"/><use href="#herArms" x="300" y="500" width="400" height="700"/></g>
+  <rect width="1080" height="1920" fill="#fff6e4" opacity="0.25"/>
+  <g transform="translate(90 580) rotate(-4 380 220)"><use href="#pass" width="760" height="440"/></g>
+
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

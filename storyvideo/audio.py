@@ -506,6 +506,36 @@ SFX = {
 }
 
 
+def sfx_cry(dur=1.5):
+    """Short child cry: two 'waah' sobs (gliding voiced tone through vowel formants)."""
+    t = _t(dur)
+    out = np.zeros(len(t))
+    for st, ln, f0 in ((0.0, 0.62, 430), (0.75, 0.7, 470)):
+        a, b = int(st * SR), int(min(dur, st + ln) * SR)
+        tt = t[a:b] - st
+        f = f0 * (1 + 0.18 * np.sin(np.pi * tt / ln)) * (1 + 0.025 * np.sin(2 * np.pi * 6.5 * tt))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        v = sum(np.sin(h * ph) / h ** 0.8 for h in range(1, 14))
+        env = np.minimum(1, tt / 0.06) * np.minimum(1, (ln - tt) / 0.18)
+        out[a:b] += v * env
+    out = _bp(out, 700, 1500) * 0.8 + _bp(out, 2200, 3200) * 0.4 + _lp(out, 600) * 0.3
+    return _norm(out, 0.5)
+
+
+SFX["cry"] = (sfx_cry, 0.35)
+
+
+def ambience_cabin(dur):
+    """Airplane cabin: steady low engine rumble + soft hiss + faint hum."""
+    t = _t(dur)
+    n = rng.standard_normal(len(t))
+    rumble = _lp(np.cumsum(n) * 0.02, 300, 2)
+    rumble = rumble - _lp(rumble, 20)
+    hiss = _bp(rng.standard_normal(len(t)), 1500, 5000) * 0.08
+    hum = (np.sin(2 * np.pi * 118 * t) + 0.4 * np.sin(2 * np.pi * 236 * t)) * 0.06
+    return _norm(_norm(rumble, 1) * 0.7 + hiss + hum, 1.0)
+
+
 # ---------------------------------------------------------------- music
 def music_noir(dur, bpm=84):
     """Minor-key mystery bed: drone, slow pad, pizzicato motif, soft heartbeat."""
@@ -728,6 +758,8 @@ def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience
         amb = ambience_rain_lot(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "lodge":
         amb = ambience_lodge(total) * ambience_volume * (1 - 0.3 * env)
+    elif ambience == "cabin":
+        amb = ambience_cabin(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "station_cold":
         amb = ambience_station_cold(total) * ambience_volume * (1 - 0.3 * env)
 

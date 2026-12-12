@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f4ecdc"/>
+  <clipPath id="cl"><rect x="20" y="300" width="440" height="900" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="300" width="440" height="900" rx="30"/></clipPath>
+  <rect x="20" y="300" width="440" height="900" rx="30" fill="#b8e4b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="300" width="440" height="900" rx="30" fill="#f6b4b4" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)"><g transform="translate(40 640) rotate(-8 200 120) scale(0.52)"><use href="#pass" width="760" height="440"/></g>
+    <rect x="70" y="900" width="340" height="160" rx="30" fill="#2a9a4a" stroke="#15141f" stroke-width="6"/>
+    <text x="240" y="1010" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="110" fill="#ffffff">+$80</text></g>
+  <g clip-path="url(#cr)"><use href="#boyCry" x="510" y="580" width="380" height="665"/></g>
+  <text x="469" y="760" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

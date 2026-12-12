@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffd9a0"/>
+  <g opacity="0.5" stroke="#ffb06a" stroke-width="60"><path d="M470 800 L1870 800"/><path d="M470 800 L1759 1345"/><path d="M470 800 L1445 1804"/><path d="M470 800 L977 2105"/><path d="M470 800 L429 2199"/><path d="M470 800 L-113 2073"/><path d="M470 800 L-562 1746"/><path d="M470 800 L-849 1269"/><path d="M470 800 L-928 718"/><path d="M470 800 L-785 180"/><path d="M470 800 L-445 -260"/><path d="M470 800 L40 -532"/><path d="M470 800 L592 -595"/><path d="M470 800 L1126 -437"/><path d="M470 800 L1556 -84"/><path d="M470 800 L1814 409"/></g>
+  <rect x="190" y="430" width="560" height="860" rx="60" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+  <rect x="214" y="460" width="512" height="800" rx="40" fill="#ffffff"/>
+  <svg x="214" y="460" width="512" height="560" viewBox="100 540 620 680" preserveAspectRatio="xMidYMid slice"><use href="#cabin" width="1080" height="1920"/><use href="#seatBack" x="150" y="560" width="380" height="665"/><use href="#herArms" x="160" y="560" width="360" height="630"/></svg>
+  <circle cx="470" cy="740" r="56" fill="#000000" opacity="0.45"/><path d="M452 712 L452 768 L500 740 Z" fill="#ffffff"/>
+  <text x="240" y="1140" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">She wouldn't give my son</text>
+  <text x="240" y="1178" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">her seat 😤</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

@@ -1,0 +1,858 @@
+{
+  "title": "Jury #3: The Window Seat",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music": "noir",
+  "music_volume": 0.5,
+  "ambience": "cabin",
+  "ambience_volume": 0.12,
+  "fade": false,
+  "vignette": 50,
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.15,
+      "text": "She refused to give a crying kid her seat.",
+      "caption_y": 1250
+    },
+    {
+      "at": 3.15,
+      "text": "She paid extra for that window.",
+      "caption_y": 1250
+    },
+    {
+      "at": 6.15,
+      "text": "His mom filmed her… and twelve million people saw it.",
+      "say": "His mom filmed her... and twelve million people saw it.",
+      "caption_y": 1250
+    },
+    {
+      "at": 10.15,
+      "text": "She paid for it… but he was just a kid.",
+      "say": "She paid for it... but he was just a kid.",
+      "caption_y": 1250
+    },
+    {
+      "at": 13.15,
+      "text": "You're the jury. Guilty, or not guilty?",
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 3.0,
+      "svg": "scenes/01-cabin.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE REFUSED TO GIVE",
+          "y": 280,
+          "size": 70,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "A CRYING KID",
+          "y": 368,
+          "size": 90,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HER SEAT",
+          "y": 458,
+          "size": 90,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": [
+        {
+          "name": "cry",
+          "at": 0.05
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 1.6,
+      "svg": "scenes/02-pass.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.08,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.43
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "02s0",
+      "duration": 0.25,
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "svg": "scenes/02c-no.svg"
+    },
+    {
+      "id": "02s1",
+      "duration": 0.2,
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "svg": "scenes/02l-no.svg"
+    },
+    {
+      "id": "02s2",
+      "duration": 0.2,
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "svg": "scenes/02r-no.svg"
+    },
+    {
+      "id": "02s3",
+      "duration": 0.2,
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "image_of": "02s1"
+    },
+    {
+      "id": "02s4",
+      "duration": 0.2,
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "image_of": "02s2"
+    },
+    {
+      "id": "02s5",
+      "duration": 0.35,
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE PAID EXTRA FOR IT",
+          "y": 320,
+          "size": 62,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "image_of": "02s0"
+    },
+    {
+      "id": "03a",
+      "duration": 1.6,
+      "svg": "scenes/03a-film.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.47,
+          0.45
+        ],
+        "c1": [
+          0.48,
+          0.47
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HIS MOM FILMED HER",
+          "y": 300,
+          "size": 76,
+          "max_w": 900
+        }
+      ],
+      "sfx": [
+        {
+          "name": "shutter",
+          "at": 0.35
+        }
+      ],
+      "flashes": [
+        {
+          "at": 0.35,
+          "dur": 0.15
+        }
+      ]
+    },
+    {
+      "id": "03b",
+      "duration": 2.4,
+      "svg": "scenes/03b-post.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.44,
+          0.45
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HIS MOM FILMED HER",
+          "y": 300,
+          "size": 76,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "12M VIEWS",
+          "y": 395,
+          "size": 96,
+          "max_w": 900,
+          "color": [
+            255,
+            80,
+            80
+          ],
+          "start": 0.25
+        },
+        {
+          "text": "👁 12M views",
+          "y": 1045,
+          "size": 62,
+          "color": [
+            255,
+            80,
+            80
+          ],
+          "start": 0.25
+        },
+        {
+          "text": "😡",
+          "x": 170,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.3,
+          "end": 1.7
+        },
+        {
+          "text": "😡",
+          "x": 800,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.45,
+          "end": 1.8499999999999999
+        },
+        {
+          "text": "😡",
+          "x": 260,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.75,
+          "end": 2.15
+        },
+        {
+          "text": "😡",
+          "x": 720,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.9,
+          "end": 2.3
+        },
+        {
+          "text": "😡",
+          "x": 420,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.15,
+          "end": 2.55
+        },
+        {
+          "text": "😡",
+          "x": 860,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.3,
+          "end": 2.7
+        },
+        {
+          "text": "😡",
+          "x": 200,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.55,
+          "end": 2.95
+        },
+        {
+          "text": "😡",
+          "x": 640,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.7,
+          "end": 3.0999999999999996
+        }
+      ],
+      "sfx": [
+        {
+          "name": "swoosh",
+          "at": 0
+        },
+        {
+          "name": "pop",
+          "at": 0.25
+        },
+        {
+          "name": "pop",
+          "at": 0.55
+        },
+        {
+          "name": "pop",
+          "at": 0.85
+        },
+        {
+          "name": "pop",
+          "at": 1.15
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 3.0,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "SHE PAID",
+          "x": 240,
+          "y": 390,
+          "size": 64
+        },
+        {
+          "text": "FOR IT",
+          "x": 240,
+          "y": 460,
+          "size": 70,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        },
+        {
+          "text": "HE WAS",
+          "x": 698,
+          "y": 390,
+          "size": 64,
+          "start": 1.0
+        },
+        {
+          "text": "JUST A KID",
+          "x": 698,
+          "y": 460,
+          "size": 64,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "max_w": 440,
+          "start": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "cry",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 3.8,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 120,
+          "end": 3.5
+        },
+        {
+          "text": "JURY #3",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 3.5
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "start": 0.15,
+          "end": 3.5
+        },
+        {
+          "text": "New case every day ⚖️ Follow",
+          "y": 425,
+          "size": 38,
+          "start": 0.3,
+          "end": 3.5
+        },
+        {
+          "text": "Comment GUILTY or NOT GUILTY 👇",
+          "y": 500,
+          "size": 44,
+          "start": 0.9,
+          "end": 3.5
+        },
+        {
+          "text": "Send this to the friend",
+          "y": 575,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.8,
+          "end": 3.5
+        },
+        {
+          "text": "who'd never swap 😭",
+          "y": 640,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.8,
+          "end": 3.5
+        },
+        {
+          "text": "SHE REFUSED TO GIVE",
+          "y": 280,
+          "size": 70,
+          "max_w": 900,
+          "pop": false,
+          "start": 3.5
+        },
+        {
+          "text": "A CRYING KID",
+          "y": 368,
+          "size": 90,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 3.5
+        },
+        {
+          "text": "HER SEAT",
+          "y": 458,
+          "size": 90,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 3.5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.15
+        },
+        {
+          "name": "hit",
+          "at": 0.2
+        }
+      ]
+    }
+  ]
+}

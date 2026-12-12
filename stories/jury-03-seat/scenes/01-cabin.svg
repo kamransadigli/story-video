@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#cabin" width="1080" height="1920"/>
+  <use href="#seatBack" x="90" y="540" width="460" height="805"/>
+  <use href="#seatBack" x="480" y="720" width="380" height="665"/>
+  <g transform="rotate(-8 790 900)"><use href="#momMad" x="600" y="520" width="380" height="665"/>
+    <path d="M660 960 C620 940 590 925 565 915" stroke="#e8685a" stroke-width="52" stroke-linecap="round" fill="none"/><circle cx="560" cy="912" r="26" fill="#f0c6a2" stroke="#15141f" stroke-width="4"/><path d="M548 902 L520 884" stroke="#f0c6a2" stroke-width="15" stroke-linecap="round"/></g>
+  <use href="#herArms" x="110" y="570" width="440" height="770"/>
+  <use href="#boyCry" x="450" y="800" width="330" height="578"/>
+  <path d="M520 1080 C490 1040 460 1000 440 975" stroke="#f2c230" stroke-width="44" stroke-linecap="round" fill="none"/>
+  <path d="M520 1080 C490 1040 460 1000 440 975" stroke="#15141f" stroke-width="4" fill="none" opacity="0.4"/>
+  <circle cx="436" cy="968" r="22" fill="#e0a87c" stroke="#15141f" stroke-width="4"/><path d="M426 956 L396 920" stroke="#e0a87c" stroke-width="13" stroke-linecap="round"/>
+  <rect x="0" y="1310" width="1080" height="610" fill="#2f62a8" stroke="#15141f" stroke-width="6"/>
+  <rect x="0" y="1310" width="1080" height="40" fill="#24508a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
