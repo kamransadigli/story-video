@@ -181,7 +181,7 @@ hook = [{"text": "SHE LEFT A $0 TIP", "y": 300, "size": 88, "max_w": 900, "pop":
 bad = {"text": "THE SERVICE WAS TERRIBLE", "y": 310, "size": 52, "max_w": 930, "color": Y}
 posted = {"text": "HE POSTED HER RECEIPT", "y": 300, "size": 66, "max_w": 900}
 views = {"text": "8M VIEWS", "y": 395, "size": 96, "max_w": 900, "color": [255, 80, 80]}
-emo = [(170, 0.3), (800, 0.45), (260, 0.7), (720, 0.85), (420, 1.05), (860, 1.2), (200, 1.4)]
+emo = [(150, 0.3), (820, 0.45), (230, 0.7), (760, 0.85), (120, 1.05), (860, 1.2), (200, 1.4)]
 story = {
  "title": "Jury #4: The $0 Tip", "voice": "am_michael", "speed": 1.1,
  "music": "noir", "music_volume": 0.5, "chatter": True, "chatter_volume": 0.05,
