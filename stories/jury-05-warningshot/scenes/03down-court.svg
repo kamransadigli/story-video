@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#court" width="1080" height="1920"/>
+  <use href="#judgeB" x="300" y="480" width="360" height="630"/>
+  <rect x="40" y="900" width="900" height="300" fill="#8a5a2a" stroke="#15141f" stroke-width="6"/><rect x="40" y="900" width="900" height="40" fill="#6a4420" stroke="#15141f" stroke-width="5"/>
+  <g transform="translate(640 900) rotate(0)"><rect x="-14" y="-200" width="28" height="180" rx="10" fill="#a86e3a" stroke="#15141f" stroke-width="6"/><rect x="-80" y="-240" width="160" height="70" rx="16" fill="#6a4420" stroke="#15141f" stroke-width="6"/></g>
+  <ellipse cx="640" cy="905" rx="90" ry="18" fill="#5a3818" stroke="#15141f" stroke-width="4"/>
+  <g transform="translate(130 960) rotate(-4)"><rect width="400" height="220" fill="#fbf6e6" stroke="#15141f" stroke-width="5"/>
+    <text x="200" y="50" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="36" fill="#14141a">SENTENCE</text>
+    <g fill="#cfd2da"><rect x="30" y="80" width="340" height="12" rx="6"/><rect x="30" y="108" width="280" height="12" rx="6"/></g></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

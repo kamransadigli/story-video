@@ -525,6 +525,17 @@ def sfx_cry(dur=1.5):
 SFX["cry"] = (sfx_cry, 0.35)
 
 
+def sfx_thud(dur=0.5):
+    """Short muffled thud (deliberately not a realistic gunshot): low thump through a wall."""
+    t = _t(dur)
+    body = np.sin(2 * np.pi * np.cumsum(55 + 40 * np.exp(-t * 25)) / SR) * np.exp(-t * 12)
+    knock = _lp(rng.standard_normal(len(t)), 400) * np.exp(-t * 40) * 0.5
+    return _norm(_lp(body + knock, 500), 0.8)
+
+
+SFX["thud"] = (sfx_thud, 0.6)
+
+
 def ambience_cabin(dur):
     """Airplane cabin: steady low engine rumble + soft hiss + faint hum."""
     t = _t(dur)

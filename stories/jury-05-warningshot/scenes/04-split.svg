@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f4ecdc"/>
+  <clipPath id="cl"><rect x="20" y="300" width="440" height="900" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="300" width="440" height="900" rx="30"/></clipPath>
+  <rect x="20" y="300" width="440" height="900" rx="30" fill="#b8e4b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="300" width="440" height="900" rx="30" fill="#f6b4b4" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)"><use href="#herScared" x="20" y="520" width="420" height="735"/></g>
+  <g clip-path="url(#cr)"><rect x="478" y="300" width="440" height="900" fill="#fbe7b8" opacity="0.5"/><g transform="translate(698 820) scale(2.6)"><g fill="#e8e0d0" opacity="0.85"><circle cx="-30" cy="-20" r="18"/><circle cx="26" cy="-28" r="14"/><circle cx="-8" cy="-44" r="12"/><circle cx="34" cy="10" r="10"/></g><path d="M0 0 L-34 -22 M0 0 L30 -30 M0 0 L38 14 M0 0 L-26 28 M0 0 L6 38" stroke="#6a5a48" stroke-width="3"/><circle r="14" fill="#2a2420" stroke="#15141f" stroke-width="3"/><circle r="6" fill="#0a0808"/></g></g>
+  <text x="469" y="760" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

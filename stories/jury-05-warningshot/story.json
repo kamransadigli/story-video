@@ -1,0 +1,471 @@
+{
+  "title": "Jury #5: The Warning Shot (real case)",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music": "noir",
+  "music_volume": 0.5,
+  "ambience": "museum",
+  "ambience_volume": 0.08,
+  "fade": false,
+  "vignette": 50,
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.1,
+      "text": "She fired one warning shot. Nobody got hurt. She got twenty years.",
+      "caption_y": 1250
+    },
+    {
+      "at": 4.6,
+      "text": "Real case, Florida. She said her husband was attacking her.",
+      "caption_y": 1250
+    },
+    {
+      "at": 8.3,
+      "text": "Self-defense… or a crime? Guilty, or not guilty?",
+      "say": "Self-defense... or a crime? Guilty, or not guilty?",
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 1.7,
+      "svg": "scenes/01-kitchen.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE FIRED A",
+          "y": 280,
+          "size": 70,
+          "max_w": 920,
+          "pop": false
+        },
+        {
+          "text": "WARNING SHOT.",
+          "y": 362,
+          "size": 70,
+          "max_w": 920,
+          "pop": false
+        },
+        {
+          "text": "SHE GOT 20 YEARS.",
+          "y": 455,
+          "size": 82,
+          "max_w": 920,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": [
+        {
+          "name": "thud",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 1.25,
+      "svg": "scenes/02-hole.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.4,
+          0.4
+        ],
+        "c1": [
+          0.44,
+          0.42
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "NOBODY WAS HURT",
+          "y": 300,
+          "size": 72,
+          "max_w": 920,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "03u",
+      "duration": 0.55,
+      "svg": "scenes/03up-court.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE LAW: 20 YEARS,",
+          "y": 295,
+          "size": 70,
+          "max_w": 920,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "NO EXCEPTIONS",
+          "y": 380,
+          "size": 70,
+          "max_w": 920
+        }
+      ]
+    },
+    {
+      "id": "03d",
+      "duration": 2.5,
+      "svg": "scenes/03down-court.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE LAW: 20 YEARS,",
+          "y": 295,
+          "size": 70,
+          "max_w": 920,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "NO EXCEPTIONS",
+          "y": 380,
+          "size": 70,
+          "max_w": 920,
+          "pop": false
+        },
+        {
+          "text": "20 YEARS",
+          "x": 330,
+          "y": 1080,
+          "size": 110,
+          "color": [
+            230,
+            30,
+            40
+          ],
+          "start": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.0
+        },
+        {
+          "name": "hit",
+          "at": 0.05
+        }
+      ],
+      "flashes": [
+        {
+          "at": 0.0,
+          "dur": 0.12
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 4.0,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "SELF-DEFENSE",
+          "x": 240,
+          "y": 420,
+          "size": 50,
+          "max_w": 430,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        },
+        {
+          "text": "SHE FIRED",
+          "x": 698,
+          "y": 390,
+          "size": 62,
+          "start": 2.95
+        },
+        {
+          "text": "A GUN",
+          "x": 698,
+          "y": 460,
+          "size": 70,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "start": 2.95
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "whoosh",
+          "at": 2.95
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 4.0,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.04,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 95,
+          "end": 3.7
+        },
+        {
+          "text": "JURY #5 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 3.7
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "start": 0.15,
+          "end": 3.7
+        },
+        {
+          "text": "New case every day ⚖️ Follow",
+          "y": 425,
+          "size": 38,
+          "start": 0.3,
+          "end": 3.7
+        },
+        {
+          "text": "Comment GUILTY or NOT GUILTY 👇",
+          "y": 500,
+          "size": 44,
+          "start": 0.7,
+          "end": 3.7
+        },
+        {
+          "text": "Real outcome tomorrow 👀",
+          "y": 580,
+          "size": 54,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.3,
+          "end": 3.7
+        },
+        {
+          "text": "SHE FIRED A",
+          "y": 280,
+          "size": 70,
+          "max_w": 920,
+          "pop": false,
+          "start": 3.7
+        },
+        {
+          "text": "WARNING SHOT.",
+          "y": 362,
+          "size": 70,
+          "max_w": 920,
+          "pop": false,
+          "start": 3.7
+        },
+        {
+          "text": "SHE GOT 20 YEARS.",
+          "y": 455,
+          "size": 82,
+          "max_w": 920,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 3.7
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.0
+        },
+        {
+          "name": "pop",
+          "at": 0.15
+        }
+      ]
+    }
+  ]
+}
