@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#resto" width="1080" height="1920"/>
+  <rect x="0" y="980" width="1080" height="800" fill="#f8f2e6"/><path d="M0 980 L1080 980" stroke="#15141f" stroke-width="6"/><path d="M0 1020 L1080 1020" stroke="#e0d4c0" stroke-width="4"/>
+  <use href="#wFocus" x="500" y="300" width="400" height="700"/>
+  <g transform="translate(200 840) rotate(-4)"><use href="#receipt" width="300" height="410"/></g>
+  <path d="M800 840 C740 800 680 770 620 750" stroke="#ffffff" stroke-width="54" stroke-linecap="round" fill="none"/>
+  <g transform="rotate(10 440 680)"><rect x="300" y="580" width="280" height="200" rx="26" fill="#22222a" stroke="#15141f" stroke-width="6"/>
+    <circle cx="350" cy="620" r="22" fill="#3a3a48" stroke="#8a8a9a" stroke-width="5"/><circle cx="350" cy="620" r="9" fill="#6a8aff"/><circle cx="410" cy="616" r="8" fill="#fff8c0"/></g>
+  <ellipse cx="610" cy="745" rx="34" ry="26" fill="#d8a07a" stroke="#15141f" stroke-width="4"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

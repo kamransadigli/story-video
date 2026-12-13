@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#resto" width="1080" height="1920"/>
+  <g filter="url(#bgBlur)"><use href="#herAnnoy" x="80" y="620" width="300" height="525"/><path d="M110 820 L80 640" stroke="#4a7ac0" stroke-width="40" stroke-linecap="round"/><circle cx="78" cy="630" r="24" fill="#f0c8a4"/></g>
+  <use href="#wBored" x="420" y="480" width="460" height="805"/>
+  <rect x="480" y="1080" width="560" height="60" fill="#8a5a34" stroke="#15141f" stroke-width="5"/>
+  <g transform="rotate(-12 600 960)"><rect x="540" y="880" width="130" height="220" rx="20" fill="#22222a" stroke="#15141f" stroke-width="5"/><rect x="552" y="896" width="106" height="188" rx="10" fill="#8fd0ff"/></g>
+  <ellipse cx="580" cy="1040" rx="34" ry="26" fill="#d8a07a" stroke="#15141f" stroke-width="4"/>
+  <text x="250" y="560" text-anchor="middle" font-family="Inter" font-weight="700" font-size="54" fill="#14141a">excuse me?</text>
+  <rect x="0" y="1180" width="1080" height="800" fill="#f8f2e6"/><path d="M0 1180 L1080 1180" stroke="#15141f" stroke-width="6"/><path d="M0 1220 L1080 1220" stroke="#e0d4c0" stroke-width="4"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

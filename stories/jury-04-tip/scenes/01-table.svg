@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#resto" width="1080" height="1920"/>
+  <use href="#wShock" x="590" y="430" width="360" height="630"/>
+  <path d="M640 980 C620 940 610 900 620 860" stroke="#ffffff" stroke-width="48" stroke-linecap="round" fill="none"/><circle cx="620" cy="852" r="24" fill="#d8a07a" stroke="#15141f" stroke-width="4"/>
+  <use href="#herSign" x="150" y="440" width="440" height="770"/>
+  <rect x="0" y="1120" width="1080" height="800" fill="#f8f2e6"/><path d="M0 1120 L1080 1120" stroke="#15141f" stroke-width="6"/><path d="M0 1160 L1080 1160" stroke="#e0d4c0" stroke-width="4"/>
+  <g transform="translate(100 790) rotate(-5) scale(0.8)"><use href="#receipt" width="380" height="520"/></g>
+  <path d="M600 1200 C560 1150 520 1120 470 1110" stroke="#4a7ac0" stroke-width="54" stroke-linecap="round" fill="none"/>
+  <path d="M452 1104 L390 1146" stroke="#22222a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="462" cy="1106" r="28" fill="#f0c8a4" stroke="#15141f" stroke-width="4"/>
+  <path d="M800 1220 C800 1180 880 1180 880 1220 L870 1290 L810 1290 Z" fill="#ffffff" opacity="0.7" stroke="#15141f" stroke-width="4"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

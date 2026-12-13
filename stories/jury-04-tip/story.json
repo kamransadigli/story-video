@@ -1,0 +1,786 @@
+{
+  "title": "Jury #4: The $0 Tip",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music": "noir",
+  "music_volume": 0.5,
+  "chatter": true,
+  "chatter_volume": 0.05,
+  "fade": false,
+  "vignette": 50,
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.1,
+      "text": "She left a zero dollar tip on a hundred-twenty dollar dinner.",
+      "speed": 1.18,
+      "caption_y": 1250
+    },
+    {
+      "at": 3.5,
+      "text": "The service was terrible.",
+      "caption_y": 1250
+    },
+    {
+      "at": 7.15,
+      "text": "So the waiter posted her receipt… and eight million people saw it.",
+      "say": "So the waiter posted her receipt... and eight million people saw it.",
+      "speed": 1.18,
+      "caption_y": 1250
+    },
+    {
+      "at": 10.75,
+      "text": "The service was bad… but waiters live on tips.",
+      "say": "The service was bad... but waiters live on tips.",
+      "speed": 1.15,
+      "caption_y": 1250
+    },
+    {
+      "at": 13.75,
+      "text": "You're the jury. Guilty, or not guilty?",
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 3.3,
+      "svg": "scenes/01-table.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE LEFT A $0 TIP",
+          "y": 300,
+          "size": 88,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "ON A $120 DINNER",
+          "y": 400,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "02a",
+      "duration": 0.45,
+      "svg": "scenes/02a700-clock.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.02,
+        "c0": [
+          0.44,
+          0.42
+        ],
+        "c1": [
+          0.44,
+          0.42
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE SERVICE WAS TERRIBLE",
+          "y": 310,
+          "size": 52,
+          "max_w": 930,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "tick1",
+          "at": 0.05
+        },
+        {
+          "name": "tick1",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "id": "02a2",
+      "duration": 0.55,
+      "svg": "scenes/02a740-clock.svg",
+      "motion": {
+        "z0": 1.02,
+        "z1": 1.06,
+        "c0": [
+          0.44,
+          0.42
+        ],
+        "c1": [
+          0.44,
+          0.42
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE SERVICE WAS TERRIBLE",
+          "y": 310,
+          "size": 52,
+          "max_w": 930,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "+40 MIN",
+          "x": 700,
+          "y": 560,
+          "size": 70,
+          "color": [
+            255,
+            80,
+            80
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "tick1",
+          "at": 0.0
+        },
+        {
+          "name": "tick1",
+          "at": 0.15
+        },
+        {
+          "name": "tick1",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "id": "02b",
+      "duration": 1.0,
+      "svg": "scenes/02b-phone.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.48,
+          0.45
+        ],
+        "c1": [
+          0.5,
+          0.46
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE SERVICE WAS TERRIBLE",
+          "y": 310,
+          "size": 52,
+          "max_w": 930,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "02c",
+      "duration": 0.9,
+      "svg": "scenes/02c-wrong.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.47
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE SERVICE WAS TERRIBLE",
+          "y": 310,
+          "size": 52,
+          "max_w": 930,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "WRONG ORDER ✕",
+          "x": 470,
+          "y": 1110,
+          "size": 60,
+          "color": [
+            255,
+            80,
+            80
+          ],
+          "start": 0.25
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clunk",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "id": "02d",
+      "duration": 0.8,
+      "svg": "scenes/02d-cold.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.42
+        ],
+        "c1": [
+          0.45,
+          0.42
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE SERVICE WAS TERRIBLE",
+          "y": 310,
+          "size": 52,
+          "max_w": 930,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "03a",
+      "duration": 1.6,
+      "svg": "scenes/03a-photo.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.47
+        ],
+        "c1": [
+          0.45,
+          0.48
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HE POSTED HER RECEIPT",
+          "y": 300,
+          "size": 66,
+          "max_w": 900
+        }
+      ],
+      "sfx": [
+        {
+          "name": "shutter",
+          "at": 0.45
+        }
+      ],
+      "flashes": [
+        {
+          "at": 0.45,
+          "dur": 0.15
+        }
+      ]
+    },
+    {
+      "id": "03b",
+      "duration": 2.0,
+      "svg": "scenes/03b-post.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.44,
+          0.45
+        ],
+        "ease": "out"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HE POSTED HER RECEIPT",
+          "y": 300,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "8M VIEWS",
+          "y": 395,
+          "size": 96,
+          "max_w": 900,
+          "color": [
+            255,
+            80,
+            80
+          ],
+          "start": 0.3
+        },
+        {
+          "text": "👁 8M views",
+          "y": 1005,
+          "size": 62,
+          "color": [
+            255,
+            80,
+            80
+          ],
+          "start": 0.3
+        },
+        {
+          "text": "😡",
+          "x": 170,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.3,
+          "end": 1.7
+        },
+        {
+          "text": "😡",
+          "x": 800,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.45,
+          "end": 1.8499999999999999
+        },
+        {
+          "text": "😡",
+          "x": 260,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.7,
+          "end": 2.0999999999999996
+        },
+        {
+          "text": "😡",
+          "x": 720,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 0.85,
+          "end": 2.25
+        },
+        {
+          "text": "😡",
+          "x": 420,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.05,
+          "end": 2.45
+        },
+        {
+          "text": "😡",
+          "x": 860,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.2,
+          "end": 2.5999999999999996
+        },
+        {
+          "text": "😡",
+          "x": 200,
+          "y": 1150,
+          "size": 90,
+          "vy": -380,
+          "start": 1.4,
+          "end": 2.8
+        }
+      ],
+      "sfx": [
+        {
+          "name": "swoosh",
+          "at": 0
+        },
+        {
+          "name": "pop",
+          "at": 0.3
+        },
+        {
+          "name": "pop",
+          "at": 0.6
+        },
+        {
+          "name": "pop",
+          "at": 0.9
+        },
+        {
+          "name": "pop",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 3.0,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "THE SERVICE",
+          "x": 240,
+          "y": 390,
+          "size": 54,
+          "max_w": 430
+        },
+        {
+          "text": "WAS BAD",
+          "x": 240,
+          "y": 460,
+          "size": 66,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        },
+        {
+          "text": "WAITERS LIVE",
+          "x": 698,
+          "y": 390,
+          "size": 54,
+          "max_w": 430,
+          "start": 1.0
+        },
+        {
+          "text": "ON TIPS",
+          "x": 698,
+          "y": 460,
+          "size": 66,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "start": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "tick1",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 3.4,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 95,
+          "end": 3.1
+        },
+        {
+          "text": "JURY #4",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 3.1
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "start": 0.15,
+          "end": 3.1
+        },
+        {
+          "text": "New case every day ⚖️ Follow",
+          "y": 425,
+          "size": 38,
+          "start": 0.3,
+          "end": 3.1
+        },
+        {
+          "text": "Comment GUILTY or NOT GUILTY 👇",
+          "y": 500,
+          "size": 44,
+          "start": 0.9,
+          "end": 3.1
+        },
+        {
+          "text": "Send this to the friend",
+          "y": 575,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.6,
+          "end": 3.1
+        },
+        {
+          "text": "who never tips 😭",
+          "y": 640,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.6,
+          "end": 3.1
+        },
+        {
+          "text": "SHE LEFT A $0 TIP",
+          "y": 300,
+          "size": 88,
+          "max_w": 900,
+          "pop": false,
+          "start": 3.1
+        },
+        {
+          "text": "ON A $120 DINNER",
+          "y": 400,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 3.1
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.15
+        },
+        {
+          "name": "hit",
+          "at": 0.2
+        }
+      ]
+    }
+  ]
+}

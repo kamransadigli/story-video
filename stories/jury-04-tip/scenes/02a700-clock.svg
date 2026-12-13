@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#resto" width="1080" height="1920"/>
+  <rect x="0" y="0" width="1080" height="1920" fill="#f6dcb0" opacity="0.5"/>
+  <use href="#clock700" x="210" y="500" width="520" height="520"/>
+  <g filter="url(#bgBlur)" opacity="0.8"><use href="#herAnnoy" x="560" y="900" width="320" height="560"/></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffd9a0"/>
+  <g opacity="0.5" stroke="#ffb06a" stroke-width="60"><path d="M470 800 L1870 800"/><path d="M470 800 L1759 1345"/><path d="M470 800 L1445 1804"/><path d="M470 800 L977 2105"/><path d="M470 800 L429 2199"/><path d="M470 800 L-113 2073"/><path d="M470 800 L-562 1746"/><path d="M470 800 L-849 1269"/><path d="M470 800 L-928 718"/><path d="M470 800 L-785 180"/><path d="M470 800 L-445 -260"/><path d="M470 800 L40 -532"/><path d="M470 800 L592 -595"/><path d="M470 800 L1126 -437"/><path d="M470 800 L1556 -84"/><path d="M470 800 L1814 409"/></g>
+  <rect x="190" y="430" width="560" height="860" rx="60" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+  <rect x="214" y="460" width="512" height="800" rx="40" fill="#ffffff"/>
+  <rect x="214" y="460" width="512" height="520" rx="40" fill="#f6dcb0"/>
+  <g transform="translate(300 480) rotate(-3)"><use href="#receipt" width="340" height="465"/></g>
+  <text x="240" y="1078" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">$0 tip on $120. Really?? 😤</text>
+  <text x="240" y="1114" font-family="Inter" font-weight="600" font-size="26" fill="#7a7a86">#servers #tipping</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

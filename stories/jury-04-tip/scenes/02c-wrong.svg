@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#resto" width="1080" height="1920"/>
+  <rect x="0" y="900" width="1080" height="800" fill="#f8f2e6"/><path d="M0 900 L1080 900" stroke="#15141f" stroke-width="6"/><path d="M0 940 L1080 940" stroke="#e0d4c0" stroke-width="4"/>
+  <path d="M760 400 C720 600 700 760 640 900" stroke="#ffffff" stroke-width="80" stroke-linecap="round" fill="none"/>
+  <use href="#plate" x="190" y="820" width="560" height="420"/>
+  <ellipse cx="640" cy="900" rx="48" ry="36" fill="#d8a07a" stroke="#15141f" stroke-width="4"/>
+  <g transform="translate(210 650) rotate(-6)"><rect width="300" height="110" rx="18" fill="#ffffff" stroke="#15141f" stroke-width="5"/>
+    <text x="150" y="70" text-anchor="middle" font-family="Inter" font-weight="700" font-size="40" fill="#14141a">I ordered 🍝</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

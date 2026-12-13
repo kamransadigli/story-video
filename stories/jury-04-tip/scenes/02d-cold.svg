@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#dff0ff"/>
+  <rect x="0" y="760" width="1080" height="800" fill="#eef6ff"/><path d="M0 760 L1080 760" stroke="#15141f" stroke-width="6"/><path d="M0 800 L1080 800" stroke="#e0d4c0" stroke-width="4"/>
+  <use href="#plate" x="160" y="620" width="620" height="465"/>
+  <g fill="#ffffff" stroke="#8ac8f0" stroke-width="4" opacity="0.9"><path d="M280 760 L340 740 M300 800 L360 820"/></g>
+  <text x="300" y="560" font-size="120">❄️</text><text x="560" y="600" font-size="90">❄️</text>
+  <g transform="translate(300 980)"><rect width="340" height="110" rx="20" fill="#2a7ad0" stroke="#15141f" stroke-width="5"/><text x="170" y="76" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="64" fill="#ffffff">ICE COLD</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
