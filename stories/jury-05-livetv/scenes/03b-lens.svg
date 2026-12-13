@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f2d7a8"/>
+  <circle cx="470" cy="880" r="340" fill="#2a2a32" stroke="#15141f" stroke-width="10"/>
+  <circle cx="470" cy="880" r="255" fill="#3a4a7a" stroke="#15141f" stroke-width="10"/>
+  <circle cx="470" cy="880" r="160" fill="#5a7ad0"/><circle cx="420" cy="820" r="56" fill="#ffffff" opacity="0.6"/>
+  <g transform="translate(335 470) scale(1.8)"><rect width="150" height="60" rx="12" fill="#d22832" stroke="#15141f" stroke-width="5"/><circle cx="30" cy="30" r="12" fill="#ffffff"/><text x="92" y="44" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="38" fill="#ffffff">LIVE</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

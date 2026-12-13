@@ -139,7 +139,8 @@ def main():
                             fades=story.get("fade", True), babble=babble,
                             babble_volume=story.get("chatter_volume", 0.05),
                             ambience_volume=story.get("ambience_volume", 0.16),
-                            sections=story.get("music_sections")), audio.SR)
+                            sections=story.get("music_sections"),
+                            silence=story.get("silence")), audio.SR)
 
     # 4. video
     print("4/4 rendering video")

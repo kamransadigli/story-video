@@ -709,7 +709,7 @@ def make_babble(clips, total, seed=11):
 
 
 def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience=None, fades=True,
-        babble=None, babble_volume=0.05, ambience_volume=0.16, drone_mute=None, extra=None, sections=None):
+        babble=None, babble_volume=0.05, ambience_volume=0.16, drone_mute=None, extra=None, sections=None, silence=None):
     """voice_clips: [(start_s, samples, sr)]; sfx_events: [(start_s, name)]. Returns stereo float32."""
     n = int(total * SR)
     voice = np.zeros(n)
@@ -767,6 +767,16 @@ def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience
         amb = amb + extra[:n]
     if babble is not None:
         amb = amb + babble[:n] * babble_volume * (1 - 0.4 * env)
+    if silence:  # [[from, to], ...]: music, ambience and chatter drop out (sfx + voice stay)
+        gate = np.ones(n)
+        r = int(0.03 * SR)
+        for a_s, b_s in silence:
+            a, b = int(a_s * SR), min(n, int(b_s * SR))
+            gate[a:b] = 0
+            gate[max(0, a - r):a] = np.minimum(gate[max(0, a - r):a], np.linspace(1, 0, a - max(0, a - r)))
+            gate[b:min(n, b + r * 4)] = np.minimum(gate[b:min(n, b + r * 4)], np.linspace(0, 1, min(n, b + r * 4) - b))
+        bed = bed * gate
+        amb = amb * gate
     mono = voice + fx + bed * music_volume + amb
     left = mono + 0.04 * np.roll(bed, 480) + 0.03 * np.roll(amb, 240)
     right = mono + 0.04 * np.roll(bed, -480) - 0.03 * np.roll(amb, 240)

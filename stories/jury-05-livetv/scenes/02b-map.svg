@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#bfe6f8"/>
+  <g transform="translate(40 200) scale(0.92)"><path d="M120 520 L180 430 L400 410 L640 420 L760 400 L840 360 L900 380 L900 450 L860 520 L880 600 L840 700 L800 760 L780 860 L740 840 L700 760 L600 760 L520 790 L440 760 L380 860 L340 820 L300 760 L200 730 L140 660 L110 590 Z" fill="#f6e2a8" stroke="#15141f" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M110 590 L200 730 L300 760" fill="none" stroke="#e8c070" stroke-width="4"/>
+    <circle cx="610" cy="740" r="18" fill="#d22832" stroke="#15141f" stroke-width="4"/><circle cx="170" cy="610" r="18" fill="#2a5aa8" stroke="#15141f" stroke-width="4"/>
+    <path d="M600 732 C480 600 300 560 196 600" fill="none" stroke="#d22832" stroke-width="9" stroke-dasharray="22 14" stroke-linecap="round"/><path d="M190 602 L222 570 L230 616 Z" fill="#d22832" stroke="#15141f" stroke-width="3"/><text x="400" y="600" font-size="60">✈️</text>
+    <text x="610" y="800" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="46" fill="#14141a">LOUISIANA</text>
+    <text x="200" y="560" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="46" fill="#14141a">CALIFORNIA</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#airport80" width="1080" height="1920"/>
+  <use href="#cameraman" x="560" y="560" width="380" height="555"/>
+  <g transform="translate(700 575) scale(1.0)"><rect width="150" height="60" rx="12" fill="#d22832" stroke="#15141f" stroke-width="5"/><circle cx="30" cy="30" r="12" fill="#ffffff"/><text x="92" y="44" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="38" fill="#ffffff">LIVE</text></g>
+  <use href="#payphone" x="20" y="540" width="240" height="460"/>
+  <use href="#dadTense" x="130" y="540" width="480" height="840"/>
+  <path d="M210 900 C170 830 150 770 160 720" stroke="#5a8ad0" stroke-width="60" stroke-linecap="round" fill="none"/>
+  <g transform="rotate(-20 170 700)"><rect x="140" y="630" width="64" height="150" rx="30" fill="#2a2a32" stroke="#15141f" stroke-width="4"/></g>
+  <circle cx="164" cy="712" r="30" fill="#e0a882" stroke="#15141f" stroke-width="4"/>
+  <path d="M110 760 C110 820 120 880 90 900" stroke="#2a2a32" stroke-width="6" fill="none"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

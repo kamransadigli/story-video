@@ -1,0 +1,896 @@
+{
+  "title": "Jury #5: Live TV (real case, 1984)",
+  "voice": "am_michael",
+  "speed": 1.22,
+  "music": "noir",
+  "music_volume": 0.5,
+  "chatter": true,
+  "chatter_volume": 0.05,
+  "ambience": "museum",
+  "ambience_volume": 0.08,
+  "fade": false,
+  "vignette": 50,
+  "silence": [
+    [
+      10.0,
+      10.5
+    ]
+  ],
+  "layout": {
+    "cx": 470,
+    "max_w": 880,
+    "cap_chars": 14
+  },
+  "lines": [
+    {
+      "at": 0.1,
+      "text": "He killed his son's kidnapper, on live TV.",
+      "caption_y": 1250
+    },
+    {
+      "at": 3.05,
+      "text": "A real case, from 1984. His eleven-year-old son was kidnapped.",
+      "say": "A real case, from nineteen eighty-four. His eleven-year-old son was kidnapped.",
+      "caption_y": 1250
+    },
+    {
+      "at": 7.55,
+      "text": "Police brought the kidnapper back. The father was waiting.",
+      "caption_y": 1250
+    },
+    {
+      "at": 10.55,
+      "text": "He protected his child, but took the law into his own hands.",
+      "caption_y": 1250
+    },
+    {
+      "at": 13.95,
+      "text": "You're the jury. Guilty, or not guilty?",
+      "caption_y": 1250
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 3.0,
+      "svg": "scenes/01-airport.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HE KILLED HIS",
+          "y": 285,
+          "size": 74,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "SON'S KIDNAPPER",
+          "y": 372,
+          "size": 74,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "ON LIVE TV",
+          "y": 459,
+          "size": 74,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "id": "02a",
+      "duration": 2.2,
+      "svg": "scenes/02a-missing.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "c0": [
+          0.44,
+          0.45
+        ],
+        "c1": [
+          0.44,
+          0.44
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HIS 11-YEAR-OLD SON",
+          "y": 295,
+          "size": 64,
+          "max_w": 900
+        },
+        {
+          "text": "WAS KIDNAPPED",
+          "y": 380,
+          "size": 78,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "tick1",
+          "at": 0.45
+        },
+        {
+          "name": "tick1",
+          "at": 0.56
+        },
+        {
+          "name": "tick1",
+          "at": 0.67
+        },
+        {
+          "name": "tick1",
+          "at": 0.78
+        },
+        {
+          "name": "tick1",
+          "at": 0.89
+        },
+        {
+          "name": "tick1",
+          "at": 1.0
+        },
+        {
+          "name": "tick1",
+          "at": 1.11
+        },
+        {
+          "name": "tick1",
+          "at": 1.22
+        }
+      ]
+    },
+    {
+      "id": "02b",
+      "duration": 2.3,
+      "svg": "scenes/02b-map.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.46,
+          0.4
+        ],
+        "c1": [
+          0.42,
+          0.4
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HIS 11-YEAR-OLD SON",
+          "y": 295,
+          "size": 64,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "WAS KIDNAPPED",
+          "y": 380,
+          "size": 78,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "circle",
+          "x": 601,
+          "y": 881,
+          "rx": 70,
+          "ry": 60,
+          "width": 10,
+          "start": 0.2,
+          "draw": 0.4
+        }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "03a",
+      "duration": 1.75,
+      "svg": "scenes/03a-hall.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.47
+        ]
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "shutter",
+          "at": 0.3
+        },
+        {
+          "name": "shutter",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "id": "03b",
+      "duration": 0.75,
+      "svg": "scenes/03b-lens.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.15,
+        "c0": [
+          0.44,
+          0.42
+        ],
+        "c1": [
+          0.44,
+          0.42
+        ],
+        "ease": "in"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "sfx": [
+        {
+          "name": "shutter",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "id": "03c0",
+      "duration": 0.1,
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.0,
+        "c0": [
+          0.5,
+          0.5
+        ],
+        "c1": [
+          0.5,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "svg": "scenes/03c-static1.svg",
+      "flashes": [
+        {
+          "at": 0.0,
+          "dur": 0.25
+        }
+      ],
+      "sfx": [
+        {
+          "name": "static",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "id": "03c1",
+      "duration": 0.1,
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.0,
+        "c0": [
+          0.5,
+          0.5
+        ],
+        "c1": [
+          0.5,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "svg": "scenes/03c-static2.svg"
+    },
+    {
+      "id": "03c2",
+      "duration": 0.1,
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.0,
+        "c0": [
+          0.5,
+          0.5
+        ],
+        "c1": [
+          0.5,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "image_of": "03c0"
+    },
+    {
+      "id": "03c3",
+      "duration": 0.1,
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.0,
+        "c0": [
+          0.5,
+          0.5
+        ],
+        "c1": [
+          0.5,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "image_of": "03c1"
+    },
+    {
+      "id": "03c4",
+      "duration": 0.1,
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.0,
+        "c0": [
+          0.5,
+          0.5
+        ],
+        "c1": [
+          0.5,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "THE CAMERAS SAW",
+          "y": 295,
+          "size": 66,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "EVERYTHING",
+          "y": 380,
+          "size": 80,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        }
+      ],
+      "image_of": "03c0"
+    },
+    {
+      "id": "04",
+      "duration": 3.45,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "HE PROTECTED",
+          "x": 240,
+          "y": 380,
+          "size": 50,
+          "max_w": 430
+        },
+        {
+          "text": "HIS CHILD",
+          "x": 240,
+          "y": 445,
+          "size": 62,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        },
+        {
+          "text": "HE TOOK",
+          "x": 698,
+          "y": 370,
+          "size": 50,
+          "start": 1.1
+        },
+        {
+          "text": "THE LAW",
+          "x": 698,
+          "y": 428,
+          "size": 50,
+          "start": 1.1
+        },
+        {
+          "text": "INTO HIS",
+          "x": 698,
+          "y": 490,
+          "size": 54,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "start": 1.1
+        },
+        {
+          "text": "OWN HANDS",
+          "x": 698,
+          "y": 550,
+          "size": 54,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "start": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 3.0,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 95,
+          "end": 2.8
+        },
+        {
+          "text": "JURY #5 · REAL CASE · 1984",
+          "x": 440,
+          "y": 190,
+          "size": 40,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 2.8
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 320,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "start": 0.15,
+          "end": 2.8
+        },
+        {
+          "text": "Real case every week ⚖️ Follow",
+          "y": 425,
+          "size": 38,
+          "start": 0.3,
+          "end": 2.8
+        },
+        {
+          "text": "Comment GUILTY or NOT GUILTY 👇",
+          "y": 500,
+          "size": 44,
+          "start": 0.8,
+          "end": 2.8
+        },
+        {
+          "text": "Real verdict in my Story",
+          "y": 575,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.4,
+          "end": 2.8
+        },
+        {
+          "text": "tomorrow 👀",
+          "y": 640,
+          "size": 50,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.4,
+          "end": 2.8
+        },
+        {
+          "text": "HE KILLED HIS",
+          "y": 285,
+          "size": 74,
+          "max_w": 900,
+          "pop": false,
+          "start": 2.8
+        },
+        {
+          "text": "SON'S KIDNAPPER",
+          "y": 372,
+          "size": 74,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 2.8
+        },
+        {
+          "text": "ON LIVE TV",
+          "y": 459,
+          "size": 74,
+          "max_w": 900,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 2.8
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.05
+        },
+        {
+          "name": "hit",
+          "at": 0.1
+        }
+      ]
+    }
+  ]
+}
