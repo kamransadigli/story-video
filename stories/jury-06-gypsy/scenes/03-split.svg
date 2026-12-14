@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#fff0e0"/>
+  <clipPath id="cl"><rect x="20" y="300" width="440" height="900" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="300" width="440" height="900" rx="30"/></clipPath>
+  <rect x="20" y="300" width="440" height="900" rx="30" fill="#b8e8b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="300" width="440" height="900" rx="30" fill="#ffb8b8" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)"><g transform="translate(-130 70) scale(0.80)"><use href="#chairS" width="1080" height="1920"/></g></g>
+  <g clip-path="url(#cr)">
+    <rect x="478" y="1060" width="440" height="140" fill="#9ad08a"/>
+    <path d="M520 720 L698 560 L876 720 Z" fill="#c8605a" stroke="#15141f" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="540" y="716" width="316" height="350" fill="#fff4dc" stroke="#15141f" stroke-width="6"/>
+    <rect x="566" y="760" width="74" height="74" fill="#cdeefc" stroke="#15141f" stroke-width="5"/><rect x="756" y="760" width="74" height="74" fill="#cdeefc" stroke="#15141f" stroke-width="5"/>
+    <rect x="652" y="880" width="92" height="186" rx="6" fill="#a8683a" stroke="#15141f" stroke-width="5"/><circle cx="728" cy="976" r="6" fill="#ffd640"/>
+    <g transform="translate(698 925) rotate(-12)"><rect x="-170" y="-20" width="340" height="40" fill="#ffd640" stroke="#15141f" stroke-width="4"/>
+      <text x="0" y="12" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="28" fill="#15141f">POLICE LINE</text></g>
+    <g transform="translate(698 1015) rotate(10)"><rect x="-170" y="-20" width="340" height="40" fill="#ffd640" stroke="#15141f" stroke-width="4"/>
+      <text x="0" y="12" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="28" fill="#15141f">DO NOT CROSS</text></g>
+  </g>
+  <text x="469" y="760" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

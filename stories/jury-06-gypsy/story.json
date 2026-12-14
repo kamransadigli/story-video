@@ -1,0 +1,351 @@
+{
+  "title": "Jury #6: She Wasn't Sick (real case)",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "captions": false,
+  "fade": false,
+  "vignette": 40,
+  "music_sections": [
+    {
+      "track": "musicbox",
+      "from": 0.0,
+      "to": 5.0,
+      "fade_out": 0.4
+    },
+    {
+      "track": "drone",
+      "from": 9.0,
+      "to": 16.9,
+      "fade_in": 0.8,
+      "fade_out": 0.6,
+      "gain": 0.8
+    }
+  ],
+  "music_volume": 0.55,
+  "ambience": "suburb",
+  "ambience_volume": 0.05,
+  "lines": [
+    {
+      "at": 0.4,
+      "text": "Her mom told everyone she was sick."
+    },
+    {
+      "at": 5.0,
+      "text": "She wasn't."
+    },
+    {
+      "at": 6.68,
+      "text": "For years."
+    },
+    {
+      "at": 9.0,
+      "text": "So she had her mom killed."
+    },
+    {
+      "at": 11.43,
+      "text": "Victim… or murderer?",
+      "say": "Victim... or murderer?"
+    },
+    {
+      "at": 13.9,
+      "text": "Guilty, or not guilty?"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 5.0,
+      "svg": "scenes/01-home.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #6 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HER MOM SAID",
+          "y": 300,
+          "size": 92,
+          "max_w": 900,
+          "pop": false
+        },
+        {
+          "text": "SHE WAS SICK",
+          "y": 400,
+          "size": 92,
+          "max_w": 900,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 4.0,
+      "svg": "scenes/02-stand.svg",
+      "motion": {
+        "z0": 1.02,
+        "z1": 1.08,
+        "c0": [
+          0.5,
+          0.5
+        ],
+        "c1": [
+          0.56,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #6 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE WASN'T.",
+          "y": 300,
+          "size": 100,
+          "max_w": 900,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "FOR YEARS.",
+          "y": 405,
+          "size": 100,
+          "max_w": 900,
+          "pop": false
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "duration": 4.4,
+      "svg": "scenes/03-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "SHE WAS",
+          "y": 380,
+          "size": 56,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "A VICTIM",
+          "y": 445,
+          "size": 56,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "SHE HAD HER",
+          "y": 380,
+          "size": 52,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        },
+        {
+          "text": "MOM KILLED",
+          "y": 445,
+          "size": 56,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 3.5,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 95,
+          "end": 3.2
+        },
+        {
+          "text": "JURY #6 · REAL CASE",
+          "x": 300,
+          "y": 190,
+          "size": 44,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 290,
+          "size": 58,
+          "max_w": 900,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "end": 3.2
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 420,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 3.2,
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 420,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "end": 3.2,
+          "pop": false
+        },
+        {
+          "text": "Real outcome tomorrow 👀 · Follow ⚖️",
+          "y": 530,
+          "size": 36,
+          "max_w": 900,
+          "pop": false,
+          "end": 3.2
+        },
+        {
+          "text": "HER MOM SAID",
+          "y": 300,
+          "size": 92,
+          "max_w": 900,
+          "pop": false,
+          "start": 3.2
+        },
+        {
+          "text": "SHE WAS SICK",
+          "y": 400,
+          "size": 92,
+          "max_w": 900,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 3.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.5
+        }
+      ]
+    }
+  ]
+}

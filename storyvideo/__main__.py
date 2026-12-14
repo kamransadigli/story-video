@@ -106,8 +106,9 @@ def main():
         cap_end = ln["at"] + dur + 0.25
         if not story.get("fade", True):  # looping video: clear captions before the final frames
             cap_end = min(cap_end, total - 0.3)
-        captions += video.caption_events(ln["text"], ln["at"], dur, cap_end,
-                                         samples=x, sr=sr, caption_y=ln.get("caption_y"))
+        if story.get("captions", True) and ln.get("caption", True):
+            captions += video.caption_events(ln["text"], ln["at"], dur, cap_end,
+                                             samples=x, sr=sr, caption_y=ln.get("caption_y"))
         print(f"   line {ln['at']:.2f}-{ln['at'] + dur:.2f}s  {ln['text'][:50]}")
         if ln["at"] + dur > total:
             print(f"   WARNING: line ends after the video ({total:.2f}s)")

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#2a2030"/>
+  <ellipse cx="540" cy="900" rx="700" ry="700" fill="url(#lamp)" opacity="0.4"/>
+  <text x="540" y="340" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="66" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">JURY #6: WHAT REALLY HAPPENED ⚖️</text>
+  <text x="540" y="410" text-anchor="middle" font-family="Oswald" font-weight="400" font-size="38" fill="#e6d8c4">REAL CASE · MISSOURI</text>
+  <text x="540" y="500" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="46" fill="#e6d8c4">You voted:</text>
+  <rect x="100" y="530" width="420" height="120" rx="60" fill="#d22832" stroke="#15141f" stroke-width="6"/>
+  <text x="310" y="610" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="56" fill="#ffffff">GUILTY __%</text>
+  <rect x="560" y="530" width="420" height="120" rx="60" fill="#289646" stroke="#15141f" stroke-width="6"/>
+  <text x="770" y="610" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="52" fill="#ffffff">NOT GUILTY __%</text>
+  <rect x="80" y="720" width="920" height="200" rx="30" fill="#fbf6e6" stroke="#15141f" stroke-width="6"/>
+  <text x="540" y="800" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="50" fill="#14141a">She got 10 years.</text>
+  <text x="540" y="875" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="50" fill="#14141a">Her boyfriend got <tspan fill="#d22832">LIFE</tspan>.</text>
+  <text x="540" y="1080" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="112" fill="#ffd640" stroke="#15141f" stroke-width="10" paint-order="stroke">SHE WAS FREED</text>
+  <text x="540" y="1205" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="112" fill="#ffd640" stroke="#15141f" stroke-width="10" paint-order="stroke">IN 2023</text>
+  <text x="540" y="1420" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="60" fill="#ffffff">Fair or not? 👇</text>
+  <text x="540" y="1585" text-anchor="middle" font-family="Oswald" font-weight="400" font-size="40" fill="#e6d8c4">New case every day ⚖️</text>
+</svg>

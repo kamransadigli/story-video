@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#room" width="1080" height="1920"/>
+  <g transform="translate(460 470) scale(1.2) translate(-460 -470)">
+  <path d="M300 1000 L300 780 C300 736 350 712 410 708 L510 708 C570 712 620 736 620 780 L620 1000 Z" fill="#ffd66a" stroke="#15141f" stroke-width="6"/>
+  <use href="#momH" x="260" y="466" width="400" height="300"/>
+  <use href="#chairN" width="1080" height="1920"/>
+  <path d="M312 790 C296 860 310 930 360 968" fill="none" stroke="#f0c040" stroke-width="34" stroke-linecap="round"/>
+  <path d="M608 790 C624 860 610 930 560 968" fill="none" stroke="#f0c040" stroke-width="34" stroke-linecap="round"/>
+  <ellipse cx="372" cy="968" rx="34" ry="22" fill="#f4cdb0" stroke="#15141f" stroke-width="4"/><ellipse cx="548" cy="968" rx="34" ry="22" fill="#f4cdb0" stroke="#15141f" stroke-width="4"/></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

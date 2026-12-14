@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#room" width="1080" height="1920"/>
+  <g transform="translate(30 230) scale(0.78)"><use href="#chairE" width="1080" height="1920"/></g>
+  <g transform="translate(190 0)">
+    <path d="M410 1060 L396 1300" stroke="#f6f0ff" stroke-width="62" stroke-linecap="round"/><path d="M500 1060 L538 1290" stroke="#f6f0ff" stroke-width="62" stroke-linecap="round"/>
+    <path d="M410 1060 L396 1300 M500 1060 L538 1290" stroke="#15141f" stroke-width="4" fill="none" opacity="0"/>
+    <ellipse cx="388" cy="1318" rx="46" ry="18" fill="#ffffff" stroke="#15141f" stroke-width="4"/><ellipse cx="552" cy="1306" rx="46" ry="18" fill="#ffffff" stroke="#15141f" stroke-width="4"/>
+    <path d="M370 1080 L370 840 C370 806 396 790 420 788 L500 788 C524 790 550 806 550 840 L550 1080 Z" fill="#8ac8f0" stroke="#15141f" stroke-width="6"/>
+    <path d="M376 830 C340 900 336 960 352 1010" fill="none" stroke="#5a9ac8" stroke-width="40" stroke-linecap="round"/>
+    <path d="M544 830 C590 880 610 930 604 980" fill="none" stroke="#5a9ac8" stroke-width="40" stroke-linecap="round"/>
+    <circle cx="354" cy="1014" r="20" fill="#f2c6a4" stroke="#15141f" stroke-width="4"/><circle cx="604" cy="984" r="20" fill="#f2c6a4" stroke="#15141f" stroke-width="4"/>
+    <use href="#gN" x="260" y="546" width="400" height="300"/>
+  </g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

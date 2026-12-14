@@ -671,9 +671,30 @@ def music_piano(dur, bpm=66):
     return _lp(out[:n], 3500)
 
 
+def music_musicbox(dur, start_gap=0.34, slow=0.16):
+    """Soft music box (original tune): bell-like plucks that slow down (ritardando) and stop at dur."""
+    n = int(dur * SR)
+    out = np.zeros(n + 4 * SR)
+    tune = [76, 79, 84, 79, 81, 79, 76, 74, 76, 72, 74, 76, 79, 77, 76, 74]
+    harm = ((1, 1.0), (2, 0.18), (3.0, 0.06), (5.4, 0.05))
+    t, k, gap = 0.05, 0, start_gap
+    while t < dur - 0.25:
+        x = _pluck(_note(tune[k % len(tune)]), 2.5, 2.6, harm) * 0.25
+        a = int(t * SR)
+        out[a:a + len(x)] += x
+        if k % 4 == 0:  # soft low note under each bar
+            y = _pluck(_note(tune[k % len(tune)] - 24), 2.5, 2.2, harm) * 0.12
+            out[a:a + len(y)] += y
+        k += 1
+        gap *= 1 + slow
+        t += gap
+    return _hp(out[:n], 180)
+
+
 def music_sections(total, sections):
-    """[{"track": "playful"|"piano"|"noir", "from": s, "to": s}] -> one bed; gaps are silence."""
-    makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir}
+    """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
+    makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,
+              "musicbox": music_musicbox, "drone": music_drone}
     bed = np.zeros(int(total * SR))
     for sec in sections:
         a, b = int(sec["from"] * SR), int(min(total, sec.get("to", total)) * SR)
