@@ -536,6 +536,16 @@ def sfx_thud(dur=0.5):
 SFX["thud"] = (sfx_thud, 0.6)
 
 
+def sfx_chime(dur=1.6):
+    """Soft cabin 'seatbelt sign' chime: one gentle bell tone."""
+    t = _t(dur)
+    out = (np.sin(2 * np.pi * 1046.5 * t) + 0.3 * np.sin(2 * np.pi * 2093 * t) * np.exp(-t * 3)) * np.exp(-t * 2.6)
+    return _norm(out * np.minimum(1, t / 0.006), 0.8)
+
+
+SFX["chime"] = (sfx_chime, 0.35)
+
+
 def ambience_cabin(dur):
     """Airplane cabin: steady low engine rumble + soft hiss + faint hum."""
     t = _t(dur)

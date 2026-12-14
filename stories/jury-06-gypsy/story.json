@@ -5,6 +5,10 @@
   "captions": false,
   "fade": false,
   "vignette": 40,
+  "layout": {
+    "cx": 470,
+    "max_w": 880
+  },
   "music_sections": [
     {
       "track": "musicbox",

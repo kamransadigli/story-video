@@ -157,7 +157,7 @@ PUSH = lambda z0, z1, c=(0.45, 0.45), c1=None: {"z0": z0, "z1": z1, "c0": list(c
 B1, B2, B3, END = 5.0, 4.0, 4.4, 3.5          # beat lengths -> total 16.9s
 story = {
  "title": "Jury #6: She Wasn't Sick (real case)", "voice": "am_michael", "speed": 0.9,
- "captions": False, "fade": False, "vignette": 40,
+ "captions": False, "fade": False, "vignette": 40, "layout": {"cx": 470, "max_w": 880},
  "music_sections": [{"track": "musicbox", "from": 0.0, "to": 5.0, "fade_out": 0.4},
                     {"track": "drone", "from": 9.0, "to": 16.9, "fade_in": 0.8, "fade_out": 0.6, "gain": 0.8}],
  "music_volume": 0.55, "ambience": "suburb", "ambience_volume": 0.05,
