@@ -1,0 +1,543 @@
+{
+  "title": "Jury #8: The $50 Wedding Gift",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "captions": false,
+  "fade": false,
+  "vignette": 40,
+  "layout": {
+    "cx": 470,
+    "max_w": 880
+  },
+  "music_sections": [
+    {
+      "track": "wedding",
+      "from": 0.0,
+      "to": 5.0,
+      "fade_out": 0.6,
+      "gain": 0.9
+    },
+    {
+      "track": "drone",
+      "from": 5.0,
+      "to": 16.9,
+      "fade_in": 0.8,
+      "fade_out": 0.05,
+      "gain": 0.6
+    }
+  ],
+  "music_volume": 0.5,
+  "lines": [
+    {
+      "at": 0.4,
+      "text": "The bride texted a guest: “You only gave fifty dollars?”",
+      "say": "The bride texted a guest: \"You only gave fifty dollars?\""
+    },
+    {
+      "at": 5.1,
+      "text": "Her wedding cost two hundred per guest."
+    },
+    {
+      "at": 9.3,
+      "text": "He posted the text."
+    },
+    {
+      "at": 13.5,
+      "text": "Guilty, or not guilty?"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 5.0,
+      "svg": "scenes/01-bride.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.43,
+          0.51
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #8",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE ASKED A",
+          "y": 270,
+          "size": 76,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "WEDDING GUEST",
+          "y": 350,
+          "size": 76,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "FOR MORE MONEY",
+          "y": 430,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 4.0,
+      "svg": "scenes/02-table.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #8",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HER WEDDING COST",
+          "y": 280,
+          "size": 72,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "$200 PER GUEST.",
+          "y": 365,
+          "size": 72,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "HE GAVE $50",
+          "y": 455,
+          "size": 80,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "kaching",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "duration": 4.0,
+      "svg": "scenes/03-post.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.48
+        ],
+        "c1": [
+          0.45,
+          0.48
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #8",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HE POSTED HER TEXT.",
+          "y": 285,
+          "size": 64,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "9M VIEWS",
+          "y": 395,
+          "size": 110,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ]
+        },
+        {
+          "text": "😂",
+          "x": 150,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 0.3,
+          "end": 2.8
+        },
+        {
+          "text": "😡",
+          "x": 820,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 0.6,
+          "end": 3.1
+        },
+        {
+          "text": "😂",
+          "x": 230,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 1.1,
+          "end": 3.6
+        },
+        {
+          "text": "😡",
+          "x": 780,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 1.6,
+          "end": 4.0
+        },
+        {
+          "text": "😂",
+          "x": 120,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 2.2,
+          "end": 4.0
+        },
+        {
+          "text": "😡",
+          "x": 840,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 2.6,
+          "end": 4.0
+        },
+        {
+          "text": "😂",
+          "x": 200,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 3.0,
+          "end": 4.0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.3
+        },
+        {
+          "name": "pop",
+          "at": 0.6
+        },
+        {
+          "name": "pop",
+          "at": 1.1
+        },
+        {
+          "name": "pop",
+          "at": 1.6
+        },
+        {
+          "name": "pop",
+          "at": 2.2
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 2.3,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.03,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 235,
+          "size": 56,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "COVER YOUR",
+          "y": 400,
+          "size": 56,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "PLATE",
+          "y": 470,
+          "size": 68,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "A GIFT IS",
+          "y": 400,
+          "size": 56,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        },
+        {
+          "text": "A GIFT",
+          "y": 470,
+          "size": 68,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 1.6,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.03,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 95,
+          "end": 1.3
+        },
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 235,
+          "size": 56,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "end": 1.3
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 370,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 1.3,
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 370,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "end": 1.3,
+          "pop": false
+        },
+        {
+          "text": "Send this to the friend who's",
+          "y": 480,
+          "size": 40,
+          "max_w": 880,
+          "pop": false,
+          "end": 1.3
+        },
+        {
+          "text": "getting married 😭 · Follow ⚖️",
+          "y": 534,
+          "size": 40,
+          "max_w": 880,
+          "pop": false,
+          "end": 1.3
+        },
+        {
+          "text": "JURY #8",
+          "x": 160,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 1.3
+        },
+        {
+          "text": "SHE ASKED A",
+          "y": 270,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "start": 1.3
+        },
+        {
+          "text": "WEDDING GUEST",
+          "y": 350,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "start": 1.3
+        },
+        {
+          "text": "FOR MORE MONEY",
+          "y": 430,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.3
+        }
+      ]
+    }
+  ]
+}

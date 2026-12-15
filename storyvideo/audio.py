@@ -701,10 +701,59 @@ def music_musicbox(dur, start_gap=0.34, slow=0.16):
     return _hp(out[:n], 180)
 
 
+def music_wedding(dur, bpm=96):
+    """Soft original wedding waltz (3/4): warm bass on 1, light chords on 2 and 3, a bell melody on top."""
+    n = int(dur * SR)
+    out = np.zeros(n + 4 * SR)
+    beat = 60.0 / bpm
+    prog = [(48, (60, 64, 67)), (53, (60, 65, 69)), (55, (59, 62, 67)), (48, (60, 64, 67))]
+    mel = [(76, 0), (79, 1), (77, 2), (76, 0), (74, 0), (72, 2), (74, 0), (79, 0), (76, 0), (72, 0), (74, 1), (72, 2)]
+    harm = ((1, 1.0), (2, 0.3), (3, 0.1), (4, 0.05))
+    bars = int(dur / (3 * beat)) + 1
+    for b in range(bars):
+        root, ch = prog[b % 4]
+        t0 = b * 3 * beat
+        for k in range(3):
+            a = int((t0 + k * beat) * SR)
+            if a >= n:
+                break
+            if k == 0:
+                x = _pluck(_note(root), 2.0, 2.4, harm) * 0.3
+            else:
+                x = sum(_pluck(_note(m), 1.2, 4.0, harm) for m in ch) * 0.08
+            out[a:a + len(x)] += x
+        m, off = mel[b * 1 % len(mel)]
+        for j, (mm, oo) in enumerate((mel[(2 * b) % len(mel)], mel[(2 * b + 1) % len(mel)])):
+            a = int((t0 + (0 if j == 0 else 1.5) * beat) * SR)
+            if a < n:
+                x = _pluck(_note(mm), 2.0, 2.2, ((1, 1.0), (2, 0.15), (3.0, 0.05))) * 0.16
+                out[a:a + len(x)] += x
+    return _lp(out[:n], 5000)
+
+
+def sfx_kaching(dur=1.3):
+    """Cash register: short mechanical clack, then a bright bell 'ching' and a little coin rattle."""
+    t = _t(dur)
+    clack = _bp(rng.standard_normal(len(t)), 1500, 5000) * np.exp(-t * 90) * 0.9
+    tb = np.clip(t - 0.09, 0, None)
+    ring = sum(np.sin(2 * np.pi * f * tb) * g for f, g in ((2637, 1.0), (3520, 0.6), (4186, 0.35), (5274, 0.2)))
+    ring = ring * np.exp(-tb * 4.5) * (t >= 0.09)
+    coins = np.zeros(len(t))
+    for k in range(6):
+        a = int((0.12 + k * 0.045 + rng.uniform(0, 0.02)) * SR)
+        m = int(0.03 * SR)
+        if a + m < len(t):
+            coins[a:a + m] += np.sin(2 * np.pi * rng.uniform(4000, 6500) * t[:m]) * np.exp(-t[:m] * 120) * 0.35
+    return _norm(clack + ring + coins, 0.9)
+
+
+SFX["kaching"] = (sfx_kaching, 0.45)
+
+
 def music_sections(total, sections):
     """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
     makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,
-              "musicbox": music_musicbox, "drone": music_drone}
+              "musicbox": music_musicbox, "drone": music_drone, "wedding": music_wedding}
     bed = np.zeros(int(total * SR))
     for sec in sections:
         a, b = int(sec["from"] * SR), int(min(total, sec.get("to", total)) * SR)

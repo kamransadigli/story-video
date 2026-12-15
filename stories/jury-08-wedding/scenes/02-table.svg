@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#venue" width="1080" height="1920"/>
+  <rect x="0" y="880" width="1080" height="1040" fill="#ffffff"/><path d="M0 880 L1080 880" stroke="#15141f" stroke-width="6"/>
+  <g stroke="#f0e6ee" stroke-width="4"><path d="M60 890 L0 1920"/><path d="M180 890 L120 1920"/><path d="M300 890 L240 1920"/><path d="M420 890 L360 1920"/><path d="M540 890 L480 1920"/><path d="M660 890 L600 1920"/><path d="M780 890 L720 1920"/><path d="M900 890 L840 1920"/><path d="M1020 890 L960 1920"/></g>
+  <path d="M410 820 L410 900 M380 900 L440 900" stroke="#c8ccd6" stroke-width="8"/><path d="M380 700 C380 800 440 800 440 700 Z" fill="#fff4f8" opacity="0.8" stroke="#15141f" stroke-width="4"/>
+  <use href="#tent200" x="40" y="560" width="460" height="285"/>
+  <use href="#plate200" x="20" y="820" width="500" height="375"/>
+  <path d="M520 920 L520 1140 M538 920 L538 1000" stroke="#c8ccd6" stroke-width="8" stroke-linecap="round"/>
+  <use href="#card50" x="530" y="560" width="400" height="364"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
