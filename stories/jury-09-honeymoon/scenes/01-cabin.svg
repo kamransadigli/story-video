@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#cabin" width="1080" height="1920"/>
+  <use href="#seatBack" x="20" y="600" width="440" height="770"/>
+  <use href="#herNo" x="30" y="640" width="420" height="735"/>
+  <use href="#groomP" x="560" y="486" width="380" height="665"/>
+  <path d="M640 790 C600 760 540 760 480 790" stroke="#2a3a6a" stroke-width="44" stroke-linecap="round" fill="none"/>
+  <ellipse cx="474" cy="792" rx="26" ry="22" fill="#f0c8a4" stroke="#15141f" stroke-width="4"/><path d="M456 790 L418 794" stroke="#f0c8a4" stroke-width="14" stroke-linecap="round"/>
+  <use href="#brideP" x="400" y="620" width="380" height="665"/>
+  <rect x="0" y="1310" width="1080" height="610" fill="#2f62a8" stroke="#15141f" stroke-width="6"/><rect x="0" y="1310" width="1080" height="40" fill="#24508a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f4ecdc"/>
+  <clipPath id="cl"><rect x="20" y="320" width="440" height="880" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="320" width="440" height="880" rx="30"/></clipPath>
+  <rect x="20" y="320" width="440" height="880" rx="30" fill="#b8e4b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="320" width="440" height="880" rx="30" fill="#f6b4b4" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)"><g transform="translate(40 600) rotate(-8 200 120) scale(0.52)"><use href="#pass9" width="760" height="440"/></g>
+    <rect x="70" y="860" width="340" height="160" rx="30" fill="#2a9a4a" stroke="#15141f" stroke-width="6"/>
+    <text x="240" y="972" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="110" fill="#ffffff">+$60</text></g>
+  <g clip-path="url(#cr)"><use href="#groomS" x="680" y="600" width="260" height="455"/><use href="#brideS" x="470" y="640" width="260" height="455"/>
+    <text x="698" y="640" text-anchor="middle" font-size="80">💔</text></g>
+  <text x="469" y="560" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

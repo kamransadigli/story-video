@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#cabin" width="1080" height="1920"/>
+  <use href="#groomF" x="540" y="500" width="400" height="700"/>
+  <path d="M640 1000 C600 980 560 960 530 950" stroke="#2a3a6a" stroke-width="54" stroke-linecap="round" fill="none"/>
+  <g transform="rotate(-4 300 940)"><rect x="80" y="610" width="440" height="640" rx="56" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+    <rect x="100" y="636" width="400" height="588" rx="38" fill="#ffffff"/><svg x="100" y="660" width="400" height="380" viewBox="40 560 700 665" preserveAspectRatio="xMidYMid slice"><use href="#cabin" width="1080" height="1920"/><use href="#seatBack" x="20" y="600" width="440" height="770"/><use href="#herCalm" x="30" y="640" width="420" height="735"/></svg><circle cx="300" cy="850" r="50" fill="#000000" opacity="0.45"/><path d="M284 824 L284 876 L328 850 Z" fill="#ffffff"/><text x="300" y="1150" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="120" fill="#e02838">👁 10M</text><text x="300" y="1200" text-anchor="middle" font-family="Inter" font-weight="700" font-size="32" fill="#7a7a86">views</text>
+    <circle cx="460" cy="680" r="12" fill="#ff3040"/>
+    <ellipse cx="516" cy="960" rx="34" ry="42" fill="#f0c8a4" stroke="#15141f" stroke-width="4"/></g>
+  <rect x="0" y="1310" width="1080" height="610" fill="#2f62a8" stroke="#15141f" stroke-width="6"/><rect x="0" y="1310" width="1080" height="40" fill="#24508a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
