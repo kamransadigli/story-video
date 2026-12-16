@@ -750,6 +750,17 @@ def sfx_kaching(dur=1.3):
 SFX["kaching"] = (sfx_kaching, 0.45)
 
 
+def sfx_ac(dur=1.8):
+    """Car AC switching on: soft fan click, then a cool airy blow that swells and settles."""
+    t = _t(dur)
+    air = _bp(rng.standard_normal(len(t)), 500, 3500) * np.minimum(1, t / 0.35) * np.exp(-np.clip(t - 1.0, 0, None) * 2.5)
+    click = _hp(rng.standard_normal(len(t)), 2000) * np.exp(-t * 120) * 0.6
+    return _norm(air + click, 0.8)
+
+
+SFX["ac"] = (sfx_ac, 0.4)
+
+
 def music_sections(total, sections):
     """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
     makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,

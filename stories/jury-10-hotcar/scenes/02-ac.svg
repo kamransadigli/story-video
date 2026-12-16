@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#bfe6ff"/>
+  <path d="M0 440 L1080 440 L1080 700 L0 700 Z" fill="#cfeeff"/><circle cx="820" cy="520" r="50" fill="#ffd640"/>
+  <path d="M0 640 C300 600 780 600 1080 640 L1080 1920 L0 1920 Z" fill="#d8d2c8" stroke="#15141f" stroke-width="6"/>
+  <rect x="80" y="660" width="760" height="230" rx="30" fill="#1e3a6a" stroke="#15141f" stroke-width="7"/>
+  <text x="460" y="830" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="150" fill="#7ad8ff">AC ON ❄️</text>
+  <g transform="translate(120 960)"><rect width="200" height="110" rx="20" fill="#8a8a96" stroke="#15141f" stroke-width="5"/><path d="M14 24 L186 24" stroke="#4a4a56" stroke-width="8"/><path d="M14 46 L186 46" stroke="#4a4a56" stroke-width="8"/><path d="M14 68 L186 68" stroke="#4a4a56" stroke-width="8"/><path d="M14 90 L186 90" stroke="#4a4a56" stroke-width="8"/></g><g transform="translate(520 960)"><rect width="200" height="110" rx="20" fill="#8a8a96" stroke="#15141f" stroke-width="5"/><path d="M14 24 L186 24" stroke="#4a4a56" stroke-width="8"/><path d="M14 46 L186 46" stroke="#4a4a56" stroke-width="8"/><path d="M14 68 L186 68" stroke="#4a4a56" stroke-width="8"/><path d="M14 90 L186 90" stroke="#4a4a56" stroke-width="8"/></g>
+  <g fill="none" stroke="#7ad8ff" stroke-width="8" stroke-linecap="round"><path d="M160 1080 C140 1130 180 1170 160 1220"/><path d="M220 1080 C200 1130 240 1170 220 1220"/><path d="M280 1080 C260 1130 300 1170 280 1220"/><path d="M560 1080 C540 1130 580 1170 560 1220"/><path d="M620 1080 C600 1130 640 1170 620 1220"/><path d="M680 1080 C660 1130 700 1170 680 1220"/></g>
+  <text x="430" y="1060" text-anchor="middle" font-size="64">❄️</text>
+  <use href="#dog" x="150" y="1100" width="240" height="208"/>
+  <g transform="translate(620 1090) rotate(-12)"><rect width="150" height="230" rx="44" fill="#2a2a36" stroke="#15141f" stroke-width="6"/>
+    <circle cx="75" cy="70" r="40" fill="#4adf6a" stroke="#15141f" stroke-width="4"/><text x="75" y="80" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="26" fill="#14141a">START</text>
+    <circle cx="45" cy="160" r="20" fill="#8a8a96"/><circle cx="105" cy="160" r="20" fill="#8a8a96"/>
+    <rect x="58" y="-60" width="34" height="70" rx="8" fill="#c8ccd6" stroke="#15141f" stroke-width="4"/></g>
+  <ellipse cx="720" cy="1280" rx="60" ry="44" fill="#e8b48c" stroke="#15141f" stroke-width="4"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
