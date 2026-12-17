@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#apt" width="1080" height="1920"/>
+  <use href="#selSad" x="500" y="560" width="400" height="700"/>
+  <g transform="translate(120 600) rotate(-4)"><use href="#granny" width="380" height="464"/></g>
+  <path d="M560 940 C520 980 480 1000 460 1010" fill="none" stroke="#9a9aa6" stroke-width="44" stroke-linecap="round"/><ellipse cx="456" cy="1010" rx="26" ry="24" fill="#f2c8a4" stroke="#15141f" stroke-width="4"/>
+  <rect x="0" y="1180" width="1080" height="40" fill="#b07a40" stroke="#15141f" stroke-width="5"/>
+  <g transform="translate(480 1090) rotate(-6)"><path d="M0 0 L380 0 L380 220 L0 220 Z" fill="#f6ead0" stroke="#15141f" stroke-width="6"/><path d="M0 0 L190 110 L380 0" fill="none" stroke="#15141f" stroke-width="5"/>
+    <text x="190" y="190" text-anchor="middle" font-family="Marker" font-size="44" fill="#2a3a8a">Grandma's savings</text></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

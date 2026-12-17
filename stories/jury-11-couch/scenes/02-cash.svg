@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#apt" width="1080" height="1920"/>
+  <rect x="80" y="880" width="840" height="260" rx="50" fill="#6aa86a" stroke="#15141f" stroke-width="7"/><rect x="600" y="930" width="56" height="44" rx="6" fill="#8ac07a" stroke="#15141f" stroke-width="3" stroke-dasharray="6 5"/>
+  <clipPath id="cb"><rect width="1080" height="1200"/></clipPath><g clip-path="url(#cb)"><use href="#herWow" x="540" y="560" width="400" height="700"/></g>
+  <rect x="210" y="1100" width="290" height="100" fill="#5a3a24" stroke="#15141f" stroke-width="5"/>
+  <use href="#stack" x="220" y="1100" width="130" height="78"/><use href="#stack" x="350" y="1100" width="130" height="78"/><use href="#stack" x="230" y="1050" width="130" height="78"/><use href="#stack" x="360" y="1050" width="130" height="78"/><use href="#stack" x="290" y="1006" width="130" height="78"/>
+  <rect x="500" y="1080" width="300" height="120" rx="30" fill="#6aa86a" stroke="#15141f" stroke-width="6"/><rect x="660" y="1110" width="56" height="44" rx="6" fill="#8ac07a" stroke="#15141f" stroke-width="3" stroke-dasharray="6 5"/><rect x="200" y="1190" width="600" height="110" rx="20" fill="#4a8a52" stroke="#15141f" stroke-width="6"/><rect x="60" y="960" width="160" height="340" rx="50" fill="#6aa86a" stroke="#15141f" stroke-width="7"/><rect x="780" y="960" width="160" height="340" rx="50" fill="#6aa86a" stroke="#15141f" stroke-width="7"/><path d="M110 1300 L100 1340 M890 1300 L900 1340" stroke="#6a4a2a" stroke-width="16" stroke-linecap="round"/>
+  <g transform="rotate(-28 360 900)"><rect x="200" y="840" width="300" height="120" rx="30" fill="#6aa86a" stroke="#15141f" stroke-width="6"/></g>
+  <path d="M600 880 C520 860 470 840 440 820" fill="none" stroke="#d8a820" stroke-width="44" stroke-linecap="round"/><ellipse cx="436" cy="816" rx="26" ry="24" fill="#8a5a3a" stroke="#15141f" stroke-width="4"/>
+  <g fill="#ffd640"><path d="M187 971 l10 -24 l10 24 l24 10 l-24 10 l-10 24 l-10 -24 l-24 -10 Z"/><path d="M281 915 l10 -24 l10 24 l24 10 l-24 10 l-10 24 l-10 -24 l-24 -10 Z"/><path d="M432 935 l10 -24 l10 24 l24 10 l-24 10 l-10 24 l-10 -24 l-24 -10 Z"/></g>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

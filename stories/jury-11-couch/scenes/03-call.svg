@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffe6cc"/>
+  <clipPath id="cl"><rect x="20" y="520" width="440" height="760" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="520" width="440" height="760" rx="30"/></clipPath>
+  <rect x="20" y="520" width="440" height="760" rx="30" fill="#fff4d8" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="520" width="440" height="760" rx="30" fill="#dceeff" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)"><use href="#herWorry" x="40" y="620" width="380" height="665"/>
+    <path d="M330 900 C370 860 370 800 340 760" fill="none" stroke="#d8a820" stroke-width="40" stroke-linecap="round"/>
+    <rect x="300" y="700" width="50" height="96" rx="10" fill="#22222a" stroke="#15141f" stroke-width="4"/><ellipse cx="334" cy="770" rx="24" ry="22" fill="#8a5a3a" stroke="#15141f" stroke-width="4"/>
+    <use href="#stack" x="60" y="1130" width="150" height="90"/><use href="#stack" x="200" y="1150" width="150" height="90"/></g>
+  <g clip-path="url(#cr)"><use href="#selCalm" x="510" y="620" width="380" height="665"/>
+    <path d="M600 900 C560 860 560 800 590 760" fill="none" stroke="#9a9aa6" stroke-width="40" stroke-linecap="round"/>
+    <rect x="580" y="700" width="50" height="96" rx="10" fill="#22222a" stroke="#15141f" stroke-width="4"/><ellipse cx="596" cy="770" rx="24" ry="22" fill="#f2c8a4" stroke="#15141f" stroke-width="4"/></g>
+  <circle cx="469" cy="600" r="56" fill="#4adf6a" stroke="#15141f" stroke-width="6"/><text x="469" y="622" text-anchor="middle" font-size="60">📞</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

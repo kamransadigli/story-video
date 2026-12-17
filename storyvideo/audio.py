@@ -761,6 +761,52 @@ def sfx_ac(dur=1.8):
 SFX["ac"] = (sfx_ac, 0.4)
 
 
+def sfx_poof(dur=0.6):
+    """Soft cushion 'poof': a low, muffled puff of air."""
+    t = _t(dur)
+    puff = _lp(rng.standard_normal(len(t)), 700) * np.minimum(1, t / 0.02) * np.exp(-t * 9)
+    thump = np.sin(2 * np.pi * np.cumsum(90 + 60 * np.exp(-t * 30)) / SR) * np.exp(-t * 14) * 0.6
+    return _norm(puff + thump, 0.8)
+
+
+def sfx_sting(dur=1.4):
+    """Surprised 'whoa' music sting: a quick upward run into a bright held major chord."""
+    n = int(dur * SR)
+    out = np.zeros(n + SR)
+    for k, m in enumerate((60, 64, 67, 72)):
+        x = _pluck(_note(m), 0.4, 6.0, ((1, 1.0), (2, 0.3))) * 0.5
+        a = int(k * 0.05 * SR)
+        out[a:a + len(x)] += x
+    t = _t(dur - 0.2)
+    chord = sum(np.sin(2 * np.pi * _note(m) * t * (1 + 0.004 * np.sin(2 * np.pi * 5 * t))) for m in (72, 76, 79, 84))
+    a = int(0.2 * SR)
+    out[a:a + len(t)] += chord * np.minimum(1, t / 0.03) * np.exp(-t * 2.2) * 0.35
+    return _norm(out[:n], 0.85)
+
+
+def sfx_ring(dur=1.6):
+    """Phone ringing: two short warbling rings."""
+    t = _t(dur)
+    tone = (np.sin(2 * np.pi * 440 * t) + np.sin(2 * np.pi * 480 * t)) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 20 * t)))
+    gate = ((t % 0.8) < 0.5).astype(float)
+    return _norm(_lp(tone * gate, 3000), 0.7)
+
+
+def sfx_scratch(dur=0.45):
+    """Record scratch: a noisy back-and-forth pitch sweep."""
+    t = _t(dur)
+    f = 300 + 1800 * np.abs(np.sin(2 * np.pi * 2.2 * t))
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    noise = _bp(rng.standard_normal(len(t)), 800, 5000)
+    return _norm((tone * 0.6 + noise * 0.8) * np.exp(-t * 3.5) * np.minimum(1, t / 0.01), 0.9)
+
+
+SFX["poof"] = (sfx_poof, 0.5)
+SFX["sting"] = (sfx_sting, 0.4)
+SFX["ring"] = (sfx_ring, 0.35)
+SFX["scratch"] = (sfx_scratch, 0.6)
+
+
 def music_sections(total, sections):
     """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
     makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,

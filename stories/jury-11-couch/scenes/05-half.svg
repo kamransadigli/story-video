@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#apt" width="1080" height="1920"/>
+  <rect x="560" y="420" width="380" height="900" fill="#a86a3a" stroke="#15141f" stroke-width="8"/><rect x="590" y="450" width="320" height="870" fill="#f6dcb0"/>
+  <use href="#selShock" x="560" y="560" width="380" height="665"/>
+  <use href="#stack" x="40" y="980" width="160" height="96"/>
+  <use href="#herSly" x="60" y="600" width="400" height="700"/>
+  <path d="M90 900 C70 960 80 1010 110 1040" fill="none" stroke="#d8a820" stroke-width="44" stroke-linecap="round"/>
+  <path d="M430 900 C480 930 520 950 560 960" fill="none" stroke="#d8a820" stroke-width="44" stroke-linecap="round"/>
+  <g transform="translate(540 900) rotate(-8)"><use href="#stack" width="170" height="102"/></g>
+  <ellipse cx="560" cy="964" rx="28" ry="24" fill="#8a5a3a" stroke="#15141f" stroke-width="4"/>
+  <rect x="0" y="1300" width="1080" height="620" fill="#d89a5a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
