@@ -807,6 +807,53 @@ SFX["ring"] = (sfx_ring, 0.35)
 SFX["scratch"] = (sfx_scratch, 0.6)
 
 
+
+def sfx_slam(dur=0.6):
+    """Car door slam: low body thump + latch click."""
+    t = _t(dur)
+    body = np.sin(2 * np.pi * np.cumsum(60 + 70 * np.exp(-t * 35)) / SR) * np.exp(-t * 14)
+    knock = _lp(rng.standard_normal(len(t)), 900) * np.exp(-t * 30) * 0.7
+    latch = _hp(rng.standard_normal(len(t)), 2500) * (np.exp(-np.clip(t - 0.03, 0, None) * 150) * (t > 0.03)) * 0.5
+    return _norm(body + knock + latch, 0.9)
+
+
+def sfx_crunch(dur=0.35):
+    """Crunchy fry bite: three quick bursts of bright filtered noise."""
+    t = _t(dur)
+    out = np.zeros(len(t))
+    for st, g in ((0.0, 1.0), (0.06, 0.7), (0.13, 0.5)):
+        e = np.exp(-np.clip(t - st, 0, None) * 45) * (t >= st)
+        out += _bp(rng.standard_normal(len(t)), 1500, 7000) * e * g
+    return _norm(out, 0.8)
+
+
+def ambience_city(dur):
+    """Busy daytime street: traffic hum, passing cars, a far-off horn."""
+    t = _t(dur)
+    n = len(t)
+    hum = _lp(rng.standard_normal(n), 300) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.05 * t))
+    cars = np.zeros(n)
+    k = 0.5
+    while k < dur - 1.0:
+        a, ln = int(k * SR), int(2.2 * SR)
+        tt = np.arange(ln) / SR
+        whoosh = _bp(rng.standard_normal(ln), 200, 1800) * np.exp(-((tt - 1.1) / 0.45) ** 2)
+        b = min(n, a + ln)
+        cars[a:b] += whoosh[: b - a] * 0.8
+        k += rng.uniform(1.6, 3.2)
+    horn = np.zeros(n)
+    a = int(min(6.5, dur * 0.4) * SR)
+    ln = int(0.35 * SR)
+    tt = np.arange(ln) / SR
+    h = (np.sign(np.sin(2 * np.pi * 400 * tt)) + np.sign(np.sin(2 * np.pi * 500 * tt))) * np.sin(np.pi * tt / 0.35) * 0.12
+    if a + ln < n:
+        horn[a:a + ln] = _lp(h, 2000)
+    return _norm(hum + cars + horn, 1.0)
+
+
+SFX["slam"] = (sfx_slam, 0.6)
+SFX["crunch"] = (sfx_crunch, 0.45)
+
 def music_sections(total, sections):
     """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
     makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,
@@ -896,6 +943,8 @@ def mix(total, voice_clips, sfx_events, music="noir", music_volume=0.8, ambience
     amb = np.zeros(n)
     if ambience == "rain_train":
         amb = ambience_rain_train(total) * ambience_volume * (1 - 0.3 * env)
+    elif ambience == "city":
+        amb = ambience_city(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "suburb":
         amb = ambience_suburb(total) * ambience_volume * (1 - 0.3 * env)
     elif ambience == "snow":

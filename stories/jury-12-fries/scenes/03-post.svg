@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffe0b0"/>
+  <g opacity="0.45" stroke="#ffb870" stroke-width="60"><path d='M420 900 L1920 900'/><path d='M420 900 L1802 1484'/><path d='M420 900 L1465 1976'/><path d='M420 900 L964 2298'/><path d='M420 900 L376 2399'/><path d='M420 900 L-204 2264'/><path d='M420 900 L-686 1913'/><path d='M420 900 L-993 1402'/><path d='M420 900 L-1077 812'/><path d='M420 900 L-925 236'/><path d='M420 900 L-560 -235'/><path d='M420 900 L-41 -527'/><path d='M420 900 L551 -594'/><path d='M420 900 L1123 -425'/><path d='M420 900 L1583 -47'/><path d='M420 900 L1860 481'/></g>
+  <use href="#drvWorry" x="580" y="560" width="400" height="700"/>
+  <g transform="translate(700 1010) rotate(14)"><rect x="0" y="0" width="110" height="190" rx="18" fill="#1a1a22" stroke="#15141f" stroke-width="5"/>
+    <rect x="10" y="14" width="90" height="162" rx="10" fill="#ffffff"/><text x="55" y="112" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#e02838">6M</text></g>
+  <ellipse cx="752" cy="1196" rx="30" ry="26" fill="#c89068" stroke="#15141f" stroke-width="4"/>
+  <g transform="rotate(-4 300 960)"><rect x="90" y="640" width="440" height="680" rx="56" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+    <rect x="110" y="666" width="400" height="628" rx="38" fill="#ffffff"/><circle cx="160" cy="720" r="24" fill="#a68ae0"/><text x="198" y="732" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">@jess.rides</text><svg x="124" y="760" width="352" height="250" viewBox="440 560 600 427" preserveAspectRatio="xMidYMid slice"><use href="#street" width="1080" height="1920"/><g>
+    <rect x="410" y="716" width="230" height="64" rx="12" fill="#ffd640" stroke="#15141f" stroke-width="5"/>
+    <text x="525" y="764" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#15141f">RIDESHARE</text>
+    <path d="M60 1180 L60 960 C60 930 80 910 110 906 L240 898 L330 790 C342 778 360 774 380 774 L700 774 C720 774 736 780 748 794 L850 900 L960 912 C994 918 1010 944 1010 974 L1010 1180 Z" fill="#4a8ad8" stroke="#15141f" stroke-width="7"/>
+    <path d="M276 900 L346 806 C352 798 360 796 370 796 L512 796 L512 900 Z" fill="#cfeeff" stroke="#15141f" stroke-width="5"/>
+    <path d="M532 796 L690 796 C702 796 712 800 720 810 L800 900 L532 900 Z" fill="#bfe6ff" stroke="#15141f" stroke-width="5"/>
+    
+    <path d="M80 1000 L990 1000" stroke="#3a70b8" stroke-width="6"/><path d="M522 900 L522 1150" stroke="#15141f" stroke-width="4"/>
+    <rect x="600" y="960" width="50" height="14" rx="7" fill="#3a70b8" stroke="#15141f" stroke-width="3"/><rect x="312" y="905" width="200" height="230" rx="10" fill="#3a3040" stroke="#15141f" stroke-width="5"/><rect x="330" y="960" width="170" height="90" rx="20" fill="#7a5a8a" stroke="#15141f" stroke-width="4"/><rect x="420" y="1052" width="12" height="40" rx="4" fill="#ffd040" stroke="#15141f" stroke-width="2" transform="rotate(70 426 1072)"/><path d="M312 790 L312 1135 L150 1180 L150 830 Z" fill="#4a8ad8" stroke="#15141f" stroke-width="6"/><path d="M296 808 L296 900 L166 926 L166 846 Z" fill="#cfeeff" stroke="#15141f" stroke-width="4"/>
+    <circle cx="230" cy="1180" r="66" fill="#2a2a32" stroke="#15141f" stroke-width="6"/><circle cx="230" cy="1180" r="26" fill="#c8ccd6"/>
+    <circle cx="840" cy="1180" r="66" fill="#2a2a32" stroke="#15141f" stroke-width="6"/><circle cx="840" cy="1180" r="26" fill="#c8ccd6"/></g><use href="#drvMad" x="590" y="600" width="360" height="630"/><path d="M680 900 C640 960 600 1010 560 1040" fill="none" stroke="#1f7a7a" stroke-width="46" stroke-linecap="round"/><ellipse cx="548" cy="1050" rx="28" ry="24" fill="#c89068" stroke="#15141f" stroke-width="4"/><path d="M530 1062 L486 1098" stroke="#c89068" stroke-width="15" stroke-linecap="round"/><path d="M530 1062 L486 1098" stroke="#15141f" stroke-width="2" opacity="0.4"/></svg><text x="150" y="1080" font-size="58" fill="#ffb800">★</text><text x="214" y="1080" font-size="58" fill="#cfd2da">★</text><text x="278" y="1080" font-size="58" fill="#cfd2da">★</text><text x="342" y="1080" font-size="58" fill="#cfd2da">★</text><text x="406" y="1080" font-size="58" fill="#cfd2da">★</text><text x="130" y="1140" font-family="Inter" font-weight="800" font-size="28" fill="#14141a">KICKED ME OUT 4 FRIES 😤</text><text x="300" y="1250" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="120" fill="#e02838">👁 6M</text>
+    <ellipse cx="526" cy="1000" rx="34" ry="42" fill="#f2c8a0" stroke="#15141f" stroke-width="4"/></g>
+  <rect x="0" y="1360" width="1080" height="560" fill="#f2c88a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

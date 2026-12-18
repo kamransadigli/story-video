@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <use href="#street" width="1080" height="1920"/>
+  <g>
+    <rect x="410" y="716" width="230" height="64" rx="12" fill="#ffd640" stroke="#15141f" stroke-width="5"/>
+    <text x="525" y="764" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#15141f">RIDESHARE</text>
+    <path d="M60 1180 L60 960 C60 930 80 910 110 906 L240 898 L330 790 C342 778 360 774 380 774 L700 774 C720 774 736 780 748 794 L850 900 L960 912 C994 918 1010 944 1010 974 L1010 1180 Z" fill="#4a8ad8" stroke="#15141f" stroke-width="7"/>
+    <path d="M276 900 L346 806 C352 798 360 796 370 796 L512 796 L512 900 Z" fill="#cfeeff" stroke="#15141f" stroke-width="5"/>
+    <path d="M532 796 L690 796 C702 796 712 800 720 810 L800 900 L532 900 Z" fill="#bfe6ff" stroke="#15141f" stroke-width="5"/>
+    <use href="#nofood" x="352" y="806" width="150" height="100"/>
+    <path d="M80 1000 L990 1000" stroke="#3a70b8" stroke-width="6"/><path d="M522 900 L522 1150" stroke="#15141f" stroke-width="4"/>
+    <rect x="600" y="960" width="50" height="14" rx="7" fill="#3a70b8" stroke="#15141f" stroke-width="3"/><rect x="312" y="905" width="200" height="230" rx="10" fill="#3a3040" stroke="#15141f" stroke-width="5"/><rect x="330" y="960" width="170" height="90" rx="20" fill="#7a5a8a" stroke="#15141f" stroke-width="4"/><rect x="420" y="1052" width="12" height="40" rx="4" fill="#ffd040" stroke="#15141f" stroke-width="2" transform="rotate(70 426 1072)"/><path d="M312 790 L312 1135 L150 1180 L150 830 Z" fill="#4a8ad8" stroke="#15141f" stroke-width="6"/><path d="M296 808 L296 900 L166 926 L166 846 Z" fill="#cfeeff" stroke="#15141f" stroke-width="4"/>
+    <circle cx="230" cy="1180" r="66" fill="#2a2a32" stroke="#15141f" stroke-width="6"/><circle cx="230" cy="1180" r="26" fill="#c8ccd6"/>
+    <circle cx="840" cy="1180" r="66" fill="#2a2a32" stroke="#15141f" stroke-width="6"/><circle cx="840" cy="1180" r="26" fill="#c8ccd6"/></g>
+  <use href="#herShock" x="0" y="650" width="360" height="630"/><rect x="54" y="1440" width="252" height="480" fill="#a68ae0"/><path d="M54 1440 L54 1940 M306 1440 L306 1940" stroke="#15141f" stroke-width="4.5"/>
+  <use href="#fries" x="110" y="960" width="150" height="188"/><path d="M70 1190 C80 1140 100 1110 120 1100" fill="none" stroke="#8a6ec8" stroke-width="42" stroke-linecap="round"/><ellipse cx="126" cy="1096" rx="24" ry="22" fill="#f2c8a0" stroke="#15141f" stroke-width="4"/><path d="M300 1190 C290 1140 270 1110 248 1100" fill="none" stroke="#8a6ec8" stroke-width="42" stroke-linecap="round"/><ellipse cx="244" cy="1096" rx="24" ry="22" fill="#f2c8a0" stroke="#15141f" stroke-width="4"/>
+  <use href="#drvMad" x="590" y="600" width="360" height="630"/><rect x="644" y="1390" width="252" height="530" fill="#2a9a9a"/><path d="M644 1390 L644 1940 M896 1390 L896 1940" stroke="#15141f" stroke-width="4.5"/>
+  <path d="M680 900 C640 960 600 1010 560 1040" fill="none" stroke="#1f7a7a" stroke-width="46" stroke-linecap="round"/><ellipse cx="548" cy="1050" rx="28" ry="24" fill="#c89068" stroke="#15141f" stroke-width="4"/><path d="M530 1062 L486 1098" stroke="#c89068" stroke-width="15" stroke-linecap="round"/><path d="M530 1062 L486 1098" stroke="#15141f" stroke-width="2" opacity="0.4"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

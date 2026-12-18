@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f4ecdc"/>
+  <clipPath id="cl"><rect x="20" y="320" width="440" height="880" rx="30"/></clipPath>
+  <clipPath id="cr"><rect x="478" y="320" width="440" height="880" rx="30"/></clipPath>
+  <rect x="20" y="320" width="440" height="880" rx="30" fill="#b8e4b4" stroke="#15141f" stroke-width="6"/>
+  <rect x="478" y="320" width="440" height="880" rx="30" fill="#f6b4b4" stroke="#15141f" stroke-width="6"/>
+  <g clip-path="url(#cl)">
+    <path d="M20 640 L460 640 L460 1200 L20 1200 Z" fill="#4a8ad8" stroke="#15141f" stroke-width="6"/>
+    <rect x="50" y="660" width="380" height="330" rx="30" fill="#cfeeff" stroke="#15141f" stroke-width="6"/>
+    <use href="#nofood" x="65" y="700" width="350" height="233"/>
+    <rect x="400" y="1050" width="50" height="16" rx="8" fill="#3a70b8" stroke="#15141f" stroke-width="3"/></g>
+  <g clip-path="url(#cr)"><svg x="478" y="320" width="440" height="880" viewBox="0 500 600 1200" preserveAspectRatio="xMidYMid slice"><use href="#street" width="1080" height="1920"/></svg>
+    <use href="#herSad" x="520" y="660" width="360" height="630"/><use href="#fries" x="625" y="970" width="150" height="188"/><path d="M585 1200 C595 1150 615 1120 635 1110" fill="none" stroke="#8a6ec8" stroke-width="42" stroke-linecap="round"/><ellipse cx="641" cy="1106" rx="24" ry="22" fill="#f2c8a0" stroke="#15141f" stroke-width="4"/><path d="M815 1200 C805 1150 785 1120 763 1110" fill="none" stroke="#8a6ec8" stroke-width="42" stroke-linecap="round"/><ellipse cx="759" cy="1106" rx="24" ry="22" fill="#f2c8a0" stroke="#15141f" stroke-width="4"/></g>
+  <text x="469" y="560" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="80" fill="#ffffff" stroke="#15141f" stroke-width="10" paint-order="stroke">VS</text>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
