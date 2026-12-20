@@ -168,36 +168,40 @@ S.joinpath("story-verdict.svg").write_text('''<svg xmlns="http://www.w3.org/2000
 Y = [255, 214, 64]
 RED = [255, 90, 90]
 GRN = [110, 220, 120]
-top = [{"text": "JURY #14 · REAL CASE · CALIFORNIA", "x": 470, "y": 190, "size": 34, "color": Y, "pop": False}]
+top = [{"text": "JURY #14 · REAL CASE", "x": 470, "y": 190, "size": 40, "color": Y, "pop": False}]
 T = lambda text, y, size=80, color=None, **k: dict({"text": text, "y": y, "size": size, "max_w": 880, "pop": False}, **({"color": color} if color else {}), **k)
-hook = [T("HE DUMPED A WHOLE", 272, 68), T("DUMPSTER ON", 354, 76), T("HER DRIVEWAY", 440, 90, Y)]
+hook = [T("THIS YEAR · CALIFORNIA 2026", 262, 46, [255, 160, 70]), T("HE DUMPED A WHOLE", 334, 66), T("DUMPSTER ON", 410, 72), T("HER DRIVEWAY", 494, 86, Y)]
 PUSH = lambda z0, z1, c=(0.45, 0.5), c1=None: {"z0": z0, "z1": z1, "c0": list(c), "c1": list(c1 or c), "ease": "linear"}
 HEAD = [T("WAS HE WRONG?", 196, 64), T("GUILTY or NOT GUILTY? 👇", 266, 50, Y)]
-B1, B2, B3, SPL, BTN = 4.4, 4.4, 4.0, 2.6, 1.5          # -> 16.9s
+B1, B2, B3, SPL, BTN = 3.9, 3.7, 1.6, 2.1, 1.8          # faster cut (user asked: less slow)
+L2, L3 = B1 + 0.1, B1 + B2 + 0.05
+L4 = B1 + B2 + B3 + 0.15
+DEC, HIT = 1.7, 0.15
+FALL = [{"text": e, "x": x, "y": 900, "size": 110, "vy": 420, "start": st, "end": st + 0.9} for x, st, e in
+        ((420, 0.1, "📦"), (480, 0.5, "🪑"), (390, 0.9, "📦"), (460, 1.4, "📦"), (420, 1.9, "🛏️"), (480, 2.5, "📦"), (400, 3.0, "🪑"))]
 story = {
- "title": "Jury #14: The Dumpster", "voice": "am_michael", "speed": 0.9,
+ "title": "Jury #14: The Dumpster", "voice": "am_michael", "speed": 1.0,
  "captions": False, "fade": False, "vignette": 30, "layout": {"cx": 470, "max_w": 880},
  "music_sections": [{"track": "drone", "from": 0.0, "to": 16.9, "fade_in": 0.05, "fade_out": 0.05, "gain": 0.5}],
  "music_volume": 0.5, "ambience": "suburb", "ambience_volume": 0.12,
  "lines": [
-  {"at": 0.4, "text": "He dumped a whole dumpster on her driveway."},
-  {"at": 4.6, "text": "His company says she never paid seven hundred dollars."},
-  {"at": 9.1, "text": "She says she did."},
-  {"at": 13.0, "text": "Was he wrong?"},
-  {"at": 14.8, "text": "Guilty, or not guilty?"}],
+  {"at": 0.2, "text": "This year, a driver dumped a whole dumpster on her driveway."},
+  {"at": L2, "text": "His company says she never paid seven hundred dollars."},
+  {"at": L3, "text": "She says she did."},
+  {"at": L4, "text": "Guilty, or not guilty?"}],
  "shots": [
-  {"id": "01", "duration": B1, "svg": "scenes/01-driveway.svg", "motion": PUSH(1.0, 1.06, (0.45, 0.5)), "punch": False,
-   "overlays": top + hook, "sfx": [{"name": "hydraulic", "at": 0.0}, {"name": "crash", "at": 0.15}]},
-  {"id": "02", "duration": B2, "svg": "scenes/02-invoice.svg", "motion": PUSH(1.0, 1.05, (0.45, 0.5)), "punch": False,
+  {"id": "01", "duration": B1, "svg": "scenes/01-driveway.svg", "motion": PUSH(1.0, 1.10, (0.45, 0.5)), "punch": False,
+   "overlays": top + hook + FALL, "sfx": [{"name": "hydraulic", "at": 0.0}, {"name": "crash", "at": 0.15}]},
+  {"id": "02", "duration": B2, "svg": "scenes/02-invoice.svg", "motion": PUSH(1.0, 1.10, (0.45, 0.5)), "punch": False,
    "overlays": top + [T("HIS COMPANY SAYS", 285, 74), T("SHE NEVER PAID $700", 392, 68, RED)],
-   "sfx": [{"name": "decline", "at": 2.0}]},
-  {"id": "03", "duration": B3, "svg": "scenes/03-phone.svg", "motion": PUSH(1.0, 1.05, (0.45, 0.5)), "punch": False,
+   "sfx": [{"name": "decline", "at": DEC}]},
+  {"id": "03", "duration": B3, "svg": "scenes/03-phone.svg", "motion": PUSH(1.0, 1.10, (0.45, 0.5)), "punch": False,
    "overlays": top + [T("SHE SAYS", 290, 110), T("SHE DID", 410, 120, GRN)],
    "sfx": [{"name": "scratch", "at": 0.05}]},
   {"id": "04", "duration": SPL, "svg": "scenes/04-split.svg", "motion": PUSH(1.0, 1.03, (0.45, 0.45)), "punch": False,
    "overlays": HEAD + [T("HE WANTED", 400, 54, GRN, x=240, max_w=420), T("HIS MONEY", 468, 60, GRN, x=240, max_w=420),
                        T("IT'S HER", 400, 54, RED, x=698, max_w=420), T("HOME", 468, 64, RED, x=698, max_w=420)],
-   "sfx": [{"name": "hit", "at": 2.0}]},
+   "sfx": [{"name": "hit", "at": HIT}]},
   {"id": "05", "duration": BTN, "image_of": "01", "motion": PUSH(1.03, 1.0, (0.45, 0.5)), "punch": False,
    "overlays": [{"type": "dim", "alpha": 105, "end": BTN - 0.3}] + [dict(h, end=BTN - 0.3) for h in HEAD] + [
         {"type": "button", "text": "GUILTY", "x": 245, "y": 370, "w": 400, "h": 124, "bg": [210, 40, 50], "size": 58, "end": BTN - 0.3, "pop": False},
