@@ -854,6 +854,49 @@ def ambience_city(dur):
 SFX["slam"] = (sfx_slam, 0.6)
 SFX["crunch"] = (sfx_crunch, 0.45)
 
+
+def sfx_hydraulic(dur=1.6):
+    """Truck hydraulic lift: rising whine over a pump hum."""
+    t = _t(dur)
+    f = 180 + 260 * (t / dur)
+    whine = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.4 * np.sin(2 * np.pi * np.cumsum(2 * f) / SR)
+    pump = _lp(rng.standard_normal(len(t)), 250) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t))
+    env = np.minimum(1, t / 0.2) * np.minimum(1, (dur - t) / 0.3)
+    return _norm((whine * 0.5 + pump) * env, 0.7)
+
+
+def sfx_crash(dur=1.8):
+    """Huge junk crash: a low slam, then many wood/cardboard clatters settling."""
+    t = _t(dur)
+    n = len(t)
+    slam = _lp(rng.standard_normal(n), 300) * np.exp(-t * 4) + np.sin(2 * np.pi * np.cumsum(50 + 60 * np.exp(-t * 20)) / SR) * np.exp(-t * 6)
+    clat = np.zeros(n)
+    for _ in range(40):
+        st = rng.uniform(0, dur * 0.8) ** 1.3 / (dur * 0.8) ** 0.3
+        a = int(st * SR)
+        ln = int(0.08 * SR)
+        tt = np.arange(ln) / SR
+        f0 = rng.uniform(300, 1400)
+        k = (np.sin(2 * np.pi * f0 * tt) + _bp(rng.standard_normal(ln), 600, 4000)) * np.exp(-tt * 60) * rng.uniform(0.3, 1.0) * np.exp(-st * 1.5)
+        if a + ln < n:
+            clat[a:a + ln] += k
+    return _norm(slam + clat * 0.7, 0.95)
+
+
+def sfx_decline(dur=0.7):
+    """Card declined: two low descending beeps."""
+    t = _t(dur)
+    out = np.zeros(len(t))
+    for st, f in ((0.0, 520), (0.26, 390)):
+        on = (t >= st) & (t < st + 0.2)
+        out += np.sign(np.sin(2 * np.pi * f * t)) * on * 0.5
+    return _norm(_lp(out, 2500), 0.6)
+
+
+SFX["hydraulic"] = (sfx_hydraulic, 0.35)
+SFX["crash"] = (sfx_crash, 0.7)
+SFX["decline"] = (sfx_decline, 0.4)
+
 def music_sections(total, sections):
     """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
     makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,

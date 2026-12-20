@@ -1,0 +1,461 @@
+{
+  "title": "Jury #14: The Dumpster",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "captions": false,
+  "fade": false,
+  "vignette": 30,
+  "layout": {
+    "cx": 470,
+    "max_w": 880
+  },
+  "music_sections": [
+    {
+      "track": "drone",
+      "from": 0.0,
+      "to": 16.9,
+      "fade_in": 0.05,
+      "fade_out": 0.05,
+      "gain": 0.5
+    }
+  ],
+  "music_volume": 0.5,
+  "ambience": "suburb",
+  "ambience_volume": 0.12,
+  "lines": [
+    {
+      "at": 0.4,
+      "text": "He dumped a whole dumpster on her driveway."
+    },
+    {
+      "at": 4.6,
+      "text": "His company says she never paid seven hundred dollars."
+    },
+    {
+      "at": 9.1,
+      "text": "She says she did."
+    },
+    {
+      "at": 13.0,
+      "text": "Was he wrong?"
+    },
+    {
+      "at": 14.8,
+      "text": "Guilty, or not guilty?"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 4.4,
+      "svg": "scenes/01-driveway.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #14 · REAL CASE · CALIFORNIA",
+          "x": 470,
+          "y": 190,
+          "size": 34,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HE DUMPED A WHOLE",
+          "y": 272,
+          "size": 68,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "DUMPSTER ON",
+          "y": 354,
+          "size": 76,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "HER DRIVEWAY",
+          "y": 440,
+          "size": 90,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hydraulic",
+          "at": 0.0
+        },
+        {
+          "name": "crash",
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 4.4,
+      "svg": "scenes/02-invoice.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #14 · REAL CASE · CALIFORNIA",
+          "x": 470,
+          "y": 190,
+          "size": 34,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HIS COMPANY SAYS",
+          "y": 285,
+          "size": 74,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "SHE NEVER PAID $700",
+          "y": 392,
+          "size": 68,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "decline",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "duration": 4.0,
+      "svg": "scenes/03-phone.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #14 · REAL CASE · CALIFORNIA",
+          "x": 470,
+          "y": 190,
+          "size": 34,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE SAYS",
+          "y": 290,
+          "size": 110,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "SHE DID",
+          "y": 410,
+          "size": 120,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "scratch",
+          "at": 0.05
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 2.6,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.03,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "WAS HE WRONG?",
+          "y": 196,
+          "size": 64,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 266,
+          "size": 50,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "HE WANTED",
+          "y": 400,
+          "size": 54,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "HIS MONEY",
+          "y": 468,
+          "size": 60,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "IT'S HER",
+          "y": 400,
+          "size": 54,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        },
+        {
+          "text": "HOME",
+          "y": 468,
+          "size": 64,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 1.5,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.03,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 105,
+          "end": 1.2
+        },
+        {
+          "text": "WAS HE WRONG?",
+          "y": 196,
+          "size": 64,
+          "max_w": 880,
+          "pop": false,
+          "end": 1.2
+        },
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 266,
+          "size": 50,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "end": 1.2
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 370,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 1.2,
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 370,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "end": 1.2,
+          "pop": false
+        },
+        {
+          "text": "Real outcome tomorrow 👀 · Follow ⚖️",
+          "y": 470,
+          "size": 38,
+          "max_w": 880,
+          "pop": false,
+          "end": 1.2
+        },
+        {
+          "text": "JURY #14 · REAL CASE · CALIFORNIA",
+          "x": 470,
+          "y": 190,
+          "size": 34,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 1.2
+        },
+        {
+          "text": "HE DUMPED A WHOLE",
+          "y": 272,
+          "size": 68,
+          "max_w": 880,
+          "pop": false,
+          "start": 1.2
+        },
+        {
+          "text": "DUMPSTER ON",
+          "y": 354,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "start": 1.2
+        },
+        {
+          "text": "HER DRIVEWAY",
+          "y": 440,
+          "size": 90,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.2
+        }
+      ]
+    }
+  ]
+}

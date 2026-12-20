@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffe0b0"/>
+  <g opacity="0.45" stroke="#ffb870" stroke-width="60"><path d='M420 900 L1920 900'/><path d='M420 900 L1802 1484'/><path d='M420 900 L1465 1976'/><path d='M420 900 L964 2298'/><path d='M420 900 L376 2399'/><path d='M420 900 L-204 2264'/><path d='M420 900 L-686 1913'/><path d='M420 900 L-993 1402'/><path d='M420 900 L-1077 812'/><path d='M420 900 L-925 236'/><path d='M420 900 L-560 -235'/><path d='M420 900 L-41 -527'/><path d='M420 900 L551 -594'/><path d='M420 900 L1123 -425'/><path d='M420 900 L1583 -47'/><path d='M420 900 L1860 481'/></g>
+  <use href="#wFirm" x="540" y="580" width="400" height="700"/><rect x="600" y="1460" width="280" height="460" fill="#f07a5a"/><path d="M600 1460 L600 1940 M880 1460 L880 1940" stroke="#15141f" stroke-width="4.5"/>
+  <path d="M620 960 C560 940 520 900 500 860" fill="none" stroke="#d05e40" stroke-width="44" stroke-linecap="round"/>
+  <g transform="rotate(-5 300 930)"><rect x="80" y="600" width="440" height="680" rx="56" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+    <rect x="100" y="626" width="400" height="628" rx="38" fill="#ffffff"/>
+    <text x="300" y="710" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" fill="#5a5e6a">PAYMENT</text>
+    <text x="300" y="880" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="170" fill="#14141a">$700</text>
+    <text x="240" y="1040" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="96" fill="#2aa84a">PAID</text>
+    <circle cx="420" cy="1006" r="66" fill="#ffd640" stroke="#15141f" stroke-width="6"/>
+    <text x="420" y="1046" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="110" fill="#14141a">?</text>
+    <rect x="140" y="1110" width="320" height="22" rx="11" fill="#e2e4ea"/><rect x="140" y="1150" width="220" height="22" rx="11" fill="#e2e4ea"/></g>
+  <ellipse cx="500" cy="850" rx="34" ry="42" fill="#b07850" stroke="#15141f" stroke-width="4"/>
+  <rect x="0" y="1420" width="1080" height="500" fill="#f2c88a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
