@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffe0b0"/>
+  <g opacity="0.45" stroke="#ffb870" stroke-width="60"><path d='M420 900 L1920 900'/><path d='M420 900 L1802 1484'/><path d='M420 900 L1465 1976'/><path d='M420 900 L964 2298'/><path d='M420 900 L376 2399'/><path d='M420 900 L-204 2264'/><path d='M420 900 L-686 1913'/><path d='M420 900 L-993 1402'/><path d='M420 900 L-1077 812'/><path d='M420 900 L-925 236'/><path d='M420 900 L-560 -235'/><path d='M420 900 L-41 -527'/><path d='M420 900 L551 -594'/><path d='M420 900 L1123 -425'/><path d='M420 900 L1583 -47'/><path d='M420 900 L1860 481'/></g>
+  <use href="#himMad" x="580" y="560" width="400" height="700"/>
+  <g transform="translate(700 1010) rotate(14)"><rect x="0" y="0" width="110" height="190" rx="18" fill="#1a1a22" stroke="#15141f" stroke-width="5"/>
+    <rect x="10" y="14" width="90" height="162" rx="10" fill="#ffffff"/><text x="55" y="112" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#e02838">9M</text></g>
+  <ellipse cx="752" cy="1196" rx="30" ry="26" fill="#d8a47a" stroke="#15141f" stroke-width="4"/>
+  <g transform="rotate(-4 300 960)"><rect x="90" y="640" width="440" height="680" rx="56" fill="#1a1a22" stroke="#15141f" stroke-width="8"/>
+    <rect x="110" y="666" width="400" height="628" rx="38" fill="#ffffff"/><circle cx="160" cy="720" r="24" fill="#d8343c"/><text x="198" y="732" font-family="Inter" font-weight="700" font-size="30" fill="#14141a">@mike.k</text><rect x="130" y="760" width="340" height="230" rx="16" fill="#fbe6c8"/><use href="#emptybox" x="210" y="790" width="180" height="180"/><text x="400" y="850" font-size="64">💔</text><text x="130" y="1040" font-family="Inter" font-weight="800" font-size="29" fill="#14141a">She said no and won't</text><text x="130" y="1078" font-family="Inter" font-weight="800" font-size="29" fill="#14141a">give back my ring 💔</text><text x="300" y="1220" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="120" fill="#e02838">👁 9M</text></g>
+  <rect x="0" y="1360" width="1080" height="560" fill="#f2c88a"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>

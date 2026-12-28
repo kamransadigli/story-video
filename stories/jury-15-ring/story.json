@@ -1,0 +1,530 @@
+{
+  "title": "Jury #15: The Ring",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "captions": false,
+  "fade": false,
+  "vignette": 30,
+  "layout": {
+    "cx": 470,
+    "max_w": 880
+  },
+  "music_sections": [
+    {
+      "track": "musicbox",
+      "from": 0.0,
+      "to": 2.9,
+      "fade_in": 0.05,
+      "fade_out": 0.03,
+      "gain": 0.8
+    },
+    {
+      "track": "drone",
+      "from": 4.0,
+      "to": 16.9,
+      "fade_in": 0.6,
+      "fade_out": 0.05,
+      "gain": 0.5
+    }
+  ],
+  "silence": [
+    [
+      2.9,
+      4.0
+    ]
+  ],
+  "music_volume": 0.5,
+  "lines": [
+    {
+      "at": 0.3,
+      "text": "He proposed on Christmas."
+    },
+    {
+      "at": 2.9,
+      "text": "She said no…",
+      "say": "She said no..."
+    },
+    {
+      "at": 4.3,
+      "text": "but she kept the eight-thousand-dollar ring."
+    },
+    {
+      "at": 7.5,
+      "text": "She says it was a gift."
+    },
+    {
+      "at": 13.3,
+      "text": "Guilty, or not guilty?"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "duration": 5.0,
+      "svg": "scenes/01-room.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #15",
+          "x": 170,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "SHE SAID NO…",
+          "y": 285,
+          "size": 100,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "BUT KEPT THE RING",
+          "y": 398,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "gasp",
+          "at": 2.35
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "duration": 4.1,
+      "svg": "scenes/02-ring.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #15",
+          "x": 170,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "IT WAS AN",
+          "y": 285,
+          "size": 84,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "$8,000 RING",
+          "y": 400,
+          "size": 120,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "kaching",
+          "at": 0.25
+        },
+        {
+          "name": "chime",
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "duration": 4.0,
+      "svg": "scenes/03-post.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "JURY #15",
+          "x": 170,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false
+        },
+        {
+          "text": "HE POSTED HER.",
+          "y": 285,
+          "size": 84,
+          "max_w": 880,
+          "pop": false
+        },
+        {
+          "text": "9M VIEWS",
+          "y": 400,
+          "size": 120,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ]
+        },
+        {
+          "text": "💔",
+          "x": 620,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 1.0,
+          "end": 3.5
+        },
+        {
+          "text": "😡",
+          "x": 860,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 1.3,
+          "end": 3.8
+        },
+        {
+          "text": "💍",
+          "x": 700,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 1.7,
+          "end": 4.0
+        },
+        {
+          "text": "💔",
+          "x": 880,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 2.1,
+          "end": 4.0
+        },
+        {
+          "text": "😡",
+          "x": 600,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 2.6,
+          "end": 4.0
+        },
+        {
+          "text": "💍",
+          "x": 820,
+          "y": 1250,
+          "size": 90,
+          "vy": -160,
+          "start": 2.9,
+          "end": 4.0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1
+        },
+        {
+          "name": "pop",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 1.3
+        },
+        {
+          "name": "pop",
+          "at": 1.7
+        },
+        {
+          "name": "pop",
+          "at": 2.1
+        },
+        {
+          "name": "pop",
+          "at": 2.6
+        },
+        {
+          "name": "pop",
+          "at": 2.9
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "duration": 2.2,
+      "svg": "scenes/04-split.svg",
+      "motion": {
+        "z0": 1.0,
+        "z1": 1.03,
+        "c0": [
+          0.45,
+          0.45
+        ],
+        "c1": [
+          0.45,
+          0.45
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 222,
+          "size": 56,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ]
+        },
+        {
+          "text": "IT WAS",
+          "y": 400,
+          "size": 60,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "A GIFT",
+          "y": 468,
+          "size": 66,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            110,
+            220,
+            120
+          ],
+          "x": 240
+        },
+        {
+          "text": "SHE",
+          "y": 400,
+          "size": 60,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        },
+        {
+          "text": "SAID NO",
+          "y": 468,
+          "size": 66,
+          "max_w": 420,
+          "pop": false,
+          "color": [
+            255,
+            90,
+            90
+          ],
+          "x": 698
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hit",
+          "at": 0.20000000000000107
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "duration": 1.6,
+      "image_of": "01",
+      "motion": {
+        "z0": 1.03,
+        "z1": 1.0,
+        "c0": [
+          0.45,
+          0.5
+        ],
+        "c1": [
+          0.45,
+          0.5
+        ],
+        "ease": "linear"
+      },
+      "punch": false,
+      "overlays": [
+        {
+          "type": "dim",
+          "alpha": 105,
+          "end": 1.3
+        },
+        {
+          "text": "GUILTY or NOT GUILTY? 👇",
+          "y": 222,
+          "size": 56,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "end": 1.3
+        },
+        {
+          "type": "button",
+          "text": "GUILTY",
+          "x": 245,
+          "y": 330,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            210,
+            40,
+            50
+          ],
+          "size": 58,
+          "end": 1.3,
+          "pop": false
+        },
+        {
+          "type": "button",
+          "text": "NOT GUILTY",
+          "x": 695,
+          "y": 330,
+          "w": 400,
+          "h": 124,
+          "bg": [
+            40,
+            150,
+            70
+          ],
+          "size": 54,
+          "end": 1.3,
+          "pop": false
+        },
+        {
+          "text": "Send this to the friend who'd",
+          "y": 425,
+          "size": 40,
+          "max_w": 880,
+          "pop": false,
+          "end": 1.3
+        },
+        {
+          "text": "keep it 💍 · Follow ⚖️",
+          "y": 477,
+          "size": 40,
+          "max_w": 880,
+          "pop": false,
+          "end": 1.3
+        },
+        {
+          "text": "JURY #15",
+          "x": 170,
+          "y": 190,
+          "size": 46,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "pop": false,
+          "start": 1.3
+        },
+        {
+          "text": "SHE SAID NO…",
+          "y": 285,
+          "size": 100,
+          "max_w": 880,
+          "pop": false,
+          "start": 1.3
+        },
+        {
+          "text": "BUT KEPT THE RING",
+          "y": 398,
+          "size": 76,
+          "max_w": 880,
+          "pop": false,
+          "color": [
+            255,
+            214,
+            64
+          ],
+          "start": 1.3
+        }
+      ]
+    }
+  ]
+}

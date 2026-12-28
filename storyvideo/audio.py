@@ -897,6 +897,19 @@ SFX["hydraulic"] = (sfx_hydraulic, 0.35)
 SFX["crash"] = (sfx_crash, 0.7)
 SFX["decline"] = (sfx_decline, 0.4)
 
+
+def sfx_gasp(dur=0.6):
+    """Small crowd-free gasp: a quick breathy inhale (rising band-passed noise)."""
+    t = _t(dur)
+    noise = rng.standard_normal(len(t))
+    lo = _bp(noise, 500, 1800) * (t / dur)
+    hi = _bp(noise, 1800, 5000) * (t / dur) ** 2 * 0.6
+    env = np.minimum(1, t / 0.25) * np.exp(-np.clip(t - 0.35, 0, None) * 18)
+    return _norm((lo + hi) * env, 0.6)
+
+
+SFX["gasp"] = (sfx_gasp, 0.4)
+
 def music_sections(total, sections):
     """[{"track": "playful"|"piano"|"noir"|"musicbox"|"drone", "from": s, "to": s}] -> one bed; gaps are silence."""
     makers = {"playful": music_playful, "piano": music_piano, "noir": music_noir,

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#ffe8c4"/>
+  <g opacity="0.45" stroke="#ffc890" stroke-width="60"><path d='M470 900 L1970 900'/><path d='M470 900 L1852 1484'/><path d='M470 900 L1515 1976'/><path d='M470 900 L1014 2298'/><path d='M470 900 L426 2399'/><path d='M470 900 L-154 2264'/><path d='M470 900 L-636 1913'/><path d='M470 900 L-943 1402'/><path d='M470 900 L-1027 812'/><path d='M470 900 L-875 236'/><path d='M470 900 L-510 -235'/><path d='M470 900 L9 -527'/><path d='M470 900 L601 -594'/><path d='M470 900 L1173 -425'/><path d='M470 900 L1633 -47'/><path d='M470 900 L1910 481'/></g>
+  <g transform="rotate(5 660 980)"><rect x="440" y="600" width="440" height="700" rx="10" fill="#ffffff" stroke="#15141f" stroke-width="6"/>
+    <text x="480" y="690" font-family="Oswald" font-weight="700" font-size="62" fill="#14141a">RECEIPT</text>
+    <path d="M480 716 L840 716" stroke="#cfd2da" stroke-width="4" stroke-dasharray="12 8"/>
+    <text x="480" y="780" font-family="Inter" font-weight="700" font-size="34" fill="#5a5e6a">Diamond ring x1</text>
+    <rect x="480" y="810" width="300" height="16" rx="8" fill="#e2e4ea"/><rect x="480" y="850" width="230" height="16" rx="8" fill="#e2e4ea"/><rect x="480" y="890" width="160" height="16" rx="8" fill="#e2e4ea"/>
+    <text x="480" y="990" font-family="Inter" font-weight="800" font-size="36" fill="#14141a">TOTAL</text>
+    <text x="660" y="1150" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="150" fill="#14141a">$8,000</text></g>
+  <ellipse cx="205" cy="1210" rx="200" ry="56" fill="#8a2a4a" stroke="#15141f" stroke-width="6"/>
+  <ellipse cx="205" cy="1192" rx="182" ry="46" fill="#b03a5a"/>
+  <use href="#ring" x="30" y="790" width="350" height="385"/>
+  <rect x="0" y="1420" width="1080" height="500" fill="#f6d2a0"/>
+  <rect width="1080" height="1920" filter="url(#grit)"/>
+</svg>
